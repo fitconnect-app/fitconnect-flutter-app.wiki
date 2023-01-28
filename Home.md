@@ -9,7 +9,7 @@ Problem 1: TBD
 Problem 2: TBD
 
 ### Table of Content
-1. Sprint 1
+1. [Sprint 1](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1)
 - MS1
 - MS2
 - MS3

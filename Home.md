@@ -5,10 +5,10 @@ Team 24
 - María Camila Gómez - mc.gomezh1@uniandes.edu.co - 
 - Javier Peniche - jd.peniche@uniandes.edu.co - 
 
-Problem 1: TBD
+Problem 1: TBD  
 Problem 2: TBD
 
-## Table of Content
+### Table of Content
 1. Sprint 1
 - MS1
 - MS2

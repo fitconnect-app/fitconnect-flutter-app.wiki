@@ -1,9 +1,9 @@
 Team 24
-- Juan Andrés Romero Colmenares - j.romero11@uniandes.edu.co - 
-- Juan Sebastián Alegría - j.alegria@uniandes.edu.co - 
-- Luis Castro - ld.castro@uniandes.edu.co - 
-- María Camila Gómez - mc.gomezh1@uniandes.edu.co - 
-- Javier Peniche - jd.peniche@uniandes.edu.co - 
+- Juan Andrés Romero Colmenares - j.romero11@uniandes.edu.co - https://gitlab.com/ElReyZero
+- Juan Sebastián Alegría - j.alegria@uniandes.edu.co - https://gitlab.com/zejiran
+- Luis Castro - ld.castro@uniandes.edu.co - https://gitlab.com/ld.castro
+- María Camila Gómez - mc.gomezh1@uniandes.edu.co - https://gitlab.com/TrashCam9
+- Javier Peniche - jd.peniche@uniandes.edu.co - https://gitlab.com/penichejr
 
 Problem 1: TBD  
 Problem 2: TBD

@@ -8,6 +8,27 @@ Problems Chosen:
 
 ## Interviews
 
+### Template used
+
+**General Questions:**
+1.	What is your name, age and profession?  
+Purpose: Get to know the interviewee, identify the interviewee's name, age, and profession.
+2.	Which kind of hobbies do you have?  
+Purpose: Understand the interviewee's interests and leisure activities, analyze if their hobbies align with the chosen problem or not
+3.	Have you ever encountered this problem? If so, how often?  
+Purpose: Determine the interviewee's prior experience with the specific problem
+4.	Is it a problem that only you face, or do you know more people that face it?  
+Purpose: Understand the extent of the problem, including the number of people affected.
+5.	In a scale of 1 to 10, what is your grade of dissatisfaction with the problem? Is it too problematic or do you not care about it? 
+Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inquire if it’s too problematic and needs an immediate solution or if it’s something that can take time to solve.
+6.	Is there any existing solution to the problem presented? If so, how does it solve it? And is it effective at solving it?  
+Purpose: Explore if the interviewee knows or uses an existing solution to the problem and see if it’s a viable solution/competition, as well as knowing its advantages and disadvantages.
+7.	What do you think would be best to solve the problem?
+Purpose: Gather information on how the interviewee would want to solve the problem. Check if it’s an already completed solution or not.  
+8.	Why would you do that to solve it?
+Purpose: Understand the interviewee's reasoning for their preferred solution.
+
+### Interviews
 1. Difficulties finding people to practice a sport  
     - Interview 1: 
         - [Complete audio file]()

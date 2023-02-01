@@ -45,11 +45,10 @@ Purpose: To determine the student's perspective on the impact pre-ordering meals
 
 ### Interviews
 1. Difficulties finding people to practice a sport  
-    - Interview 1: 
+    - Interview 1 (Juan Andrés Romero): 
         - [Complete audio file]()
 
-2. Food and wasted time in cafetería central
-    - [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EbFR6MSKWvNJhQyLlIiolmsBzNKZnLfvRjg-EpOnrhVRqg?e=QldkSm)
+2. Food and wasted time in cafetería central (Juan Sebastián Alegría)
     - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EeH3QskaRC9MjB4Sq-Kex7EBHxpe8dI0ZGDSPjKygW9G_A?e=rfSnG3)
 
 ### Interview Summary

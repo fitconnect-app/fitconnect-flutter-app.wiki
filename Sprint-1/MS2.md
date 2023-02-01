@@ -8,6 +8,10 @@ Problems Chosen:
 
 ## Interviews
 
+2. Food and wasted time in cafetería central
+    - [Interview summary]()
+    - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EeH3QskaRC9MjB4Sq-Kex7EBHxpe8dI0ZGDSPjKygW9G_A?e=rfSnG3)
+
 ### Interview Summary
 
 

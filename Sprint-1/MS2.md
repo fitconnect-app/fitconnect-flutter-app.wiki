@@ -23,10 +23,25 @@ Purpose: Understand the extent of the problem, including the number of people af
 Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inquire if it’s too problematic and needs an immediate solution or if it’s something that can take time to solve.
 6.	Is there any existing solution to the problem presented? If so, how does it solve it? And is it effective at solving it?  
 Purpose: Explore if the interviewee knows or uses an existing solution to the problem and see if it’s a viable solution/competition, as well as knowing its advantages and disadvantages.
-7.	What do you think would be best to solve the problem?
-Purpose: Gather information on how the interviewee would want to solve the problem. Check if it’s an already completed solution or not.  
+7.	What do you think would be best to solve the problem?  
+Purpose: Gather information on how the interviewee would want to solve the problem. Check if it’s an already completed solution or not.
 8.	Why would you do that to solve it?
 Purpose: Understand the interviewee's reasoning for their preferred solution.
+
+**Problem Specific Questions:**
+
+Problem 2 - Cafeteria
+1.	What has been your experience with the wait times at the university cafeteria?  
+Purpose: To understand the student's personal experience with wait times at the university cafeteria.
+2.	How do you think pre-ordering meals through an app could help reduce the wait times at the cafeteria?  
+Purpose: To gather the student's opinion on how pre-ordering meals through an app could potentially solve the wait time issue.
+3.	Have you ever encountered situations where you didn't have enough time to have lunch at the cafeteria due to long wait times?  
+Purpose: To determine if wait times have ever affected the student's ability to have lunch at the cafeteria.
+4.	Do you think the idea of pre-ordering meals through an app would be popular among the university community?  
+Purpose: To gauge the student's prediction of how the university community would respond to the idea of pre-ordering meals through an app.
+5.	How do you think pre-ordering meals through an app would impact the amount of food waste generated at the cafeteria?  
+Purpose: To determine the student's perspective on the impact pre-ordering meals through an app could have on reducing food waste at the cafeteria.
+
 
 ### Interviews
 1. Difficulties finding people to practice a sport  

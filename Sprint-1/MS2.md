@@ -63,7 +63,7 @@ Interview by Juan Andrés Romero
 |1. People waiting for others in La Caneca|The students are sitting/ hanging around different sport areas. They look to be waiting for someone or some group.|They look to be bored because of the wait. Some are talking between each other in the lounge areas.|They might not have enough people to play the sport. Some groups are talking between each other in order to play something.|Groups of student teenagers or young adults in sweatsuits/sport clothing. Some look bored, some engage in conversation with others.|
 |2. People gathering with other groups in La Caneca|Some people seem to be asking others or calling more people in order to play a sport.|They look eager but rather annoyed since not a lot of people have accepted their proposal. Others are patiently asking each other trying to convince them to join.|They might not have enough people or are missing one or two more players.|Young students in sweatsuits/sport clothing. There are some teachers asking others too.|
 |3. Individual people looking at teams to join|||||
-|4. Individuals leaving La Caneca||||||
+|4. Individuals unmotivated to play team sports||||||
 
 ## Journey Maps
 

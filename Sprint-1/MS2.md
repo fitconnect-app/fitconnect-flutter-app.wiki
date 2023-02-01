@@ -25,7 +25,7 @@ Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inq
 Purpose: Explore if the interviewee knows or uses an existing solution to the problem and see if it’s a viable solution/competition, as well as knowing its advantages and disadvantages.
 7.	What do you think would be best to solve the problem?  
 Purpose: Gather information on how the interviewee would want to solve the problem. Check if it’s an already completed solution or not.
-8.	Why would you do that to solve it?
+8.	Why would you do that to solve it?  
 Purpose: Understand the interviewee's reasoning for their preferred solution.
 
 **Problem Specific Questions:**
@@ -53,7 +53,6 @@ Purpose: To determine the student's perspective on the impact pre-ordering meals
     - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EeH3QskaRC9MjB4Sq-Kex7EBHxpe8dI0ZGDSPjKygW9G_A?e=rfSnG3)
 
 ### Interview Summary
-
 
 ## Journey Maps
 

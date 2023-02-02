@@ -84,9 +84,9 @@ Problems Chosen:
 
 **Oscar:** not really, all the coordination to go play on the court of the sports center is done by the WhatsApp group. It's not like you can actually do something to prevent people from going to play.
 
-**Javier:** And what do you think is the best way to solve this problem?
+**Javier:** And what do you think is the best way to solve these problems?
 
-**Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that.
+**Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that. You know what, something interesting would be to appoint someone as a referee for when there are fouls, he decides if it was a foul or not, it would be a way to avoid friction during matches
 
 **Javier:** Okay Oscar, thank you very much for your time, and your answers.
 

@@ -84,7 +84,8 @@ Interview by María Camila Gómez
 |3. Individual people looking for their cars|People are looking for their cars through the building.|They seem confused because they aren't able to find their cars.|It happens because there are many floors inside a building where they could have parked but they don't remember the exact place.|Young adults or teenagers with different types of clothing. |
 |4. Individuals leaving their cars outside parking lot|People are leaving their cars outside parking lot building because they couldn't park inside.|They look discouraged because they weren't able to find a parking lot, so they talk to the person, if there is one, that is taking care of cars outside in order to ask them if they could do the same for them as well.|This happens when all the parking lots get full.|Young adults or teenagers with different types of clothing.|
 
-## Journey Maps
+## Journey Maps  
+Note: The journey maps were developed in Miro, we attach the link to them below  
 1. Limited availability for parking inside the campus
 
     - Problem 4 (Camila Gómez)
@@ -93,7 +94,6 @@ Interview by María Camila Gómez
 2. Difficulties finding people to practice a sport
     - Problem 1 (Juan Andrés Romero)
         - [Customer Journey Map](https://miro.com/app/board/uXjVPrL2EP8=/?share_link_id=598812478281)
-     
 
 ## Brainstorming
 

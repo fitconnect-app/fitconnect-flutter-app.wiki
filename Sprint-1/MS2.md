@@ -86,8 +86,14 @@ Interview by María Camila Gómez
 
 ## Journey Maps
 1. Limited availability for parking inside the campus
+
     - Problem 4 (Camila Gómez)
         - [Costumer Journey Map](https://miro.com/app/board/uXjVPrzNO1s=/?share_link_id=325480384508)
+
+2. Difficulties finding people to practice a sport
+    - Problem 1 (Juan Andrés Romero)
+        - [Customer Journey Map](https://miro.com/app/board/uXjVPrL2EP8=/?share_link_id=598812478281)
+     
 
 ## Brainstorming
 

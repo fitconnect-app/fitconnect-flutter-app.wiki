@@ -90,7 +90,8 @@ Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to
 **Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that.
 
 **Javier:** Okay Oscar, thank you very much for your time, and your answers.
-Oscar: Its ok.
+
+_**Oscar:**_ Its ok.
 
 
 

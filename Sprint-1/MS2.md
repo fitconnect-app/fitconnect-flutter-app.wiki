@@ -46,6 +46,53 @@ Purpose: To determine the student's perspective on the impact pre-ordering meals
 1. Difficulties finding people to practice a sport  
     - Interview 1 (Juan Andrés Romero): 
         - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EeuplnhDw-pMg5xt5_utjgYBbCsK_IJsodJBMSOjFhDsvg?e=5Q3QOP)
+     
+    -Interview 1.1 (Javier David Peniche):
+
+_**Context:**_
+The interview was given informally ,in person and in spanish.
+**_Actors:_**
+Javier being the interviewer, and Oscar being the interviewee.
+
+**Javier:** Hello, how are you?
+
+**Oscar:** Hello, well and you?
+
+**Javier:** Well, so you think if we start?
+
+**Oscar:** Okay
+
+**Javier:** Could you briefly tell who you are and what you do?
+
+**Oscar:** My name is Oscar, I am a final semester Anthropology student at the Universidad de los Andes and I am 22 years old.
+
+**Javier:** What hobbies do you have? What do you usually do in the free spaces you have at the U besides studying?
+
+**Oscar:** It depends on the day. Sometimes I go up to the "caneca" to train in the gym. Other days we set aside the video game console to play all day. On other occasions I go to play on the court with other people from the u.
+
+**Javier:** What kind of problems have you encountered when you go to the court to play?
+Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to know if the boys are coordinating a game sometimes you must read more than 100 messages, and that becomes tiring. It has also happened that suddenly we go to the court because in theory someone has it reserved and it turns out that there are already other people playing, so we waste time going there. It also happens that in the WhatsApp group we agreed that we go for example 10 people, and 5 arrive, and we cannot take advantage of all the space, and the teams are sometimes incomplete.
+
+**Javier:** And that problem happens to everyone or only to those who are in that WhatsApp group?
+
+**Oscar:** I'd think it happens to everyone. Coordinating by a WhatsApp group has that kind of thing.
+
+**Javier:** And on a scale of 0 to 10, where 10 is the maximum severity, how do you rate those problems? 
+
+**Oscar:** I would put it at 5. Not that it always happens, but when it happens it is quite annoying.
+
+**Javier:** Do you know of any solution for this type of problem? Have you tried them?
+
+**Oscar:** not really, all the coordination to go play on the court of the sports center is done by the WhatsApp group. It's not like you can actually do something to prevent people from going to play.
+
+**Javier:** And what do you think is the best way to solve this problem?
+
+**Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that.
+
+**Javier:** Okay Oscar, thank you very much for your time, and your answers.
+Oscar: Its ok.
+
+
 
 2. Food and wasted time in cafetería central
     - Interview 2 (Juan Sebastián Alegría)
@@ -80,9 +127,9 @@ Interview by Luis Castro
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
 |1. People hoping to find a wheels that will take them to their destination.|People are around the university. they seem to be waiting to find a wheels.|They seem to be bored by the wait. Some are talking to each other around the university.|They may not find wheels. Some people are calling find it.|Groups of student teenagers or young adults. Some look bored, some engage in conversation with others.|
-|2. People with cars waiting for students who accept the ride by groups of wheels |People are in their car around the university. They seem to be waiting for someone or some group.|They seem to be bored by the wait. Some are talking to each other inside the car.|They may not have enough people to fill the car seats. Some people are calling to complete the seats.|Groups of student teenagers or young adults. Some look bored, some engage in conversation with others.|
-|3. A student is running out of the university|A student is running out of the university|the student looks happy and rushed and it's end of business hours.|the student has got a wheels to go home and it will probably be a comfortable trip.|student about 20 years old, has suitcase, looks happy and is in a hurry.|
-|4. A student is going to the transmilenio.|A student is going to the transmilenio.|the student looks sad and worried, and it is the end of working hours.|the student could not get wheels and has no other options than to take the transmilenio.|student about 20 years old, has suitcase, looks sad and worried.|
+|2. People gathering with other groups in La Caneca|Some people seem to be asking others or calling more people in order to play a sport.|They look eager but rather annoyed since not a lot of people have accepted their proposal. Others are patiently asking each other trying to convince them to join.|They might not have enough people or are missing one or two more players.|Young students in sweatsuits/sport clothing. There are some teachers asking others too.|
+|3. Individual people looking for teams to join|The students are looking for groups at La Caneca in order to join a team and play some sports.|They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball.|It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group.|Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
+|4. Individuals discouraged to play team sports|Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own|They look discouraged because they weren't able to find a group to work with, when wanting to play team sports.|This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time.|Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation.|
 
 
 Problem 4: Limited availability for parking inside the campus  

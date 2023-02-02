@@ -71,7 +71,7 @@ Javier being the interviewer, and Oscar being the interviewee.
 **Oscar:** It depends on the day. Sometimes I go up to the "caneca" to train in the gym. Other days we set aside the video game console to play all day. On other occasions I go to play on the court with other people from the u.
 
 **Javier:** What kind of problems have you encountered when you go to the court to play?
-Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to know if the boys are coordinating a game sometimes you must read more than 100 messages, and that becomes tiring. It has also happened that suddenly we go to the court because in theory someone has it reserved and it turns out that there are already other people playing, so we waste time going there. It also happens that in the WhatsApp group we agreed that we go for example 10 people, and 5 arrive, and we cannot take advantage of all the space, and the teams are sometimes incomplete.
+Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to know if the boys are coordinating a game sometimes you must read more than 100 messages, and that becomes tiring. It has also happened that suddenly we go to the court because in theory someone has it reserved and it turns out that there are already other people playing, so we waste time going there. It also happens that in the WhatsApp group we agreed that we go for example 10 people, and 5 arrive, and we cannot take advantage of all the space, and the teams are sometimes incomplete. Sometimes the person who is going to carry the ball takes a long time to arrive or does not arrive.
 
 **Javier:** And that problem happens to everyone or only to those who are in that WhatsApp group?
 

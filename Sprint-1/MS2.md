@@ -55,6 +55,11 @@ Purpose: To determine the student's perspective on the impact pre-ordering meals
     - Interview 3 (Luis Castro)
         - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/Ee5j_fsFX4hLoKoiwNjWs_QBfhme14823HcA48oYaQNG3g?e=cJmNat)
 
+4. Limited availability for parking inside the campus
+    - Interview 4 (Camila Gómez)
+        - [Complete audio file]() TBD
+
+
 ### Interview Summary
 
 ### Interview Insights
@@ -69,7 +74,20 @@ Interview by Juan Andrés Romero
 |3. Individual people looking for teams to join|The students are looking for groups at La Caneca in order to join a team and play some sports.|They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball.|It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group.|Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
 |4. Individuals discouraged to play team sports|Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own|They look discouraged because they weren't able to find a group to work with, when wanting to play team sports.|This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time.|Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation.|
 
+Problem 4: Limited availability for parking inside the campus
+Interview by María Camila Gómez 
+
+|Situation|What?|How?|Why?|Who?|
+|---|---|---|---|---|
+|1. People waiting in a line for a free parking space|The students are waiting in their cars in front of each other|They look to be stressed because of the wait. They are waiting in line until someone else moves.|There are not enough parking spaces for for everyone.|Groups of teenagers or young adults, each of them are sitting in their car with a stressed/frustrated expression.|
+|2. People driving through parking lot|These people are driving through parking lot looking for a free space|They are driving slowly through parking lot which sometimes causes traffic jam inside the place, they seem anxious.|Parking lots inside college get full very fast, so usually it is hard to find a free space.|Groups of teenagers or young adults, each of them are sitting in their car with a stressed/frustrated expression.|
+|3. Individual people looking for their cars|People are looking for their cars through the building.|They seem confused because they aren't able to find their cars.|It happens because there are many floors inside a building where they could have parked but they don't remember the exact place.|Young adults or teenagers with different types of clothing. |
+|4. Individuals leaving their cars outside parking lot|People are leaving their cars outside parking lot building because they couldn't park inside.|They look discouraged because they weren't able to find a parking lot, so they talk to the person, if there is one, that is taking care of cars outside in order to ask them if they could do the same for them as well.|This happens when all the parking lots get full.|Young adults or teenagers with different types of clothing.|
+
 ## Journey Maps
+1. Limited availability for parking inside the campus
+    - Problem 4 (Camila Gómez)
+        - [Costumer Journey Map](https://miro.com/app/board/uXjVPrzNO1s=/?share_link_id=325480384508)
 
 ## Brainstorming
 

@@ -261,4 +261,6 @@ Note: The journey maps were developed in Miro, we attach the link to them below
 
 ## Brainstorming
 
+[Miro link](https://miro.com/welcomeonboard/eWZIODVOdDh2b3J2SVdoVlYxWUxhRU55UHFpYUUyMVdOM0ZVdXhZUUVqQ0FqTDBQd296MFFEQTZoeWFld29XTnwzNDU4NzY0NTQ0Nzg4NDkwMTk4fDI=?share_link_id=900785830874)
+
 ## Video

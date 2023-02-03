@@ -107,7 +107,7 @@ Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inq
 
 ### Interview Summary
 - Interview 3 Summary (Luis Castro)
--      - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/EfEJTaOe_zZGh384yXWwm8gB4sbupxkQhC7gDmYXoQ8KTQ?e=g7nOI0)
+ - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/EfEJTaOe_zZGh384yXWwm8gB4sbupxkQhC7gDmYXoQ8KTQ?e=g7nOI0)
 
 ### Interview Insights
 

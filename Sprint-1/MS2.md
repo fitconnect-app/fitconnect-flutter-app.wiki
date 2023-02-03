@@ -108,7 +108,7 @@ Problems Chosen:
 
 ### Interview Insights
 
-Problem 1: Difficulties finding people to practice a sport\
+#### Problem 1: Difficulties finding people to practice a sport\
 Interview by Juan Andrés Romero
 
 | Situation | What? | How? | Why? | Who? |
@@ -118,7 +118,7 @@ Interview by Juan Andrés Romero
 | 3. Individual people looking for teams to join | The students are looking for groups at La Caneca in order to join a team and play some sports. | They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball. | It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group. | Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
 | 4. Individuals discouraged to play team sports | Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own | They look discouraged because they weren't able to find a group to work with, when wanting to play team sports. | This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time. | Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation. |
 
-Problem 1.1: Difficulties finding people to practice a sport\
+#### Problem 1.1: Difficulties finding people to practice a sport\
 Interview by Javier David Peniche Calderon
 
 <table>
@@ -228,7 +228,17 @@ Interview by Javier David Peniche Calderon
 </tr>
 </table>
 
-Problem 3: Sustainable transportation on a university campus\
+#### Problem 2: Food and wasted time in cafetería central
+Interview by Juan Sebastián Alegría
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+|1. People not having enough time for having lunch | Lack of time | Students have limited time between classes to have lunch | Scheduling conflicts | Students |
+|2. Food wasted or not fresh due to a poor estimate of students at the time of serving | Food waste | Food is prepared in excess and goes to waste or is not fresh by the time students arrive | Poor estimation of student numbers | Cafeteria staff |
+|3. Students occupy the cafeteria for too long, taking up space from the rest of the community | Overcrowding | Students stay in the cafeteria for extended periods, limiting seating for others | Student behavior | Students |
+|4. Students in a building far from the cafeteria do not go because of the distance and time | Inconvenient location | The distance to the cafeteria and limited time between classes make it difficult for students in a distant building to eat there | Physical distance | Students in a distant building |
+
+#### Problem 3: Sustainable transportation on a university campus\
 Interview by Luis Castro
 
 | Situation | What? | How? | Why? | Who? |
@@ -238,7 +248,7 @@ Interview by Luis Castro
 | 3. Individual people looking for teams to join | The students are looking for groups at La Caneca in order to join a team and play some sports. | They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball. | It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group. | Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
 | 4. Individuals discouraged to play team sports | Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own | They look discouraged because they weren't able to find a group to work with, when wanting to play team sports. | This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time. | Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation. |
 
-Problem 4: Limited availability for parking inside the campus\
+#### Problem 4: Limited availability for parking inside the campus\
 Interview by María Camila Gómez
 
 | Situation | What? | How? | Why? | Who? |

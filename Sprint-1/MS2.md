@@ -21,7 +21,8 @@ Problems Chosen:
    Purpose: Determine the interviewee's prior experience with the specific problem
 4. Is it a problem that only you face, or do you know more people that face it?\
    Purpose: Understand the extent of the problem, including the number of people affected.
-5. In a scale of 1 to 10, what is your grade of dissatisfaction with the problem? Is it too problematic or do you not care about it? Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inquire if it’s too problematic and needs an immediate solution or if it’s something that can take time to solve.
+5. In a scale of 1 to 10, what is your grade of dissatisfaction with the problem? Is it too problematic or do you not care about it?  
+Purpose: Assess the interviewee's level of dissatisfaction with the problem. Inquire if it’s too problematic and needs an immediate solution or if it’s something that can take time to solve.
 6. Is there any existing solution to the problem presented? If so, how does it solve it? And is it effective at solving it?\
    Purpose: Explore if the interviewee knows or uses an existing solution to the problem and see if it’s a viable solution/competition, as well as knowing its advantages and disadvantages.
 7. What do you think would be best to solve the problem?\
@@ -48,7 +49,7 @@ Problems Chosen:
 
 #### 1. Difficulties finding people to practice a sport
    - Interview 1 (Juan Andrés Romero):
-     - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EeuplnhDw-pMg5xt5_utjgYBbCsK_IJsodJBMSOjFhDsvg?e=5Q3QOP)
+     - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/j_romero11_uniandes_edu_co/EePIraMc45xHhdOGsnlHF1oBrEanCrka_aM5J7NLaG3N3A?e=cRh7zw)
 
    - Interview 1.1 (Javier David Peniche):
 

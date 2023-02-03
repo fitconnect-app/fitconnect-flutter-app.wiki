@@ -46,59 +46,61 @@ Problems Chosen:
 
 ### Interviews
 
-1. Difficulties finding people to practice a sport
+#### 1. Difficulties finding people to practice a sport
    - Interview 1 (Juan Andrés Romero):
      - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EeuplnhDw-pMg5xt5_utjgYBbCsK_IJsodJBMSOjFhDsvg?e=5Q3QOP)
 
-   \-Interview 1.1 (Javier David Peniche):
+   - Interview 1.1 (Javier David Peniche):
 
-**_Context:_** The interview was given informally ,in person and in spanish. **_Actors:_** Javier being the interviewer, and Oscar being the interviewee.
+        **_Context:_** The interview was given informally ,in person and in spanish. **_Actors:_** Javier being the interviewer, and Oscar being the interviewee.
 
-**Javier:** Hello, how are you?
+        **Javier:** Hello, how are you?
 
-**Oscar:** Hello, well and you?
+        **Oscar:** Hello, well and you?
 
-**Javier:** Well, so you think if we start?
+        **Javier:** Well, so you think if we start?
 
-**Oscar:** Okay
+        **Oscar:** Okay
 
-**Javier:** Could you briefly tell who you are and what you do?
+        **Javier:** Could you briefly tell who you are and what you do?
 
-**Oscar:** My name is Oscar, I am a final semester Anthropology student at the Universidad de los Andes and I am 22 years old.
+        **Oscar:** My name is Oscar, I am a final semester Anthropology student at the Universidad de los Andes and I am 22 years old.
 
-**Javier:** What hobbies do you have? What do you usually do in the free spaces you have at the U besides studying?
+        **Javier:** What hobbies do you have? What do you usually do in the free spaces you have at the U besides studying?
 
-**Oscar:** It depends on the day. Sometimes I go up to the "caneca" to train in the gym. Other days we set aside the video game console to play all day. On other occasions I go to play on the court with other people from the u.
+        **Oscar:** It depends on the day. Sometimes I go up to the "caneca" to train in the gym. Other days we set aside the video game console to play all day. On other occasions I go to play on the court with other people from the u.
 
-**Javier:** What kind of problems have you encountered when you go to the court to play? Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to know if the boys are coordinating a game sometimes you must read more than 100 messages, and that becomes tiring. It has also happened that suddenly we go to the court because in theory someone has it reserved and it turns out that there are already other people playing, so we waste time going there. It also happens that in the WhatsApp group we agreed that we go for example 10 people, and 5 arrive, and we cannot take advantage of all the space, and the teams are sometimes incomplete. Sometimes the person who is going to carry the ball takes a long time to arrive or does not arrive.
+        **Javier:** What kind of problems have you encountered when you go to the court to play? Oscar: It's quite variable. The coordination is done by a WhatsApp group, and to know if the boys are coordinating a game sometimes you must read more than 100 messages, and that becomes tiring. It has also happened that suddenly we go to the court because in theory someone has it reserved and it turns out that there are already other people playing, so we waste time going there. It also happens that in the WhatsApp group we agreed that we go for example 10 people, and 5 arrive, and we cannot take advantage of all the space, and the teams are sometimes incomplete. Sometimes the person who is going to carry the ball takes a long time to arrive or does not arrive.
 
-**Javier:** And that problem happens to everyone or only to those who are in that WhatsApp group?
+        **Javier:** And that problem happens to everyone or only to those who are in that WhatsApp group?
 
-**Oscar:** I'd think it happens to everyone. Coordinating by a WhatsApp group has that kind of thing.
+        **Oscar:** I'd think it happens to everyone. Coordinating by a WhatsApp group has that kind of thing.
 
-**Javier:** And on a scale of 0 to 10, where 10 is the maximum severity, how do you rate those problems?
+        **Javier:** And on a scale of 0 to 10, where 10 is the maximum severity, how do you rate those problems?
 
-**Oscar:** I would put it at 5. Not that it always happens, but when it happens it is quite annoying.
+        **Oscar:** I would put it at 5. Not that it always happens, but when it happens it is quite annoying.
 
-**Javier:** Do you know of any solution for this type of problem? Have you tried them?
+        **Javier:** Do you know of any solution for this type of problem? Have you tried them?
 
-**Oscar:** not really, all the coordination to go play on the court of the sports center is done by the WhatsApp group. It's not like you can actually do something to prevent people from going to play.
+        **Oscar:** not really, all the coordination to go play on the court of the sports center is done by the WhatsApp group. It's not like you can actually do something to prevent people from going to play.
 
-**Javier:** And what do you think is the best way to solve these problems?
+        **Javier:** And what do you think is the best way to solve these problems?
 
-**Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that. You know what, something interesting would be to appoint someone as a referee for when there are fouls, he decides if it was a foul or not, it would be a way to avoid friction during matches
+        **Oscar:** I would think of a kind of forum or application, where people could open the spaces, how many people are looking to play and how long. Then that sent him as a kind of notification, and one could register to be able to play the game. That would be like a way to manage the matches, which are done by WhatsApp but suddenly in a more organized way. But the thing about people not getting to play if I don't see a clear solution to that. You know what, something interesting would be to appoint someone as a referee for when there are fouls, he decides if it was a foul or not, it would be a way to avoid friction during matches
 
-**Javier:** Okay Oscar, thank you very much for your time, and your answers.
+        **Javier:** Okay Oscar, thank you very much for your time, and your answers.
 
-**_Oscar:_** Its ok.
+        **_Oscar:_** Its ok.
 
-2. Food and wasted time in cafetería central
+#### 2. Food and wasted time in cafetería central
    - Interview 2 (Juan Sebastián Alegría)
      - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EeH3QskaRC9MjB4Sq-Kex7EBHxpe8dI0ZGDSPjKygW9G_A?e=rfSnG3)
-3. Sustainable transportation on a university campus
+
+#### 3. Sustainable transportation on a university campus
    - Interview 3 (Luis Castro)
      - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/Ee5j_fsFX4hLoKoiwNjWs_QBfhme14823HcA48oYaQNG3g?e=cJmNat)
-4. Limited availability for parking inside the campus
+
+#### 4. Limited availability for parking inside the campus
    - Interview 4 (Camila Gómez)
      - [Complete audio file]() TBD
 

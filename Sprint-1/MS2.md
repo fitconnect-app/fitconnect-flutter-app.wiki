@@ -238,7 +238,7 @@ Interview by Juan Sebastián Alegría
 |3. Students occupy the cafeteria for too long, taking up space from the rest of the community | Overcrowding | Students stay in the cafeteria for extended periods, limiting seating for others | Student behavior | Students |
 |4. Students in a building far from the cafeteria do not go because of the distance and time | Inconvenient location | The distance to the cafeteria and limited time between classes make it difficult for students in a distant building to eat there | Physical distance | Students in a distant building |
 
-#### Problem 3: Sustainable transportation on a university campus\
+#### Problem 3: Sustainable transportation on a university campus
 Interview by Luis Castro
 
 | Situation | What? | How? | Why? | Who? |
@@ -270,6 +270,7 @@ Note: The journey maps were developed in Miro, we attach the link to them below
      - [Customer Journey Map](https://miro.com/app/board/uXjVPrL2EP8=/?share_link_id=598812478281)
 
 ## Brainstorming
+This brainstorming session was derived from the interview insights and journey maps. We decided to take ideas from what the interviewees told us and about what they felt was needed. Furthermore, after we discussed which were the most interesting problems, we chose to work in the first problem titled "Difficulties finding people to practice a sport". The brainstorming was done in a Miro whiteboard.
 
 [Miro link](https://miro.com/welcomeonboard/eWZIODVOdDh2b3J2SVdoVlYxWUxhRU55UHFpYUUyMVdOM0ZVdXhZUUVqQ0FqTDBQd296MFFEQTZoeWFld29XTnwzNDU4NzY0NTQ0Nzg4NDkwMTk4fDI=?share_link_id=900785830874)
 

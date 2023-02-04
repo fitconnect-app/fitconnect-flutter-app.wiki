@@ -114,7 +114,7 @@ Problems Chosen:
 
 ### Interview Insights
 
-#### Problem 1: Difficulties finding people to practice a sport\\
+#### Problem 1: Difficulties finding people to practice a sport
 
 Interview by Juan Andrés Romero
 
@@ -125,7 +125,7 @@ Interview by Juan Andrés Romero
 | 3. Individual people looking for teams to join | The students are looking for groups at La Caneca in order to join a team and play some sports. | They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball. | It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group. | Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
 | 4. Individuals discouraged to play team sports | Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own | They look discouraged because they weren't able to find a group to work with, when wanting to play team sports. | This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time. | Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation. |
 
-#### Problem 1.1: Difficulties finding people to practice a sport\\
+#### Problem 1.1: Difficulties finding people to practice a sport
 
 Interview by Javier David Peniche Calderon
 
@@ -258,7 +258,7 @@ Interview by Luis Castro
 | 3. Individual people looking for teams to join | The students are looking for groups at La Caneca in order to join a team and play some sports. | They seem bored because they aren't able to find a proper team in order to play a team sport such as football or basketball. | It happens because there are some players that couldn't bring a team to play or they haven't been able to successfully join a current group. | Young student adults wearing sport clothing, there is equal proportion of male and female players in this situation. |
 | 4. Individuals discouraged to play team sports | Students are leaving the sports center because they weren't able to find a team or someone to play with. Instead they chose to either leave or exercise on their own | They look discouraged because they weren't able to find a group to work with, when wanting to play team sports. | This happens when the individuals weren't able to get in a group be it because they were full or because no one was playing the same sport they wanted at that specific time. | Young student adults wearing sport clothing, there is a bigger proportion of male students compared to female players in this situation. |
 
-#### Problem 4: Limited availability for parking inside the campus\\
+#### Problem 4: Limited availability for parking inside the campus
 
 Interview by María Camila Gómez
 

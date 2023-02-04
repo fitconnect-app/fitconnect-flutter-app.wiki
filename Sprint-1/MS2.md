@@ -294,8 +294,6 @@ The prototype of the application has a user login/registration feature as its fi
 
 The home view is then introduced, where users can view the available sports on the university campus. Additional features of the application, such as the exercise guides, are accessible from the bottom of this view. By clicking on a sport, the user is taken to the next view - the events. The events are the activities available on campus, such as soccer. The application displays three events - two live and one upcoming - each with a location and available spots, allowing the user to invite friends to join. 
 
-Slide 3: 
-
 Finally, the exercise guide view, one of the extra features of the application, offers recommendations on how to perform exercises correctly. 
 
 ## Video

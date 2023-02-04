@@ -290,6 +290,14 @@ This brainstorming session was derived from the interview insights and journey m
 
 [Penpot viewer link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)
 
+The prototype of the application has a user login/registration feature as its first view. The next view is the profile view, which displays the user's data such as favorite sport, points earned from participating in application events, and university ranking position. 
+
+The home view is then introduced, where users can view the available sports on the university campus. Additional features of the application, such as the exercise guides, are accessible from the bottom of this view. By clicking on a sport, the user is taken to the next view - the events. The events are the activities available on campus, such as soccer. The application displays three events - two live and one upcoming - each with a location and available spots, allowing the user to invite friends to join. 
+
+Slide 3: 
+
+Finally, the exercise guide view, one of the extra features of the application, offers recommendations on how to perform exercises correctly. 
+
 ## Video
 
 []()

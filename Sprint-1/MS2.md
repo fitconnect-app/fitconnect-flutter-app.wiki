@@ -47,7 +47,11 @@ Problems Chosen:
 
 ### Interviews
 
-#### 1. Difficulties finding people to practice a sport
+#### Interview Summary
+
+- [Interview Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EcCMlZRJ-qlEklTS2a804mgBXQqUjOHgpXC-T6vvTmVfAA?e=F1qpTe)
+
+##### 1. Difficulties finding people to practice a sport
 
 - Interview 1 (Juan Andrés Romero):
   - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/j_romero11_uniandes_edu_co/EePIraMc45xHhdOGsnlHF1oBrEanCrka_aM5J7NLaG3N3A?e=cRh7zw)
@@ -93,24 +97,20 @@ Problems Chosen:
 
   **_Oscar:_** Its ok.
 
-#### 2. Food and wasted time in cafetería central
+##### 2. Food and wasted time in cafetería central
 
 - Interview 2 (Juan Sebastián Alegría)
   - [Complete audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/j_alegria_uniandes_edu_co/EeH3QskaRC9MjB4Sq-Kex7EBHxpe8dI0ZGDSPjKygW9G_A?e=rfSnG3)
 
-#### 3. Sustainable transportation on a university campus
+##### 3. Sustainable transportation on a university campus
 
 - Interview 3 (Luis Castro)
   - [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/Ee5j_fsFX4hLoKoiwNjWs_QBfhme14823HcA48oYaQNG3g?e=cJmNat)
 
-#### 4. Limited availability for parking inside the campus
+##### 4. Limited availability for parking inside the campus
 
 - Interview 4 (Camila Gómez)
   - [Complete audio file](https://drive.google.com/file/d/1VpUKGF4V2MS2x9-uRYjBDscCg1qVeIcs/view?usp=sharing)
-
-### Interview Summary
-
-- [Interview Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EcCMlZRJ-qlEklTS2a804mgBXQqUjOHgpXC-T6vvTmVfAA?e=F1qpTe)
 
 ### Interview Insights
 

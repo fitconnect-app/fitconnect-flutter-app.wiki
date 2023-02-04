@@ -32,7 +32,7 @@ Problems Chosen:
 
 #### Problem Specific Questions
 
-##### Problem 2 - Cafeteria
+##### Problem 2 - Cafeteria (Juan Alegría)
 
 1. What has been your experience with the wait times at the university cafeteria?\
    Purpose: To understand the student's personal experience with wait times at the university cafeteria.

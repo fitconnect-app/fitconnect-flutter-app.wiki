@@ -284,7 +284,7 @@ Note: The journey maps were developed in Miro, we attach the link to them below
 
 This brainstorming session was derived from the interview insights and journey maps. We decided to take ideas from what the interviewees told us and about what they felt was needed. Furthermore, after we discussed which were the most interesting problems, we chose to work in the first problem titled "Difficulties finding people to practice a sport". The brainstorming was done in a Miro whiteboard.
 
-[Miro link](https://miro.com/welcomeonboard/eWZIODVOdDh2b3J2SVdoVlYxWUxhRU55UHFpYUUyMVdOM0ZVdXhZUUVqQ0FqTDBQd296MFFEQTZoeWFld29XTnwzNDU4NzY0NTQ0Nzg4NDkwMTk4fDI=?share_link_id=900785830874)
+[Miro link](https://miro.com/app/board/uXjVPrqtzn8=/?share_link_id=804296448304)
 
 ## Prototype
 

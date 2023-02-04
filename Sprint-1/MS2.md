@@ -298,4 +298,4 @@ Finally, the exercise guide view, one of the extra features of the application, 
 
 ## Video
 
-[]()
+[YouTube Link](https://youtu.be/ZaKV9T4j-bA)

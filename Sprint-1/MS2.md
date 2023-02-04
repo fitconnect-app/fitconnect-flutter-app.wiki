@@ -110,8 +110,7 @@ Problems Chosen:
 
 ### Interview Summary
 
-- Interview 3 Summary (Luis Castro)
-- [Complete audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ld_castro_uniandes_edu_co/EfEJTaOe_zZGh384yXWwm8gB4sbupxkQhC7gDmYXoQ8KTQ?e=g7nOI0)
+- [Interview Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/j_romero11_uniandes_edu_co/EcCMlZRJ-qlEklTS2a804mgBXQqUjOHgpXC-T6vvTmVfAA?e=F1qpTe)
 
 ### Interview Insights
 

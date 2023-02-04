@@ -286,4 +286,10 @@ This brainstorming session was derived from the interview insights and journey m
 
 [Miro link](https://miro.com/welcomeonboard/eWZIODVOdDh2b3J2SVdoVlYxWUxhRU55UHFpYUUyMVdOM0ZVdXhZUUVqQ0FqTDBQd296MFFEQTZoeWFld29XTnwzNDU4NzY0NTQ0Nzg4NDkwMTk4fDI=?share_link_id=900785830874)
 
+## Prototype
+
+[Penpot viewer link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)
+
 ## Video
+
+[]()

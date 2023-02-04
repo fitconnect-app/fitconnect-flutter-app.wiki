@@ -1,6 +1,6 @@
 # MS2 Deliverable
 
-Problems Chosen:
+## Problems Chosen
 
 1. Difficulties finding people to practice a sport
 2. Food and wasted time in cafetería central

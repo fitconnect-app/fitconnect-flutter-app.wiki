@@ -11,7 +11,8 @@ To choose which problem to select we decided to do a mix of Convergence strategi
 - High risk, high reward solution
 
 In the end, we voted through google forms [(you can find the spreadsheet with the results here)](https://docs.google.com/spreadsheets/d/1FZoMu6pZ_TaqM36sv4tuJE_totcbm-wuv11a56DZjzo/edit?usp=sharing) and the winner ended up being: 
-- #### Difficulties finding people to practice a sport
+
+> Difficulties finding people to practice a sport
 
 ## Empathy Maps
 

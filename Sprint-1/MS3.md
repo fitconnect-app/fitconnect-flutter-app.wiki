@@ -17,6 +17,8 @@ In the end, we voted through google forms [(you can find the spreadsheet with th
 
 > Difficulties finding people to practice a sport
 
+PS: You can download an MS Excel version of the spreadsheet [here](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/blob/main/files/sprint1/ms3/Mobile%20App%20Development%20-%20Problem%20Voting%20Process%20(Responses).xlsx)
+
 ## Empathy Maps
 
 1. Juan Andrés Romero: 

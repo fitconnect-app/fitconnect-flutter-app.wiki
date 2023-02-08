@@ -6,12 +6,12 @@
 - María Camila Gómez - mc.gomezh1@uniandes.edu.co - [Personal Link](https://gitlab.com/TrashCam9)
 - Javier Peniche - jd.peniche@uniandes.edu.co - [Personal Link](https://gitlab.com/penichejr)
 
-Problem 1: TBD  
-Problem 2: TBD
+Problem 1: Difficulties finding people to practice a sport  
+Problem 2: Food and wasted time in cafetería central
 
 ### Table of Content
 
 1. Sprint 1
     - [MS2](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2)
-    - [MS3]()
-    - [MS4]()
+    - [MS3](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS3)
+    - [MS4](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS4)

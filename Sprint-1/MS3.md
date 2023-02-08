@@ -23,7 +23,15 @@ In the end, we voted through google forms [(you can find the spreadsheet with th
 
 2. María Camila Gómez: [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
 
-3. Juan Sebastián Alegría: [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532) - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
+3. Juan Sebastián Alegría: 
+
+- [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
+
+![Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09.png)
+
+- [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
+
+![Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00.png)
 
 ## Personas
 

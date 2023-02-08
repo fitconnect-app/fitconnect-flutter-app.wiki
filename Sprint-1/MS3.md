@@ -19,7 +19,7 @@ In the end, we voted through google forms [(you can find the spreadsheet with th
 
 2. María Camila Gómez: [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
 
-3. Juan Sebastián Alegría: [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
+3. Juan Sebastián Alegría: [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532) - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
 
 ## Personas
 

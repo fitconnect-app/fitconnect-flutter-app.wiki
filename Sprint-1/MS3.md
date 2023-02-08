@@ -22,7 +22,7 @@ In the end, we voted through google forms [(you can find the spreadsheet with th
 1. Juan Andrés Romero: 
 - [Empathy Map: Luccas Rojas](https://app.mural.co/t/elreyzero3436/m/elreyzero3436/1675771872355/6cd05b019e73d1732ff7e0e7b174e8f054892aee?sender=u13eb6f689e273bc756c59471)
 
-
+![Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08](uploads/d0581db5741d464afa6cbbb3756f5a0a/Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08.png)
 
 2. María Camila Gómez: [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
 

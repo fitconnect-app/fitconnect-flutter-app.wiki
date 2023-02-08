@@ -1,9 +1,9 @@
 # MS3 Deliverable
 
 ## Brainstorming Process
-The brainstorming process was expanded from the one we did for the [MS2 Deliverable](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2)
+The brainstorming process was expanded from the one we did for the [MS2 Deliverable](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2). We employed a divergence strategy (yes, and... strategy) where we started posting ideas in the Miro whiteboard while improving on the previous one. Everyone contributed in their own row and discussed which were the most interesting posts after the fact.
 
-It can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
+The native quality process can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
 
 ## Problem Selection Decision Process
 To choose which problem to select we decided to do a mix of Convergence strategies: "Post It Voting" and the "Four Categories" but with a bit of a twist. We put all ideas in a canvas and ranked them from 1 to 4 in different categories. These divisions were: 

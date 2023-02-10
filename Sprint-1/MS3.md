@@ -1,21 +1,23 @@
 # MS3 Deliverable
 
 ## Brainstorming Process
-The brainstorming process was expanded from the one we did for the [MS2 Deliverable](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2). We employed a divergence strategy (yes, and... strategy) where we started posting ideas in the Miro whiteboard while improving on the previous one. Everyone contributed in their own row and discussed which were the most interesting posts after the fact. We ended up with 10 ideas per person with a grand total of 50 ideas that we can extract from. 
+
+The brainstorming process was expanded from the one we did for the [MS2 Deliverable](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2). We employed a divergence strategy (yes, and... strategy) where we started posting ideas in the Miro whiteboard while improving on the previous one. Everyone contributed in their own row and discussed which were the most interesting posts after the fact. We ended up with 10 ideas per person with a grand total of 50 ideas that we can extract from.
 
 The native quality diagram can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
 
 However, you can also find screenshots of the brainstorming below:
 
 ## Problem Selection Decision Process
-To choose which problem to select we decided to do a mix of Convergence strategies: "Post It Voting" and the "Four Categories" but with a bit of a twist. We put all ideas in a canvas and ranked them from 1 to 4 in different categories. These divisions were: 
+
+To choose which problem to select we decided to do a mix of Convergence strategies: "Post It Voting" and the "Four Categories" but with a bit of a twist. We put all ideas in a canvas and ranked them from 1 to 4 in different categories. These divisions were:
 
 - Most impactful solution to the problem
 - Most liked (favorite) problem to solve
 - Most feasible problem to solve
 - High risk, high reward solution
 
-In the end, we voted through google forms [(you can find the spreadsheet with the results here)](https://docs.google.com/spreadsheets/d/1FZoMu6pZ_TaqM36sv4tuJE_totcbm-wuv11a56DZjzo/edit?usp=sharing) and the winner ended up being: 
+In the end, we voted through google forms [(you can find the spreadsheet with the results here)](https://docs.google.com/spreadsheets/d/1FZoMu6pZ_TaqM36sv4tuJE_totcbm-wuv11a56DZjzo/edit?usp=sharing) and the winner ended up being:
 
 > Difficulties finding people to practice a sport
 
@@ -23,25 +25,26 @@ PS: Since the spreadsheet is too wide to fit in a screenshot, you can download a
 
 ## Empathy Maps
 
-1. Juan Andrés Romero: 
+1. Juan Andrés Romero:
+
 - [Empathy Map: Luccas Rojas](https://app.mural.co/t/elreyzero3436/m/elreyzero3436/1675771872355/6cd05b019e73d1732ff7e0e7b174e8f054892aee?sender=u13eb6f689e273bc756c59471)
 
-![Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08](uploads/d0581db5741d464afa6cbbb3756f5a0a/Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08.png)
+![Empathy_Map\_-\_Luccas_Rojas_2023-02-08_17-19-08](uploads/d0581db5741d464afa6cbbb3756f5a0a/Empathy_Map\_-\_Luccas_Rojas_2023-02-08_17-19-08.png)
 
 2. María Camila Gómez: [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
-
-3. Juan Sebastián Alegría: 
+3. Juan Sebastián Alegría:
 
 - [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
 
-![Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09.png)
+![Empathy_Map\_-\_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map\_-\_John_Jime%CC%81nez_2023-02-08_15-07-09.png)
 
 - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
 
-![Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00.png)
+![Empathy_Map\_-\_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map\_-\_Ana_Patin%CC%83o_2023-02-08_15-07-00.png)
 
-4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269)
-![image](uploads/2d5f2d2d99cdd5ffe1cf705ca68a4cbc/image.png)
+4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269) ![image](uploads/2d5f2d2d99cdd5ffe1cf705ca68a4cbc/image.png)Javier Peniche:
+
+   ![Untitled_2023-02-10_12-10-09](uploads/30fc4d4558cc3c1dcac9624daa009d7f/Untitled_2023-02-10_12-10-09.png)
 
 ## Personas
 

@@ -31,15 +31,16 @@ PS: Since the spreadsheet is too wide to fit in a screenshot, you can download a
 ![Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08](uploads/bf73f1af5f22124e13ca247a3ec59462/Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08.png)
 
 2. María Camila Gómez: [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
-3. Juan Sebastián Alegría:
+
+3. Juan Sebastián Alegría: 
 
 - [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
 
-![Empathy_Map\_-\_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map\_-\_John_Jime%CC%81nez_2023-02-08_15-07-09.png)
+![Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09.png)
 
 - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
 
-![Empathy_Map\_-\_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map\_-\_Ana_Patin%CC%83o_2023-02-08_15-07-00.png)
+![Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00.png)
 
 4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269) ![image](uploads/2d5f2d2d99cdd5ffe1cf705ca68a4cbc/image.png)
 

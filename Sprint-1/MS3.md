@@ -7,9 +7,15 @@ The brainstorming process was expanded from the one we did for the [MS2 Delivera
 The native quality diagram can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
 
 However, you can also find screenshots and the pdf file of the brainstorming below:
-- [PDF File](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/blob/main/files/sprint1/ms3/Extended%20Brainstorm%20Team%2024.pdf)
-
+- #### [PDF File](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/blob/main/files/sprint1/ms3/Extended%20Brainstorm%20Team%2024.pdf)
+### Full Picture
 ![Extended_Brainstorm_Team_24](uploads/b0b6b4ccd0b48d4c2a294e031f049a42/Extended_Brainstorm_Team_24.jpg)
+
+### MS2 Brainstorming
+![image](uploads/217930a553b2030f917bc72611f5f8a6/image.png)
+
+### MS3 Brainstorming
+![image](uploads/84d08bab0031a15497b40645e4225037/image.png)
 
 From this brainstorm the main ideas gathered from it were:
 - A group creation/joining system for posting and finding sport activities

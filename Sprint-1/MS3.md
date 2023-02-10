@@ -79,6 +79,8 @@ We have created two personas that represent the types of students who might use 
 
 - [Valentina Rojas](https://drive.google.com/file/d/1ugAXXbu8_oGTXFzEfsO1mCBUgVJN5T70/view?usp=sharing): She is an industrial engineer student that doesn't like to do sports but is passionate about volunteering and making a positive impact in her community. She is also interested in using technology to make a difference and is open to exploring new tools and apps that can help her achieve her goals.
 
+![Persona_2__Doesn_t_play_sports_.drawio](uploads/fb9a4f689a19d68e4b92d23314b2913e/Persona_2__Doesn_t_play_sports_.drawio.png)
+
 ## Solution
 
 The proposed solution to the problem of is a mobile app that allows users to create or join sports groups similar to the Look for Group/Look for Member services that some videogames offer. Additionally, among the features of the app, users should be able to filter and find available sports activities, access information about sports facilities and equipment, receive personalized notifications based on interests, and participate in tournaments. 

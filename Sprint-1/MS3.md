@@ -62,3 +62,6 @@ We have created two personas that represent the types of students who might use 
 
 ## Solution
 
+The proposed solution to the problem of is a mobile app that allows users to create or join sports groups similar to the Look for Group/Look for Member services that some videogames offer. Additionally, among the features of the app, users should be able to filter and find available sports activities, access information about sports facilities and equipment, receive personalized notifications based on interests, and participate in tournaments. 
+
+Furthermore, the app will feature a sports performance tracking system where users would be able to record their exercise activity and win achievements and "uniandes sport" points according to said information. If wanted, these points could be used with multiple ends.

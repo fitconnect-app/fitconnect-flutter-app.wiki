@@ -40,6 +40,8 @@ PS: Since the spreadsheet is too wide to fit in a screenshot, you can download a
 
 ![Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00](uploads/4ebc391011feeea1f12871760a311b30/Empathy_Map_-_Ana_Patiño_2023-02-08_15-07-00.png)
 
+4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269)
+
 ## Personas
 
 ## Solution

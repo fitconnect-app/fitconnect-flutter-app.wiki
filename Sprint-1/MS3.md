@@ -52,4 +52,10 @@ PS: Since the spreadsheet is too wide to fit in a screenshot, you can download a
 
 ## Personas
 
+We have created two personas that represent the types of students who might use our product. These personas help us to understand and empathize with our users, and to make design decisions that will meet their needs.
+
+- [Ricardo Juárez](https://drive.google.com/file/d/1W6Uw6LNr3rUETTQAYE4XjodSnkO-8Lja/view?usp=sharing): He is a avid sportsman playing soccer and tennis in his free time. He is also into healthy living and tracks his fitness goals using a smartwatch and fitness apps. Ricardo is studying business administration and is a full-time student. He has a part-time job and is very active in student organizations and clubs. He values time management and efficiency, as he wants to be able to balance his academic and personal pursuits.
+- [Valentina Rojas](https://drive.google.com/file/d/1ugAXXbu8_oGTXFzEfsO1mCBUgVJN5T70/view?usp=sharing): She is an industrial engineer student that doesn't like to do sports but is passionate about volunteering and making a positive impact in her community. She is also interested in using technology to make a difference and is open to exploring new tools and apps that can help her achieve her goals.
+
 ## Solution
+

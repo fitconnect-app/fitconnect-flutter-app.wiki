@@ -6,7 +6,20 @@ The brainstorming process was expanded from the one we did for the [MS2 Delivera
 
 The native quality diagram can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
 
-However, you can also find screenshots of the brainstorming below:
+However, you can also find screenshots and the pdf file of the brainstorming below:
+- [PDF File](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/blob/main/files/sprint1/ms3/Extended%20Brainstorm%20Team%2024.pdf)
+
+![Extended_Brainstorm_Team_24](uploads/b0b6b4ccd0b48d4c2a294e031f049a42/Extended_Brainstorm_Team_24.jpg)
+
+From this brainstorm the main ideas gathered from it were:
+- A group creation/joining system for posting and finding sport activities
+- A filter system to search for sports activities by sport and date/time
+- Personalized notifications for users based on their interests and preferences
+- The ability to save previous groups for future reference
+- The option to record sports interests for a better user experience
+- Information on sports equipment and facilities, including machine usage instructions
+- Alerts for when a court becomes available
+- A system for winning "sport points"
 
 ## Problem Selection Decision Process
 

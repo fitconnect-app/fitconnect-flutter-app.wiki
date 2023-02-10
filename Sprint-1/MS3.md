@@ -4,6 +4,8 @@
 
 The brainstorming process was expanded from the one we did for the [MS2 Deliverable](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2). We employed a divergence strategy (yes, and... strategy) where we started posting ideas in the Miro whiteboard while improving on the previous one. Everyone contributed in their own row and discussed which were the most interesting posts after the fact. We ended up with 10 ideas per person with a grand total of 50 ideas that we can extract from.
 
+After the ideas were posted on the whiteboard, we decided to choose the most important ones that we believed would help to solve the problem and the most viable ones, some were discarded since they were not in line with the purpose of the proposed solution. In the same diagram you can see the most influential (high priority) ideas marked with a yellow star.
+
 The native quality diagram can be found through this [Miro link](https://miro.com/app/board/uXjVPpnnbec=/?share_link_id=939144330582)
 
 However, you can also find screenshots and the pdf file of the brainstorming below:

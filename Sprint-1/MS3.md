@@ -90,3 +90,20 @@ The proposed solution to the problem of is a mobile app that allows users to cre
 One of the main problems we found in the empathy and person maps was that people have difficulty finding someone to do sports with, for this the application allows them to join matches or open sports sessions that are taking place at the moment or at the future with university students, after the first sports session it is possible that they will reschedule another session in the future thus strengthening the union between the users. 
 
 On the other hand, one of the motivations is that the users are recognized for their sports skills for this, the app will also include a sports performance tracking system. Through this system, users will be able to record their exercise activity and earn achievements and "Uniandes Sport" points. These points can be redeemed for rewards or discounts. Additionally, the tracking system will offer users personalized insights into their performance, allowing them to identify areas of improvement and set goals.
+
+Here are some of the possible views that we designed for our application:
+
+#### Home:
+<img width="250" src="uploads/7d3b314a4b8b50d31a1cf973e5e01387/Home.png" alt="Home">
+
+#### Find a event:
+<img width="250" src="uploads/10fa75dbbafa3a6687be1a0e4381c794/Find_a_event.png" alt="Find_a_event">
+
+#### Exercise guide:
+<img width="250" src="uploads/51e7d5d233ba904d1f4a45fe15fc2c71/Exercise_Guide.png" alt="Exercise_Guide">
+
+#### Profile:
+<img width="250" src="uploads/56c10be8e6d4a67ec2890d3e99af7eea/Profile.png" alt="Profile">
+
+#### Login:
+<img width="250" src="uploads/c194eebc3987f94e96cbde4d18fcb728/Login.png" alt="Login">

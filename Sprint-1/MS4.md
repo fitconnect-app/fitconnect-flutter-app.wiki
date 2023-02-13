@@ -8,6 +8,7 @@
 
 |Problems|Alternatives|Solutions|
 |---|---|---|
+|1. I need a way to find a group to play a specific sport that I want, at a time that I'm available|1. I can try messaging in sport WhatsApp groups with the hope that someone will respond to my requests. <br />2. I can try joining Facebook groups and trying to look for people that are available at the same time, but this is time consuming and tedious|A mobile application that can show me who is playing which sport and at which time. Aditionally, it should help me tell those groups that I want to play with them.|
 ||||
 
 ## Context Canvas

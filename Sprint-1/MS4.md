@@ -1,24 +1,29 @@
 # MS4 Deliverable
+
 ## Proposed Problem and Solution
+
 - **Problem:**
 - **Solution:**
+
 ## Analytics Persona
 
 ## Problems, Alternatives, Solutions
 
-|Problems|Alternatives|Solutions|Author|
-|---|---|---|---|
-|I need a way to find a group to play a specific sport that I want, at a time that I'm available|1. I can try messaging in sport WhatsApp groups with the hope that someone will respond to my requests. <br /><br />2. I can try joining Facebook groups and trying to look for people that are available at the same time, but this is time consuming and tedious|A mobile application that can show me who is playing which sport and at which time. Aditionally, it should help me tell those groups that I want to play with them.|Juan Andrés Romero|
-|My group of friends isn't big enough to play some team sports together. There's always one spot missing so we have to restrict our playstyles.|1. We can try asking other people around la caneca, but it seems that everyone is already occupied and no one wants to play with us.<br /><br />2. We have messaged other friends but 9 out of 10 times they are in class and can't attend our training sessions.|A centralized application where I can post my group's activities (where it includes which sport and at which time) and where others can notify us to fill in our empty spots|Juan Andrés Romero|
-|I want to try a new sport, but I don't know where to start.| 1. I can look for instructional videos online or read books about the sport to learn the basics.<br /><br />2. I can ask people I know who play the sport for advice on how to get started.|Join a beginner's class for the sport to learn the basics and meet other beginners who are also learning the sport. This can be offered by volunteer students on the events section in a mobile application. Furthermore, when looking to join a event, the different public events could be filtered by the expected level of mastery in the sport players.|Juan Sebastián Alegría|
-|I have physical limitations that make it difficult for me to find people who can accommodate them during a game at university.|1. I can try to contact organizations that focus on the sport with players that have similar limitations. <br /><br />2. I can ask my physical therapist or doctor for recommendations.|Create an application where I can require help of instructors, trainers, and general sport center team for adapting some spaces, track my health status, or giving extra support while going to La Caneca |Juan Sebastián Alegría|
-|I feel anxious about starting to practice a new sport, I find it really hard to meet new people to teach me and I don't know how to ask my friends|1.I can look for people that have the same problem as me in social networks|Create an app where I can find new people without having the pressure of looking too much before I find someone.|María Camila Gómez| 
-|My group and I can't find a place to play the sport we want to|We could look in university reservation pages|Use an app that gathers all information in one place, so we could find a sport faster than usual|María Camila Gómez| 
-|||||
+| Problems | Alternatives | Solutions | Author |
+|----------|--------------|-----------|--------|
+| I need a way to find a group to play a specific sport that I want, at a time that I'm available | 1. I can try messaging in sport WhatsApp groups with the hope that someone will respond to my requests. <br><br>2. I can try joining Facebook groups and trying to look for people that are available at the same time, but this is time consuming and tedious | A mobile application that can show me who is playing which sport and at which time. Aditionally, it should help me tell those groups that I want to play with them. | Juan Andrés Romero |
+| My group of friends isn't big enough to play some team sports together. There's always one spot missing so we have to restrict our playstyles. | 1. We can try asking other people around la caneca, but it seems that everyone is already occupied and no one wants to play with us.<br><br>2. We have messaged other friends but 9 out of 10 times they are in class and can't attend our training sessions. | A centralized application where I can post my group's activities (where it includes which sport and at which time) and where others can notify us to fill in our empty spots | Juan Andrés Romero |
+| I want to try a new sport, but I don't know where to start. | 1. I can look for instructional videos online or read books about the sport to learn the basics.<br><br>2. I can ask people I know who play the sport for advice on how to get started. | Join a beginner's class for the sport to learn the basics and meet other beginners who are also learning the sport. This can be offered by volunteer students on the events section in a mobile application. Furthermore, when looking to join a event, the different public events could be filtered by the expected level of mastery in the sport players. | Juan Sebastián Alegría |
+| I have physical limitations that make it difficult for me to find people who can accommodate them during a game at university. | 1. I can try to contact organizations that focus on the sport with players that have similar limitations. <br><br>2. I can ask my physical therapist or doctor for recommendations. | Create an application where I can require help of instructors, trainers, and general sport center team for adapting some spaces, track my health status, or giving extra support while going to La Caneca | Juan Sebastián Alegría |
+| I feel anxious about starting to practice a new sport, I find it really hard to meet new people to teach me and I don't know how to ask my friends | 1.I can look for people that have the same problem as me in social networks | Create an app where I can find new people without having the pressure of looking too much before I find someone. | María Camila Gómez |
+| My group and I can't find a place to play the sport we want to | We could look in university reservation pages | Use an app that gathers all information in one place, so we could find a sport faster than usual | María Camila Gómez |
+| <span dir="">I have no recognition in front of my colleagues regarding sports</span> | <span dir="">Voice to voice among players about a player who is very good</span> | <span dir="">An application that provides digital medals to those players with outstanding performances.</span> | Javier Peniche |
+| <span dir="">Sometimes more people come to the games than necessary to be able to play.</span> | <span dir="">One of the players decides to give his place in the game so that those who arrived when the teams were already full can play also.</span> | <span dir="">An application that allows you to see if the number of players in the matches is already complete.</span> | Javier Peniche |
 
 ## Context Canvas
 
 ## Business Questions
+
 ### Type 1
 
 ### Type 2

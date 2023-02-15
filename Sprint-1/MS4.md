@@ -1,8 +1,8 @@
 # MS4 Deliverable
 
-## Proposed Problem and Solution
+## Proposed Problem and Solution Descriptions
 
-- **Problem:**
+- **Problem:** The problem of "Difficulties finding people to practice a sport" refers to the challenge of being unable to find individuals or groups with whom to engage in physical activity or play a particular sport. This issue may arise due to factors such as lack of awareness of available options, limited social network, or scheduling conflicts. It can be a significant barrier to engaging in regular exercise or pursuing athletic interests, potentially leading to decreased motivation and lower overall health and well-being.
 - **Solution:**
 
 ## Analytics Persona

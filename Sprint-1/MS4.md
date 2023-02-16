@@ -34,7 +34,8 @@ Which are the local features that take the longest time to execute? Which part i
 
 _Author: María Camila Gómez Hernández_
 
-**How many times has the user forgotten to attend an event they registered on?** This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
+**How many times has the user forgotten to attend an event they registered on?** 
+Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
 
 _Author: Javier Peniche_
 

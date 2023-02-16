@@ -43,10 +43,6 @@ _Author: Javier Peniche_
 
 Justification: This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 
-- **What are the recommended users to invite to a party or event once created?**
-
-Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
-
 Author: Javier Peniche
 
 - **What are the most frequent hours in which the user attends or creates events?**
@@ -59,11 +55,15 @@ Author: Luis Castro
 
 Justification: This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
+Author: Luis Castro
+
 - **How many times has an event creator completed and not completed with the realization of an event??**
 
 Justification: This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
 
+- **What are the recommended users to invite to a party or event once created?**
 
+Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
 
 
 ### Type 3

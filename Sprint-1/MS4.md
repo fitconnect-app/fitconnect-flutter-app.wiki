@@ -27,7 +27,8 @@
 
 ### Type 1
 
-_Author: TODO_
+_Author: Juan Andrés Romero Colmenares
+- Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?
 
 ### Type 2
 

@@ -28,7 +28,7 @@
 
 _Author: Juan Andrés Romero Colmenares_
 
-- Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?
+- **Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?**
 
 ### Type 2
 
@@ -48,7 +48,7 @@ Justification: So that the user who creates the party or event can invite a grou
 
 Author: Javier Peniche
 
-**What are the most frequent hours in which the user attends or creates events?**
+- **What are the most frequent hours in which the user attends or creates events?**
 
 Justification: recommend existing matches to the user based on their history of played matches
 
@@ -62,9 +62,9 @@ Justification: This will help prioritize the implementation of these functions t
 
 _Author: Maria Camila Gómez Hernandez_
 
-**Which features are being used less than 3 times a week?**
+- **Which features are being used less than 3 times a week?**
 
-**Which is the most used feature and why is it the most used?**\
+- **Which is the most used feature and why is it the most used?**\
 Justification: This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4

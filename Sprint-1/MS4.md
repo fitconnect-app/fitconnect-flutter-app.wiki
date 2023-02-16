@@ -42,6 +42,10 @@ _Author: Javier Peniche_
 
 Justification: This will help people who enter the application what are the interests of other users.
 
+**What are the recommended users to invite to a party or event once created?**
+
+Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
+
 ### Type 3
 
 _Author: Juan Sebastián Alegría_

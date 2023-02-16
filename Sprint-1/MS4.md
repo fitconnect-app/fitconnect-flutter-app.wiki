@@ -34,11 +34,12 @@ _Author: Juan Andrés Romero Colmenares_
 
 _Author: María Camila Gómez Hernández_
 
-- **How many times has the user forgotten to attend an event they registered on?** Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
+- **How many times has the user forgotten to attend an event they registered on?**  
+Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
 
 _Author: Javier Peniche_
 
-- **Which are the most searched/played sports by the user per week?**
+- **Which are the most searched/played sports by the user per week?**  
 
 Justification: This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 

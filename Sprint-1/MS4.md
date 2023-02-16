@@ -40,7 +40,7 @@ _Author: Javier Peniche_
 
 **What are the most searched videos daily/weekly among users?**
 
-Justification: this will help people who enter the application what are the interests of other users.
+Justification: This will help people who enter the application what are the interests of other users.
 
 ### Type 3
 
@@ -48,7 +48,7 @@ _Author: Juan Sebastián Alegría_
 
 **What are the most requested or desired features by users who are looking for sports partners?**
 
-Justification:This will help prioritize the implementation of these functions to improve user satisfaction and retention.
+Justification: This will help prioritize the implementation of these functions to improve user satisfaction and retention.
 
 _Author: Maria Camila Gómez Hernandez_
 

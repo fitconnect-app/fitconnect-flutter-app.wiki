@@ -62,7 +62,8 @@ _Author: Maria Camila Gómez Hernandez_
 
 **Which features are being used less than 3 times a week?**
 
-**Which is the most used feature and why is it the most used?** Justification: This can help us improve said features or discover reasons to improve other features.
+**Which is the most used feature and why is it the most used?**  
+Justification: This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4
 

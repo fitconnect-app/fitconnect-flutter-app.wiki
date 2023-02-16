@@ -34,11 +34,11 @@ Which are the local features that take the longest time to execute? Which part i
 
 _Author: María Camila Gómez Hernández_
 
-How many times the user has forgot to attend an event they registered on?
+**How many times the user has forgot to attend an event they registered on?**
 
 _Author: Javier Peniche_
 
-What are the most searched videos daily/weekly among users?
+**What are the most searched videos daily/weekly among users?**
 
 Justification: this will help people who enter the application what are the interests of other users.
 
@@ -46,19 +46,19 @@ Justification: this will help people who enter the application what are the inte
 
 _Author: Juan Sebastián Alegría_
 
-What are the most requested or desired features by users who are looking for sports partners?
+**What are the most requested or desired features by users who are looking for sports partners?**
 
 Justification:This will help prioritize the implementation of these functions to improve user satisfaction and retention.
 
 _Author: Maria Camila Gómez Hernandez_
 
-Which features are being used less than 3 times a week?
+**Which features are being used less than 3 times a week?**
 
 ### Type 4
 
 _Author: Juan Andrés Romero Colmenares_
 
-What is the distribution of users per sport? We can sell this information to an advertising company so they know who to offer certain ads better?
+**What is the distribution of users per sport? We can sell this information to an advertising company so they know who to offer certain ads better?**
 
 ### Type 5
 

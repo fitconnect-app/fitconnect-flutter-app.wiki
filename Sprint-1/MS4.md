@@ -53,6 +53,12 @@ Author: Javier Peniche
 
 Justification: recommend existing matches to the user based on their history of played matches
 
+Author: Luis Castro
+
+- **How many hours has the user practiced a specific sport during the week?**
+
+Justification: This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
+
 ### Type 3
 
 _Author: Juan Sebastián Alegría_

@@ -44,7 +44,8 @@ _Author: TODO_
 
 ### Type 4
 
-_Author: TODO_
+_Author: Juan Andrés Romero Colmenares_
+What is the distribution of users per sport? We can sell this information to an advertising company so they know who to offer certain ads better?
 
 ### Type 5
 

@@ -59,6 +59,13 @@ Author: Luis Castro
 
 Justification: This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
+- **How many times has an event creator completed and not completed with the realization of an event??**
+
+Justification: This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
+
+
+
+
 ### Type 3
 
 _Author: Juan Sebastián Alegría_

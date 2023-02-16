@@ -46,7 +46,7 @@ Justification: This can help us recommend better information regarding exercises
 
 Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
 
-**What are the most frequent hours in which the user attends or creates matches?**
+**What are the most frequent hours in which the user attends or creates events?**
 
 Justification: recommend existing matches to the user based on their history of played matches
 

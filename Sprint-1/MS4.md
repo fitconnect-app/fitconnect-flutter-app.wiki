@@ -33,6 +33,7 @@ Which are the local features that take the longest time to execute? Which part i
 ### Type 2
 
 _Author: María Camila Gómez Hernández_
+
 How many times the user has forgot to attend an event they registered on?
 
 ### Type 3
@@ -41,7 +42,8 @@ _Author: Juan Sebastián Alegría_
 
 What are the most requested or desired features by users who are looking for sports partners, and how can we prioritize the implementation of these features to improve user satisfaction and retention?
 
-_Author: Maria Camila Gómez Hernandez_
+_Author: Maria Camila Gómez Hernandez_ 
+
 Which features are being used less than 3 times a week?
 
 ### Type 4

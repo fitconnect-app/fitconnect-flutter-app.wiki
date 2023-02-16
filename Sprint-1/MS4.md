@@ -24,6 +24,8 @@
 
 ## Context Canvas
 
+![Persona_analitica](uploads/03d86792d70e71cb4ceaff38c4fc1f78/Persona_analitica.png)
+
 ## Business Questions
 
 ### Type 1

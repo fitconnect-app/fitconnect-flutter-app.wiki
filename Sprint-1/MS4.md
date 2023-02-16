@@ -34,7 +34,7 @@ Which are the local features that take the longest time to execute? Which part i
 
 _Author: María Camila Gómez Hernández_
 
-**How many times the user has forgot to attend an event they registered on?**
+**How many times has the user forgotten to attend an event they registered on?**
 
 _Author: Javier Peniche_
 

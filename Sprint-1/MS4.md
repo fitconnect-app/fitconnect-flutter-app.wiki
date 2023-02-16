@@ -39,9 +39,8 @@ _Author: María Camila Gómez Hernández_
 _Author: Javier Peniche_
 
 **Which are the most searched/played sports by the user per week?**
-This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 
-Justification: This will help people who enter the application what are the interests of other users.
+Justification: This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 
 **What are the recommended users to invite to a party or event once created?**
 

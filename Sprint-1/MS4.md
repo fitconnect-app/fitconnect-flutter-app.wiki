@@ -46,6 +46,8 @@ Justification: This can help us recommend better information regarding exercises
 
 Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
 
+Author: Javier Peniche
+
 **What are the most frequent hours in which the user attends or creates events?**
 
 Justification: recommend existing matches to the user based on their history of played matches
@@ -62,7 +64,7 @@ _Author: Maria Camila Gómez Hernandez_
 
 **Which features are being used less than 3 times a week?**
 
-**Which is the most used feature and why is it the most used?**  
+**Which is the most used feature and why is it the most used?**\
 Justification: This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4

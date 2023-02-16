@@ -46,7 +46,9 @@ Justification: this will help people who enter the application what are the inte
 
 _Author: Juan Sebastián Alegría_
 
-What are the most requested or desired features by users who are looking for sports partners, and how can we prioritize the implementation of these features to improve user satisfaction and retention?
+What are the most requested or desired features by users who are looking for sports partners?
+
+Justification:This will help prioritize the implementation of these functions to improve user satisfaction and retention.
 
 _Author: Maria Camila Gómez Hernandez_
 

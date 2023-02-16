@@ -34,8 +34,7 @@ Which are the local features that take the longest time to execute? Which part i
 
 _Author: María Camila Gómez Hernández_
 
-**How many times has the user forgotten to attend an event they registered on?** 
-Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
+**How many times has the user forgotten to attend an event they registered on?** Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
 
 _Author: Javier Peniche_
 
@@ -46,6 +45,10 @@ Justification: This can help us recommend better information regarding exercises
 **What are the recommended users to invite to a party or event once created?**
 
 Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
+
+**What are the most frequent hours in which the user attends or creates matches?**
+
+Justification: recommend existing matches to the user based on their history of played matches
 
 ### Type 3
 
@@ -59,8 +62,7 @@ _Author: Maria Camila Gómez Hernandez_
 
 **Which features are being used less than 3 times a week?**
 
-**Which is the most used feature and why is it the most used?** 
-Justification: This can help us improve said features or discover reasons to improve other features.
+**Which is the most used feature and why is it the most used?** Justification: This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4
 

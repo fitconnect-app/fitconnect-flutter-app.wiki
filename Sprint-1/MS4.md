@@ -59,7 +59,8 @@ No selected:
 
 Author: Luis Castro
 
-- 
+- How many times has an event creator completed and not completed with the realization of an event? This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
+
 
 ### Type 3
 

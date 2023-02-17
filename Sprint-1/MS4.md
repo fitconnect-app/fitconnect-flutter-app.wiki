@@ -53,10 +53,6 @@ Author: Luis Castro
 
 - How many hours has the user practiced a specific sport during the week? This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
-Author: Luis Castro
-
-- What are the recommended users to invite to a party or event once created? So that the user who creates the party or event can invite a group of people likely to participate in such events.
-
 ### Type 3
 
 _Author: Juan Sebastián Alegría_

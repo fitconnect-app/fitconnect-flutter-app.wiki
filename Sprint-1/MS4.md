@@ -59,7 +59,7 @@ No selected:
 
 Author: Luis Castro
 
-- How many times has an event creator completed and not completed with the realization of an event? This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
+- How many times has an event creator failed to bring the number of people he signed up for the activity? The context is that to create an event, the event creator has to put the number of people who go with it, so that the application knows how many people must complete, this information is useful because when an event creator does not comply with carrying out the people who go with him, the event is incomplete, therefore a warning will be shown to the user when he fails to comply in several events that if he continues with this pattern he will be banned
 
 
 ### Type 3

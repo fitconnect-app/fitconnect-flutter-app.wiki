@@ -30,6 +30,8 @@
 
 [Link](https://drive.google.com/file/d/1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q/view?usp=sharing)
 
+![Context_canvas](uploads/3e3fd4941601aea87201bad4568b4e1b/Context_canvas.jpg)
+
 ## Business Questions
 
 ### Type 1
@@ -39,21 +41,15 @@
 ### Type 2
 
 - _How many times has the user forgotten to attend an event they registered on?_ This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate.
-
 - _Which are the most searched/played sports by the user per week?_ This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
-
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
-
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
-
 - _How many times has an event creator failed to bring the number of people he signed up for the activity?_ The context is that to create an event, the event creator has to put the number of people who go with him, so that the application knows how many people must complete, this information is useful because when an event creator does not comply with carrying out the people who go with him, the event is incomplete, therefore a warning will be shown to the user when he fails to comply in several events that if he continues with this pattern he will be banned
 
 ### Type 3
 
 - _What are the most requested or desired features by users who are looking for sports partners?_ This will help prioritize the implementation of these functions to improve user satisfaction and retention.
-
 - _Which features are being used less than 3 times a week?_
-
 - _Which is the most used feature and why is it the most used?_ This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4
@@ -62,8 +58,7 @@
 
 ### Type 5
 
-- _Which are the most popular sports activities among the app users?_
-How can we leverage this information to improve user engagement and experience, inform partnerships with third-party companies, and potentially increase profitability for the app? (Type 4 - Benefits from data and Type 2 - Direct user experience improvement)
+- _Which are the most popular sports activities among the app users?_ How can we leverage this information to improve user engagement and experience, inform partnerships with third-party companies, and potentially increase profitability for the app? (Type 4 - Benefits from data and Type 2 - Direct user experience improvement)
 
 ## Visualization-Data Map
 

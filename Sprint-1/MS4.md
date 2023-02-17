@@ -55,6 +55,8 @@ Author: Luis Castro
 
 ### Type 3
 
+Selected:
+
 _Author: Juan Sebastián Alegría_
 
 - What are the most requested or desired features by users who are looking for sports partners? This will help prioritize the implementation of these functions to improve user satisfaction and retention.
@@ -63,13 +65,15 @@ _Author: Maria Camila Gómez Hernandez_
 
 - Which features are being used less than 3 times a week?
 
-Author: Luis Castro
-
-- Where do students prefer to consult the sport equipment: with qr code or by searing in the list?. This information lets us know if the qr code scanning feature is useful.
-
 Author: Team
 
 - Which is the most used feature and why is it the most used? This can help us improve said features or discover reasons to improve other features.
+
+Not selected:
+
+Author: Luis Castro
+
+- Where do students prefer to consult the sport equipment: with qr code or by searing in the list?. This information lets us know if the qr code scanning feature is useful.
 
 ### Type 4
 

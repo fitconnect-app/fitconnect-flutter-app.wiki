@@ -59,7 +59,7 @@ No selected:
 
 Author: Luis Castro
 
-- What are the recommended users to invite to a party or event once created? So that the user who creates the party or event can invite a group of people likely to participate in such events.
+- 
 
 ### Type 3
 

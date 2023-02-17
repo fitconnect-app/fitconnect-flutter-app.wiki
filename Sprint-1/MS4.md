@@ -33,64 +33,49 @@
 
 _Author: Juan Andrés Romero Colmenares_
 
-- **Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?**
+- Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?
 
 ### Type 2
 
 _Author: María Camila Gómez Hernández_
 
-- **How many times has the user forgotten to attend an event they registered on?**  
-Justification: This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate
+- How many times has the user forgotten to attend an event they registered on? This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate.
 
 _Author: Javier Peniche_
 
-- **Which are the most searched/played sports by the user per week?**  
-
-Justification: This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
+- Which are the most searched/played sports by the user per week? This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 
 Author: Javier Peniche
 
-- **What are the most frequent hours in which the user attends or creates events?**
-
-Justification: recommend existing matches to the user based on their history of played matches
+- What are the most frequent hours in which the user attends or creates events? Recommend existing matches to the user based on their history of played matches.
 
 Author: Luis Castro
 
-- **How many hours has the user practiced a specific sport during the week?**
-
-Justification: This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
+- How many hours has the user practiced a specific sport during the week? This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
 Author: Luis Castro
 
-- **How many times has an event creator completed and not completed with the realization of an event?**
+- How many times has an event creator completed and not completed with the realization of an event? This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
 
-Justification: This information will be used to give personal achievements to event creators who have a certain number of successful events and to warn people who create events and don't perform them correctly that they may be banned.
-
-- **What are the recommended users to invite to a party or event once created?**
-
-Justification: So that the user who creates the party or event can invite a group of people likely to participate in such events
-
+- What are the recommended users to invite to a party or event once created? So that the user who creates the party or event can invite a group of people likely to participate in such events.
 
 ### Type 3
 
 _Author: Juan Sebastián Alegría_
 
-- **What are the most requested or desired features by users who are looking for sports partners?**
-
-Justification: This will help prioritize the implementation of these functions to improve user satisfaction and retention.
+- What are the most requested or desired features by users who are looking for sports partners? This will help prioritize the implementation of these functions to improve user satisfaction and retention.
 
 _Author: Maria Camila Gómez Hernandez_
 
-- **Which features are being used less than 3 times a week?**
+- Which features are being used less than 3 times a week?
 
-- **Which is the most used feature and why is it the most used?**\
-Justification: This can help us improve said features or discover reasons to improve other features.
+- Which is the most used feature and why is it the most used? This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4
 
 _Author: Juan Andrés Romero Colmenares_
 
-- **What is the distribution of users per sport? We can sell this information to an advertising company so they know who to offer certain ads better**
+- What is the distribution of users per sport? We can sell this information to an advertising company so they know who to offer certain ads better
 
 ### Type 5
 

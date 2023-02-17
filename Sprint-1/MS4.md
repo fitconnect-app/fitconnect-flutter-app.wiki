@@ -50,7 +50,7 @@ Selected:
 
 Not selected: 
 
-- _How many times has an event creator failed to bring the number of people he signed up for the activity?_ The context is that to create an event, the event creator has to put the number of people who go with it, so that the application knows how many people must complete, this information is useful because when an event creator does not comply with carrying out the people who go with him, the event is incomplete, therefore a warning will be shown to the user when he fails to comply in several events that if he continues with this pattern he will be banned
+- _How many times has an event creator failed to bring the number of people he signed up for the activity?_ The context is that to create an event, the event creator has to put the number of people who go with him, so that the application knows how many people must complete, this information is useful because when an event creator does not comply with carrying out the people who go with him, the event is incomplete, therefore a warning will be shown to the user when he fails to comply in several events that if he continues with this pattern he will be banned
 
 ### Type 3
 

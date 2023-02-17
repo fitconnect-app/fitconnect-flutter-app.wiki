@@ -67,6 +67,8 @@ Author: Luis Castro
 
 - Where do students prefer to consult the sport equipment: with qr code or by searing in the list?. This information lets us know if the qr code scanning feature is useful.
 
+Author: Team
+
 - Which is the most used feature and why is it the most used? This can help us improve said features or discover reasons to improve other features.
 
 ### Type 4

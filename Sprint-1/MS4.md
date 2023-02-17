@@ -48,7 +48,7 @@ Selected:
 
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
-No selected: 
+Not selected: 
 
 - _How many times has an event creator failed to bring the number of people he signed up for the activity?_ The context is that to create an event, the event creator has to put the number of people who go with it, so that the application knows how many people must complete, this information is useful because when an event creator does not comply with carrying out the people who go with him, the event is incomplete, therefore a warning will be shown to the user when he fails to comply in several events that if he continues with this pattern he will be banned
 

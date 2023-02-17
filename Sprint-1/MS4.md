@@ -7,7 +7,7 @@
 
 ## Analytics Persona
 
-![Persona_analitica](uploads/03d86792d70e71cb4ceaff38c4fc1f78/Persona_analitica.png)
+![Persona_analitica.drawio](uploads/8a6d3accaa529ea93850203edb135e94/Persona_analitica.drawio.png)
 
 ## Problems, Alternatives, Solutions
 

@@ -64,8 +64,6 @@ Author: Luis Castro
 
 ### Type 3
 
-Selected:
-
 _Author: Juan Sebastián Alegría_
 
 - What are the most requested or desired features by users who are looking for sports partners? This will help prioritize the implementation of these functions to improve user satisfaction and retention.

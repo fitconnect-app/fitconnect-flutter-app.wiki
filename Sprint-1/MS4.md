@@ -30,6 +30,8 @@
 
 [Link](https://drive.google.com/file/d/1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q/view?usp=sharing)
 
+![Context_canvas__1\_](uploads/4633f7b3528156640acf6451af37ec05/Context_canvas__1\_.jpg)
+
 ## Business Questions
 
 ### Type 1

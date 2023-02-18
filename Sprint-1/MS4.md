@@ -30,7 +30,7 @@
 
 [Link](https://drive.google.com/file/d/1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q/view?usp=sharing)
 
-![Context_canvas__1\_](uploads/5359ddc872d2b7b40ee387e1660a6124/Context_canvas__1\_.jpg)
+![Context_canvas.drawio](uploads/221da3deaad0e674ebd21a0b1fa2b184/Context_canvas.drawio.png)
 
 ## Business Questions
 
@@ -64,4 +64,4 @@
 
 [Link to full resolution diagram](https://app.diagrams.net/?title=VD%20Map#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D16FDMTh0In70KyeSGZbUlUHGv-FCC7VFe%26export%3Ddownload)
 
-![VD_Map.drawio](uploads/d1de9097761078ff1d795c6ca3da27da/VD_Map.drawio.png)
+![VD_Map.drawio](uploads/82116c1bbd1e0b48641b373d1ce2ae93/VD_Map.drawio.png)

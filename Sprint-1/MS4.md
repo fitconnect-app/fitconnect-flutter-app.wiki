@@ -60,4 +60,6 @@
 
 ## Visualization-Data Map
 
-[Link](https://drive.google.com/file/d/16FDMTh0In70KyeSGZbUlUHGv-FCC7VFe/view?usp=sharing)
+[Link to full resolution diagram](https://drive.google.com/file/d/16FDMTh0In70KyeSGZbUlUHGv-FCC7VFe/view?usp=sharing)
+
+![VD_Map.drawio](uploads/d1de9097761078ff1d795c6ca3da27da/VD_Map.drawio.png)

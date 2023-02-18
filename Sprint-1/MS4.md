@@ -28,7 +28,7 @@
 
 ## Context Canvas
 
-[Link](https://drive.google.com/file/d/1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q/view?usp=sharing)
+[Link](https://app.diagrams.net/?title=Context%20canvas#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q%26export%3Ddownload)
 
 ![Context_canvas.drawio](uploads/221da3deaad0e674ebd21a0b1fa2b184/Context_canvas.drawio.png)
 

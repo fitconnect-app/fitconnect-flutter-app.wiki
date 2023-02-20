@@ -18,7 +18,7 @@ This is the main wiki page for the Sprint 1 development by the Team 24. Here you
 ## Context Canvas
 
 ## Personas
-## User Personas
+### User Personas
 
 ### Analytic Persona
 

@@ -8,10 +8,10 @@ This is the main wiki page for the Sprint 1 development by the Team 24. Here you
 
 # Sprint 1 Deliverable
 ## Selected Problem, Proposed Solution, Revenue Model and Value Proposal
-- **Problem:**
-- **Solution:**
-- **Revenue Model:**
-- **Value Proposal:**
+- **Problem:** The problem of "Difficulties finding people to practice a sport" refers to the challenge of being unable to find individuals or groups with whom to engage in physical activity or play a particular sport. This issue may arise due to factors such as lack of awareness of available options, limited social network, or scheduling conflicts. It can be a significant barrier to engaging in regular exercise or pursuing athletic interests, potentially leading to decreased motivation and lower overall health and well-being.
+- **Solution:** A mobile app can be a solution to address this problem by providing a platform for Uniandes students to connect with like-minded individuals, checking sports availability in a facility, offer specific tools at the sports center, and notifying them about relevant preferences. This app can help users overcome logistical and social barriers, foster a sense of community, and encourage ongoing engagement in physical activity, promoting improved physical and mental health.
+- **Revenue Model:** The revenue model for the mobile app could be based on a freemium subscription-based model. The basic features of the app, such as browsing for available sports facilities and scheduling events, would be free to use. However, premium features such as access to additional data insights, personalized recommendations, and priority booking could be available for a monthly or annual fee. Additionally, the app could generate revenue through sponsorships or partnerships with local sports centers, equipment providers, or other related companies.
+- **Value Proposal:** The mobile app aims to address the problem of "Difficulties finding people to practice a sport" by providing a platform that connects Uniandes students with other like-minded individuals interested in sports. The app provides users with a range of tools and features to help them overcome logistical and social barriers, making it easier to engage in regular physical activity and pursue athletic interests. By fostering a sense of community, the app can encourage ongoing engagement in physical activity, which can lead to improved physical and mental health. The value proposal of the app is to provide users with a convenient and efficient way to connect with others who share similar interests, find and book available sports facilities, and receive relevant notifications about their preferred sports activities, all in one place.
 
 ## PAS Table
 

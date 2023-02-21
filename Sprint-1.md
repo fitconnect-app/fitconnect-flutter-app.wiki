@@ -28,6 +28,9 @@ This is the main wiki page for the Sprint 1 development by the Team 24. Here you
 | <span dir="">People do not have a schedule or a weekly plan to practice their sports therefore they do not have a reminder of when they are going to practice a sport.</span> | <span dir="">Have a schedule on a sheet where the sports activities that are going to be done are written down, or manually add in a digital calendar when the sports activities are going to be done.</span> | <span dir="">An application that allows you to choose the exercise or sport sessions at the time you want and that gives you a calendar with the activities you selected and also have reminders of when it is going to be carried out.</span> | Luis Castro |
 
 ## Context Canvas
+[Link](https://app.diagrams.net/?title=Context%20canvas#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q%26export%3Ddownload)
+
+![Context_canvas.drawio](uploads/221da3deaad0e674ebd21a0b1fa2b184/Context_canvas.drawio.png)
 
 ## Personas
 ### User Personas

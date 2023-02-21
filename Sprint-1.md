@@ -30,6 +30,7 @@ We have created two personas that represent the types of students who might use 
 ![Persona_2__Doesn_t_play_sports_.drawio](uploads/fb9a4f689a19d68e4b92d23314b2913e/Persona_2__Doesn_t_play_sports_.drawio.png)
 
 ### Analytic Persona
+- Joaquín Mendoza: Joaquín Mendoza is a 30-year-old data scientist and programmer from Bogotá, Colombia. He is a sports enthusiast who is interested in analyzing the impact of sports on students' academic lives and improving the user experience of sports enthusiasts. Joaquín graduated from Universidad de los Andes and has a unique combination of skills and interests that makes him a valuable asset in the world of sports analysis and programming.
 
 ![Persona_analitica.drawio](uploads/8a6d3accaa529ea93850203edb135e94/Persona_analitica.drawio.png)
 

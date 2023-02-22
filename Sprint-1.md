@@ -231,3 +231,10 @@ As a user, I want to find sports events happening near me, so that I can partici
 **Scenario 2:**
 
 As a user, I want to create an account in the app, so that I can access my profile and preferences. The app should allow me to register with my personal information and create a unique username and password.The user opens the app, clicks on the "Register" button, fills in the required fields with their personal information, chooses a username and password, and submits the registration form. The app confirms the registration and directs the user to their profile page.
+
+- #### Juan Andrés Romero:
+**Scenario 1:**  
+As a frequent user of the sports center at Uniandes, I want to check the availability of a particular sports facility and reserve it if it's available, so that I can engage in physical activity without encountering scheduling conflicts. When I open the mobile app and select the "Check Availability" option, I want to be able to select the sports center and the specific facility I want to use. The app should then display the facility's availability, and I should be able to select a time slot that works for me. Once I select the time slot, the app should confirm the reservation and send me a reminder before the reservation time.
+
+**Scenario 2:**  
+As a Uniandes student who enjoys playing soccer, I want to find other like-minded individuals to organize a game with, so that I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "Find Players" option, I want to be able to filter the results to show only those interested in soccer and select a time and location for the game. The app should then send notifications to all relevant users, and those who are available should be able to confirm their attendance. I want to be able to see who will be attending and organize teams.

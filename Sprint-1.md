@@ -198,28 +198,24 @@ We have created two personas that represent the types of students who might use 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td>Low Memory on Mobile Device</td>
+    <td>Accessibility issues for visually impaired users</td>
   </tr>
   <tr>
     <th>Quality Attributes Involved</th>
-    <td>Performance, Usability</td>
+    <td>Accessibility</td>
   </tr>
   <tr>
     <th>App Status and Context</th>
-    <td>A user attempts to use the app on a mobile device with low memory.</td>
+    <td>The user is visually impaired and trying to use the app</td>
   </tr>
   <tr>
     <th>Changes in the Context</th>
-    <td>The user opens the app, but they experience slow performance or crashes due to the limited available memory on their mobile device.</td>
+    <td>The user has trouble reading the text and accessing some of the app's features</td>
   </tr>
   <tr>
     <th>System Reaction to the Changes in the Context</th>
     <td>
-      <ul>
-        <li>The app should have a mechanism for detecting and responding to low memory situations, such as reducing the number of active processes or caching data.</li>
-        <li>The app should provide users with clear guidance (via notifications or a banner) on how to optimize their mobile devices for running the app, such as closing other apps or freeing up memory.</li>
-        <li>The app should also provide clear and concise error messages in case of crashes or other issues caused by low memory to help users identify and resolve problems quickly.</li>
-      </ul>
+       The app offers a "high contrast" mode
     </td>
   </tr>
 </table>

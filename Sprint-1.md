@@ -79,6 +79,7 @@ We have created two personas that represent the types of students who might use 
 ### Type 1
 
 - _Which are the local features that take the longest time to execute? Which part in the code is causing this performance impact?_
+- _How many times has the app crashed over the past week? Which elements are causing the crashes?_
 
 ### Type 2
 

@@ -226,8 +226,8 @@ We have created two personas that represent the types of students who might use 
 - #### Luis Castro:
 **Scenario 1:**
 
-As a user, I want to find sports events happening near me, so that I can participate.The app should show me a list of events happening in my University, with details such as date, time, location, and event type. The user opens the app, clicks on the "Events" button, selects the option to search for events within University, and the app displays a list of events with relevant details. The user can then click on a specific event to view more information or register to participate
+As a user, I want to find sports events happening near me, so that I can participate. The app should show me a list of events happening in my University, with details such as date, time, location, and event type. The user opens the app, clicks on the "Events" button, selects the option to search for events within University, and the app displays a list of events with relevant details. The user can then click on a specific event to view more information or register to participate
 
 **Scenario 2:**
 
-As a user, I want to create an account in the app, so that I can access my profile and preferences. The app should allow me to register with my personal information and create a unique username and password.The user opens the app, clicks on the "Register" button, fills in the required fields with their personal information, chooses a username and password, and submits the registration form. The app confirms the registration and directs the user to their profile page.</td>
+As a user, I want to create an account in the app, so that I can access my profile and preferences. The app should allow me to register with my personal information and create a unique username and password.The user opens the app, clicks on the "Register" button, fills in the required fields with their personal information, chooses a username and password, and submits the registration form. The app confirms the registration and directs the user to their profile page.

@@ -177,19 +177,19 @@ We have created two personas that represent the types of students who might use 
   </tr>
   <tr>
     <th>Quality attributes involved</th>
-    <td>Eventual Connectivity, Resilience, GUI Responsiveness</td>
+    <td>Eventual Connectivity, Resilience</td>
   </tr>
   <tr>
     <th>App status and context</th>
-    <td>The app is tracking the user's performance and uploading it to the server. Function which consumes some network bandwith</td>
+    <td>The user is consulting the information of a soccer game that starts in 15 min, such as the time and the field where it will take place.</td>
   </tr>
   <tr>
     <th>Changes in the context</th>
-    <td>The user travels to an area with poor network coverage or experiences a slow internet connection.</td>
+    <td>The user's internet connection is suddenly lost.</td>
   </tr>
   <tr>
     <th>System reaction to the changes in the context</th>
-    <td>The app detects the slow network connection and temporarily disables features that require high bandwidth. The app displays an informative message to the user to explain the situation and offers alternative ways to access content or perform actions offline. The app may also use caching and other resilience techniques to ensure the app remains usable even in poor network conditions. The app must also maintain GUI responsiveness to ensure the user does not become frustrated with the slow network.</td>
+    <td>The application detects the loss of connection and notifies the user of the problem. Then, the application saves the information of the soccer game in the device so that it can be consulted even without connection.</td>
   </tr>
 </table>
 
@@ -206,7 +206,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
   <tr>
     <th>App Status and Context</th>
-    <td>The user is visually impaired and trying to use the app</td>
+    <td>The user has visual problems and tries to use the application.</td>
   </tr>
   <tr>
     <th>Changes in the Context</th>
@@ -215,7 +215,7 @@ We have created two personas that represent the types of students who might use 
   <tr>
     <th>System Reaction to the Changes in the Context</th>
     <td>
-       The app offers a "high contrast" mode
+       The app offers some of these features to the user, The app offers a "high contrast" mode, larger font size options, and voice-over features to help the user navigate the app with ease.
     </td>
   </tr>
 </table>

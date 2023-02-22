@@ -206,7 +206,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
   <tr>
     <th>App Status and Context</th>
-    <td>The user has visual problems and tries to use the application.</td>
+    <td>The user is visually impaired and trying to use the app</td>
   </tr>
   <tr>
     <th>Changes in the Context</th>

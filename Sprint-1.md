@@ -215,7 +215,7 @@ We have created two personas that represent the types of students who might use 
   <tr>
     <th>System Reaction to the Changes in the Context</th>
     <td>
-       The app offers some of these features to the user, The app offers a "high contrast" mode, larger font size options, and voice-over features to help the user navigate the app with ease.
+       The app offers some of these features to the user, "high contrast" mode, larger font size options, and voice-over features to help the user navigate the app with ease.
     </td>
   </tr>
 </table>

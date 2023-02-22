@@ -138,7 +138,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
-**Scenario 3:**
+**Scenario 2:**
 
 <table>
   <tr>
@@ -170,7 +170,7 @@ We have created two personas that represent the types of students who might use 
 </table>
 
 - #### Luis Castro:
-**Scenario 4:**
+**Scenario 3:**
 <table>
   <tr>
     <th>Scenario name</th>
@@ -194,7 +194,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
-**Scenario 3:**
+**Scenario 4:**
 
 <table>
   <tr>

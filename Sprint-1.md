@@ -167,9 +167,8 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
-## Quality Scenarios
 - #### Luis Castro:
-**Scenario 1:**
+**Scenario 2:**
 <table>
   <tr>
     <th>Scenario name</th>
@@ -193,7 +192,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
-**Scenario 2:**
+**Scenario 3:**
 
 <table>
   <tr>
@@ -219,3 +218,20 @@ We have created two personas that represent the types of students who might use 
     </td>
   </tr>
 </table>
+
+## Functional Scenarios
+
+1.
+
+Need: As a user, I want to find sports events happening near me, so that I can participate.
+
+Expected outcome: The app should show me a list of events happening in my area, with details such as date, time, location, and event type.
+
+Interaction: The user opens the app, clicks on the "Events" button, selects the option to search for events within University, and the app displays a list of events with relevant details. The user can then click on a specific event to view more information or register to participate.
+
+2.
+
+Need: As a user, I want to create an account in the app, so that I can access my profile and preferences.
+Expected outcome: The app should allow me to register with my personal information and create a unique username and password.
+
+Interaction: The user opens the app, clicks on the "Register" button, fills in the required fields with their personal information, chooses a username and password, and submits the registration form. The app confirms the registration and directs the user to their profile page.

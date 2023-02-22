@@ -94,10 +94,12 @@ We have created two personas that represent the types of students who might use 
 - _What are the most requested or desired features by users who are looking for sports partners?_ This will help prioritize the implementation of these functions to improve user satisfaction and retention.
 - _Which features are being used less than 3 times a week?_
 - _Which is the most used feature and why is it the most used?_ This can help us improve said features or discover reasons to improve other features.
+- Is there a sport that is highly requested by users but not yet available in the app?
 
 ### Type 4
 
 - _What is the distribution of users per sport?_ We can sell this information to an advertising company so they know who to offer certain ads better
+- Are there any correlations in the data between user demographics (e.g., age, gender, location) and specific sports or activities? Can we use this information to target specific groups with relevant advertising or partner with companies that cater to those groups?
 
 ### Type 5
 

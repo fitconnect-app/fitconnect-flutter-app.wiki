@@ -227,7 +227,7 @@ We have created two personas that represent the types of students who might use 
 **Scenario 1:**
 A user wants to find sports events and register for one.
 
-As a user, I want to find sports events happening near me, so that I can participate. The app should show me a list of events happening in my University, with details such as date, time, location, and event type. The user opens the app, clicks on the "Events" button, selects the option to search for events within University, and the app displays a list of events with relevant details. The user can then click on a specific event to view more information or register to participate
+As a user, I want to find sports events happening near me, so that I can participate. The app should show me a list of events happening in my University, with details such as date, time, location, and event type. The user opens the app, clicks on the "Events" button, selects the option to search for events within University, and the app displays a list of events with relevant details. The user can then click on a specific event to view more information or register to participate.
 
 **Scenario 2:**
 A user wants to create an account in the application and he registers.

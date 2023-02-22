@@ -166,3 +166,60 @@ We have created two personas that represent the types of students who might use 
     </td>
   </tr>
 </table>
+
+## Quality Scenarios
+- #### Luis Castro:
+**Scenario 1:**
+<table>
+  <tr>
+    <th>Scenario name</th>
+    <td>Slow Network Connection</td>
+  </tr>
+  <tr>
+    <th>Quality attributes involved</th>
+    <td>Eventual Connectivity, Resilience, GUI Responsiveness</td>
+  </tr>
+  <tr>
+    <th>App status and context</th>
+    <td>The app is tracking the user's performance and uploading it to the server. Function which consumes some network bandwith</td>
+  </tr>
+  <tr>
+    <th>Changes in the context</th>
+    <td>The user travels to an area with poor network coverage or experiences a slow internet connection.</td>
+  </tr>
+  <tr>
+    <th>System reaction to the changes in the context</th>
+    <td>The app detects the slow network connection and temporarily disables features that require high bandwidth. The app displays an informative message to the user to explain the situation and offers alternative ways to access content or perform actions offline. The app may also use caching and other resilience techniques to ensure the app remains usable even in poor network conditions. The app must also maintain GUI responsiveness to ensure the user does not become frustrated with the slow network.</td>
+  </tr>
+</table>
+
+**Scenario 2:**
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>Low Memory on Mobile Device</td>
+  </tr>
+  <tr>
+    <th>Quality Attributes Involved</th>
+    <td>Performance, Usability</td>
+  </tr>
+  <tr>
+    <th>App Status and Context</th>
+    <td>A user attempts to use the app on a mobile device with low memory.</td>
+  </tr>
+  <tr>
+    <th>Changes in the Context</th>
+    <td>The user opens the app, but they experience slow performance or crashes due to the limited available memory on their mobile device.</td>
+  </tr>
+  <tr>
+    <th>System Reaction to the Changes in the Context</th>
+    <td>
+      <ul>
+        <li>The app should have a mechanism for detecting and responding to low memory situations, such as reducing the number of active processes or caching data.</li>
+        <li>The app should provide users with clear guidance (via notifications or a banner) on how to optimize their mobile devices for running the app, such as closing other apps or freeing up memory.</li>
+        <li>The app should also provide clear and concise error messages in case of crashes or other issues caused by low memory to help users identify and resolve problems quickly.</li>
+      </ul>
+    </td>
+  </tr>
+</table>

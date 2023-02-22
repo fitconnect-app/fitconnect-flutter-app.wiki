@@ -115,23 +115,23 @@ We have created two personas that represent the types of students who might use 
 **Scenario 1:**
 <table>
   <tr>
-    <td>Scenario name</td>
+    <th>Scenario name</th>
     <td>Slow Network Connection</td>
   </tr>
   <tr>
-    <td>Quality attributes involved</td>
+    <th>Quality attributes involved</th>
     <td>Eventual Connectivity, Resilience, GUI Responsiveness</td>
   </tr>
   <tr>
-    <td>App status and context</td>
+    <th>App status and context</th>
     <td>The app is tracking the user's performance and uploading it to the server. Function which consumes some network bandwith</td>
   </tr>
   <tr>
-    <td>Changes in the context</td>
+    <th>Changes in the context</th>
     <td>The user travels to an area with poor network coverage or experiences a slow internet connection.</td>
   </tr>
   <tr>
-    <td>System reaction to the changes in the context</td>
+    <th>System reaction to the changes in the context</th>
     <td>The app detects the slow network connection and temporarily disables features that require high bandwidth. The app displays an informative message to the user to explain the situation and offers alternative ways to access content or perform actions offline. The app may also use caching and other resilience techniques to ensure the app remains usable even in poor network conditions. The app must also maintain GUI responsiveness to ensure the user does not become frustrated with the slow network.</td>
   </tr>
 </table>

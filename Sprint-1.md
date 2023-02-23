@@ -106,9 +106,9 @@ We have created two personas that represent the types of students who might use 
 - _Which are the most popular sports activities among the app users?_ How can we leverage this information to improve user engagement and experience, inform partnerships with third-party companies, and potentially increase profitability for the app? (Type 4 - Benefits from data and Type 2 - Direct user experience improvement)
 
 ## VD Map
-[Link to full resolution diagram](https://app.diagrams.net/?title=VD%20Map#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D16FDMTh0In70KyeSGZbUlUHGv-FCC7VFe%26export%3Ddownload)
+[Link to full resolution diagram](https://drive.google.com/file/d/1ZCA8pheN4z9sgo-m9bGtXLspNc--gI-9/view?usp=sharing)
 
-![VD_Map.drawio](uploads/82116c1bbd1e0b48641b373d1ce2ae93/VD_Map.drawio.png)
+![VD_Map](uploads/1a8f1d1d5540a254b8565bc6c3415809/VD_Map.jpg)
 
 ## Functional Scenarios
 

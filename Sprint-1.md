@@ -57,7 +57,7 @@ We have created two personas that represent the types of students who might use 
 
 2. María Camila Gómez: 
 - [Empathy Map: Blanca Valencia](https://app.mural.co/t/sisemp5832/m/sisemp5832/1675816791904/77bf3c8db1289767249ee10873de0860bb55bcf0?sender=uf01dd45ebdf0af0470350435)
-![Untitled_2023-02-10_14-36-21](uploads/012a5cbfd5a5d16f1c69ebaf95e3df0d/Untitled_2023-02-10_14-36-21.png)
+![Untitled_2023-02-23_20-39-59](uploads/25f2c9e61afbd79748f99ccdeaf5785c/Untitled_2023-02-23_20-39-59.png)
 
 3. Juan Sebastián Alegría: 
 

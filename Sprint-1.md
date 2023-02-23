@@ -40,7 +40,7 @@ We have created two personas that represent the types of students who might use 
 
 ![Persona_1__Plays_Sports_.drawio](uploads/652989a19ed72423586698a15e71bbd1/Persona_1__Plays_Sports_.drawio.png)
 
-- [Valentina Rojas](https://drive.google.com/file/d/1ugAXXbu8_oGTXFzEfsO1mCBUgVJN5T70/view?usp=sharing): She is an industrial engineer student that doesn't like to do sports but is passionate about volunteering and making a positive impact in her community. She is also interested in using technology to make a difference and is open to exploring new tools and apps that can help her achieve her goals.
+- [Valentina Rojas](https://drive.google.com/file/d/1ugAXXbu8_oGTXFzEfsO1mCBUgVJN5T70/view?usp=sharing): She is an industrial engineer student that would like to do sports but never has tried to do something like that, however she is passionate about volunteering and making a positive impact in her community. She is also interested in using technology to make a difference and is open to exploring new tools and apps that can help her achieve her goals.
 
 ![Persona_2__Doesn_t_play_sports_.drawio](uploads/fb9a4f689a19d68e4b92d23314b2913e/Persona_2__Doesn_t_play_sports_.drawio.png)
 

@@ -221,6 +221,59 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
+- #### Maria Camila Gómez:
+**Scenario 5:**
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>Low screen lightness caused by high environment luminosity </td>
+  </tr>
+  <tr>
+    <th>Quality Attributes Involved</th>
+    <td>Accessibility, usability</td>
+  </tr>
+  <tr>
+    <th>App Status and Context</th>
+    <td>The user is blinded by the amount of light around they and is trying to use the app</td>
+  </tr>
+  <tr>
+    <th>Changes in the Context</th>
+    <td>The user has trouble reading the text and accessing some of the app's features</td>
+  </tr>
+  <tr>
+    <th>System Reaction to the Changes in the Context</th>
+    <td>
+       The system uses device's sensor to increase device brightness to help the user to see better.
+    </td>
+  </tr>
+</table>
+
+**Scenario 6:**
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>Server is receiving too many petitions </td>
+  </tr>
+  <tr>
+    <th>Quality Attributes Involved</th>
+    <td>Performance, availability, usability</td>
+  </tr>
+  <tr>
+    <th>App Status and Context</th>
+    <td>The user is trying to do an action inside the app but its taking too long to get a response</td>
+  </tr>
+  <tr>
+    <th>Changes in the Context</th>
+    <td>Suddenly, the server is overcharged with petitions.</td>
+  </tr>
+  <tr>
+    <th>System Reaction to the Changes in the Context</th>
+    <td>
+       The app notifies the user about increased response times and moves its petition to a queue so the user can continue using the app while the server recovers.
+    </td>
+  </tr>
+</table>
+
 ## Functional Scenarios
 
 - #### Luis Castro:

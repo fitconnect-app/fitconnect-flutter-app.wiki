@@ -83,7 +83,7 @@ We have created two personas that represent the types of students who might use 
 
 ### Type 2
 
-- _How many times has the user forgotten to attend an event they registered on?_ This can help us gather information to improve the UX and see what alternatives are there to improve the attendance rate.
+- _How many times has the user forgotten to attend an event they registered on?_ This question can help us to gather information so we can make decisions about creating reminders for users that forget to attend their activities.
 - _Which are the most searched/played sports by the user per week?_ This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.

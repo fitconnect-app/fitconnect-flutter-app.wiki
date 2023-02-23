@@ -240,3 +240,10 @@ As a frequent user of the sports center at Uniandes, I want to check the availab
 
 **Scenario 2:**  
 As a Uniandes student who enjoys playing soccer, I want to find other like-minded individuals to organize a game with, so that I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "Find Players" option, I want to be able to filter the results to show only those interested in soccer and select a time and location for the game. The app should then send notifications to all relevant users, and those who are available should be able to confirm their attendance. I want to be able to see who will be attending and organize teams.
+
+- #### Maria Camila Gomez:
+**Scenario 1:**  
+As a Uniandes student who enjoys playing soccer, I want to create an event,in order to find people to play with me at a certain time. When I open the mobile app and select the create event option, I want to be able to say announce how many places are available, in which field we are going to play and the time the event is supposed to happen. The app should then publish my event so those who are available should be able to confirm their attendance. I want to be able to see who will be attending and organize teams.
+
+**Scenario 2:**  
+As a Uniandes student who is trying to do sports, I want to find sports guides, so I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "How to use the gym" option in the homepage, I want to be able to look at the available routines and select one to practice on. The app should then show me the video of the routine. I want to be able to pause the video and go back in the routine.

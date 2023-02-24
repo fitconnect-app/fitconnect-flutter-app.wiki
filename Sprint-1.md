@@ -122,7 +122,7 @@ We have created two personas that represent the types of students who might use 
 
 [Link to full resolution diagram](https://drive.google.com/file/d/1ZCA8pheN4z9sgo-m9bGtXLspNc--gI-9/view?usp=sharing)
 
-![VD_Map](uploads/1a8f1d1d5540a254b8565bc6c3415809/VD_Map.jpg)
+![VD_Map.drawio](uploads/8a742487b4b7fa42b8dcf8224f4381f0/VD_Map.drawio.png)
 
 ## Functional Scenarios
 

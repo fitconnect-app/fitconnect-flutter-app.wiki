@@ -276,7 +276,7 @@ We have created two personas that represent the types of students who might use 
 
 ## Functional Scenarios
 
-- #### Luis Castro:
+#### Luis Castro:
 **Scenario 1:**
 A user wants to find sports events and register for one.
 
@@ -287,16 +287,23 @@ A user wants to create an account in the application and he registers.
 
 As a user, I want to create an account in the app, so that I can access my profile and preferences. The app should allow me to register with my personal information and create a unique username and password.The user opens the app, clicks on the "Register" button, fills in the required fields with their personal information, chooses a username and password, and submits the registration form. The app confirms the registration and directs the user to their profile page.
 
-- #### Juan Andrés Romero:
+#### Juan Andrés Romero:
 **Scenario 1:**  
 As a frequent user of the sports center at Uniandes, I want to check the availability of a particular sports facility and reserve it if it's available, so that I can engage in physical activity without encountering scheduling conflicts. When I open the mobile app and select the "Check Availability" option, I want to be able to select the sports center and the specific facility I want to use. The app should then display the facility's availability, and I should be able to select a time slot that works for me. Once I select the time slot, the app should confirm the reservation and send me a reminder before the reservation time.
 
 **Scenario 2:**  
 As a Uniandes student who enjoys playing soccer, I want to find other like-minded individuals to organize a game with, so that I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "Find Players" option, I want to be able to filter the results to show only those interested in soccer and select a time and location for the game. The app should then send notifications to all relevant users, and those who are available should be able to confirm their attendance. I want to be able to see who will be attending and organize teams.
 
-- #### Maria Camila Gomez:
+#### Maria Camila Gomez:
 **Scenario 1:**  
 As a Uniandes student who enjoys playing soccer, I want to create an event,in order to find people to play with me at a certain time. When I open the mobile app and select the create event option, I want to be able to say announce how many places are available, in which field we are going to play and the time the event is supposed to happen. The app should then publish my event so those who are available should be able to confirm their attendance. I want to be able to see who will be attending and organize teams.
 
 **Scenario 2:**  
 As a Uniandes student who is trying to do sports, I want to find sports guides, so I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "How to use the gym" option in the homepage, I want to be able to look at the available routines and select one to practice on. The app should then show me the video of the routine. I want to be able to pause the video and go back in the routine.
+
+#### Juan Alegría:
+**Scenario 1:**
+As a Uniandes student who wants to improve my overall health and fitness, I want to set personal fitness goals and track my progress. When I open the mobile app and select the "Fitness Tracker" option, I want to be able to enter my personal goals, such as losing weight or gaining muscle mass. The app should then display a personalized plan with recommended exercises and a schedule to achieve my goals. I want to be able to track my progress over time and see how close I am to achieving my goals.
+
+**Scenario 2:**
+As a Uniandes student who enjoys practicing different sports, I want to keep track of my progress and see my improvement over time, so that I can stay motivated and reach my fitness goals. When I open the mobile app and select the "My Progress" option, I want to be able to select the sport that I'm practicing and see my performance metrics, such as time, distance, calories burned, and any other relevant information. The app should display a chart or graph that shows my progress over time, so that I can see how I'm improving. Additionally, the app should allow me to set goals for myself and track my progress towards those goals.

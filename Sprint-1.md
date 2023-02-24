@@ -116,6 +116,7 @@ We have created two personas that represent the types of students who might use 
 ### Type 5
 
 - _Which are the most popular sports activities among the app users?_ How can we leverage this information to improve user engagement and experience, inform partnerships with third-party companies, and potentially increase profitability for the app? (Type 4 - Benefits from data and Type 2 - Direct user experience improvement)
+- Which specific features of the app are most commonly used by users who report improvements in their physical and mental health, and how can this information be leveraged to improve user engagement and potentially increase profitability for the app by associating with third parties? (Type 3 - Features analysis and Type 4 - Benefits from data)
 
 ## VD Map
 

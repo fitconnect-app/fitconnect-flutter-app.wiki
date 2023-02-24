@@ -63,7 +63,7 @@ We have created two personas that represent the types of students who might use 
 
 - [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
 
-![Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09](uploads/3f4dc706d43773b72524e415d2e0f602/Empathy_Map_-_John_Jiménez_2023-02-08_15-07-09.png)
+![Empathy_Map_-_John_Jiménez_2023-02-24_16-32-30](uploads/435fc2c94b06f45b816b67f896768d8d/Empathy_Map_-_John_Jiménez_2023-02-24_16-32-30.png)
 
 - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
 

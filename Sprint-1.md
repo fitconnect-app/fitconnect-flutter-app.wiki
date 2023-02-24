@@ -499,6 +499,17 @@ As a Uniandes student who wants to improve my overall health and fitness, I want
 **Scenario 2:**\
 As a Uniandes student who enjoys practicing different sports, I want to keep track of my progress and see my improvement over time, so that I can stay motivated and reach my fitness goals. When I open the mobile app and select the "My Progress" option, I want to be able to select the sport that I am practicing and see my performance metrics, such as time, distance, or calories burned. The app should display a graph that shows my progress over time, so that I can see how I am improving. Additionally, the app should allow me to set goals for myself and track my progress towards those goals.
 
+#### Javier Peniche:
+
+**Scenario 1:**
+
+As a Uniandes student and user of the application, I want to be able to change my profile within the application. When I open the mobile app and select the option with a "Profile" icon, I want to be able to see the attributes that I have within the app and I want to be able to modify them within the app. The app should then show my updated attributes.
+
+**Scenario 2:**
+
+As a Uniandes student who wants to join a sports group, I want to have this option within the application. When I open the mobile app and select the "Teams" option, I filter the teams by characteristics that make the filtered groups akin to my tastes. The app should then display a list of all teams available to universe. I want to finally be able to join a team.
+
+
 ## Ethical reflection video
 
 Here you can find a link to our reflection video:

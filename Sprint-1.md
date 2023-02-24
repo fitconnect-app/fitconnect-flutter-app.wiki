@@ -287,7 +287,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
   <tr>
     <th>App Status and Context</th>
-    <td>The user is viewing data in the app, such as their financial transactions.</td>
+    <td>The user is viewing data in the app, such as their earned points.</td>
   </tr>
   <tr>
     <th>Changes in the Context</th>
@@ -311,7 +311,7 @@ We have created two personas that represent the types of students who might use 
   </tr>
   <tr>
     <th>App Status and Context</th>
-    <td>The user is running an intensive task on the app, such as rendering a large video file.</td>
+    <td>The user is running an intensive task on the app, such as live tracking of activities with multiple sensors.</td>
   </tr>
   <tr>
     <th>Changes in the Context</th>

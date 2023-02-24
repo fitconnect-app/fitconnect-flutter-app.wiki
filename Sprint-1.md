@@ -513,4 +513,4 @@ As a Uniandes student who wants to join a sports group, I want to have this opti
 
 ## Ethical reflection video
 
-Here you can find a link to our reflection video:
+Here you can find a link to our reflection video: [Link](https://youtu.be/r7tZ-i7h9vM)

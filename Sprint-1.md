@@ -376,7 +376,7 @@ We have created two personas that represent the types of students who might use 
 <div>App Status and Context</div></th>
 <td>
 
-<span dir="">A mobile app for finding sports events in universities.</span>
+<span dir="">The user is interacting with the user interface for the first time.</span>
 </td>
 </tr>
 <tr>

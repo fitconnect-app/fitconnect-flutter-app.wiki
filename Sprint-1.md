@@ -46,11 +46,11 @@ We have created two personas that represent the types of students who might use 
 
 - [Ricardo Juárez](https://drive.google.com/file/d/1W6Uw6LNr3rUETTQAYE4XjodSnkO-8Lja/view?usp=sharing): He is an avid sportsman playing soccer and tennis in his free time. He is also into healthy living and tracks his fitness goals using a smartwatch and fitness apps. Ricardo is studying business administration and is a full-time student. He has a part-time job and is very active in student organizations and clubs. He values time management and efficiency, as he wants to be able to balance his academic and personal pursuits.
 
-![Persona_1__Plays_Sports\_.drawio](uploads/652989a19ed72423586698a15e71bbd1/Persona_1__Plays_Sports\_.drawio.png)
+![Persona_1__Plays_Sports_.drawio](uploads/652989a19ed72423586698a15e71bbd1/Persona_1__Plays_Sports_.drawio.png)
 
 - [Valentina Rojas](https://drive.google.com/file/d/1ugAXXbu8_oGTXFzEfsO1mCBUgVJN5T70/view?usp=sharing): She is an industrial engineer student that would like to do sports but never has tried to do something like that, however she is passionate about volunteering and making a positive impact in her community. She is also interested in using technology to make a difference and is open to exploring new tools and apps that can help her achieve her goals.
 
-![Persona_2__Doesn_t_play_sports\_.drawio](uploads/fb9a4f689a19d68e4b92d23314b2913e/Persona_2__Doesn_t_play_sports\_.drawio.png)
+![Persona_2__Doesn_t_play_sports_.drawio](uploads/fb9a4f689a19d68e4b92d23314b2913e/Persona_2__Doesn_t_play_sports_.drawio.png)
 
 ### Analytic Persona
 
@@ -64,7 +64,7 @@ We have created two personas that represent the types of students who might use 
 
 - [Empathy Map: Luccas Rojas](https://app.mural.co/t/elreyzero3436/m/elreyzero3436/1675771872355/6cd05b019e73d1732ff7e0e7b174e8f054892aee?sender=u13eb6f689e273bc756c59471)
 
-![Empathy_Map\_-\_Luccas_Rojas_2023-02-08_17-19-08](uploads/bf73f1af5f22124e13ca247a3ec59462/Empathy_Map\_-\_Luccas_Rojas_2023-02-08_17-19-08.png)
+![Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08](uploads/bf73f1af5f22124e13ca247a3ec59462/Empathy_Map_-_Luccas_Rojas_2023-02-08_17-19-08.png)
 
 2. María Camila Gómez:
 
@@ -74,13 +74,14 @@ We have created two personas that represent the types of students who might use 
 
 - [Empathy Map: John Jiménez](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675861631796/064b733fddca9337f7eb5bb8c7f8e4e46dae2dd6?sender=jalegria8532)
 
-![Empathy_Map\_-\_John_Jiménez_2023-02-24_16-32-30](uploads/435fc2c94b06f45b816b67f896768d8d/Empathy_Map\_-\_John_Jime%CC%81nez_2023-02-24_16-32-30.png)
+![Empathy_Map_-_John_Jiménez_2023-02-24_16-32-30](uploads/435fc2c94b06f45b816b67f896768d8d/Empathy_Map_-_John_Jiménez_2023-02-24_16-32-30.png)
 
 - [Empathy Map: Ana Patiño](https://app.mural.co/t/uniandes0279/m/uniandes0279/1675863085375/be5aa75c777daadb7ea93fee85f2ae32383234e7?sender=jalegria8532)
 
-![Empathy_Map\_-\_Ana_Patiño_2023-02-24_16-21-22](uploads/72841429aecdf56e5105f988f0ea9914/Empathy_Map\_-\_Ana_Patin%CC%83o_2023-02-24_16-21-22.png)
+![Empathy_Map_-_Ana_Patiño_2023-02-24_16-21-22](uploads/72841429aecdf56e5105f988f0ea9914/Empathy_Map_-_Ana_Patiño_2023-02-24_16-21-22.png)
 
 4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269) ![image](uploads/2d5f2d2d99cdd5ffe1cf705ca68a4cbc/image.png)
+
 5. Javier Peniche:
 
    ![Untitled_2023-02-10_12-10-09](uploads/30fc4d4558cc3c1dcac9624daa009d7f/Untitled_2023-02-10_12-10-09.png)

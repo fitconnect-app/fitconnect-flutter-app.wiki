@@ -135,7 +135,7 @@ We have created two personas that represent the types of students who might use 
 <table>
 <tr>
 <th>Scenario name</th>
-<td>Slow Network Connection</td>
+<td>Slow Network Connection after the user moves places</td>
 </tr>
 <tr>
 <th>Quality attributes involved</th>
@@ -192,7 +192,7 @@ We have created two personas that represent the types of students who might use 
 <table>
 <tr>
 <th>Scenario name</th>
-<td>Slow Network Connection</td>
+<td>Lost Network Connection</td>
 </tr>
 <tr>
 <th>Quality attributes involved</th>

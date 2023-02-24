@@ -274,6 +274,55 @@ We have created two personas that represent the types of students who might use 
   </tr>
 </table>
 
+- ### Juan Alegría:
+**Scenario 7:**
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>Incorrect Data Display</td>
+  </tr>
+  <tr>
+    <th>Quality Attributes Involved</th>
+    <td>Accuracy, Usability, Security</td>
+  </tr>
+  <tr>
+    <th>App Status and Context</th>
+    <td>The user is viewing data in the app, such as their financial transactions.</td>
+  </tr>
+  <tr>
+    <th>Changes in the Context</th>
+    <td>The app displays incorrect or outdated data to the user.</td>
+  </tr>
+  <tr>
+    <th>System Reaction to the Changes in the Context</th>
+    <td>The app must ensure that all displayed data is accurate and up-to-date. The app should use secure data storage and transfer protocols to prevent data tampering or hacking. The app should also provide the user with a clear and simple way to report any issues with data accuracy and offer support to resolve any issues. Additionally, the app could use data validation techniques and error handling to prevent incorrect data from being displayed in the first place.</td>
+  </tr>
+</table>
+
+**Scenario 8:**
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>High CPU Usage</td>
+  </tr>
+  <tr>
+    <th>Quality Attributes Involved</th>
+    <td>Performance, Scalability, Reliability</td>
+  </tr>
+  <tr>
+    <th>App Status and Context</th>
+    <td>The user is running an intensive task on the app, such as rendering a large video file.</td>
+  </tr>
+  <tr>
+    <th>Changes in the Context</th>
+    <td>The app's CPU usage spikes, causing the app to slow down or become unresponsive.</td>
+  </tr>
+  <tr>
+    <th>System Reaction to the Changes in the Context</th>
+    <td>The app should be designed to handle high CPU usage and prevent the app from becoming unresponsive or crashing. The app could use techniques such as background processing, optimizing algorithms, or queuing tasks to ensure that the user can continue to use the app even while it is performing intensive tasks.</td>
+  </tr>
+</table>
+
 ## Functional Scenarios
 
 #### Luis Castro:
@@ -302,8 +351,8 @@ As a Uniandes student who enjoys playing soccer, I want to create an event,in or
 As a Uniandes student who is trying to do sports, I want to find sports guides, so I can engage in physical activity and improve my health and well-being. When I open the mobile app and select the "How to use the gym" option in the homepage, I want to be able to look at the available routines and select one to practice on. The app should then show me the video of the routine. I want to be able to pause the video and go back in the routine.
 
 #### Juan Alegría:
-**Scenario 1:**
+**Scenario 1:**\
 As a Uniandes student who wants to improve my overall health and fitness, I want to set personal fitness goals and track my progress. When I open the mobile app and select the "Fitness Tracker" option, I want to be able to enter my personal goals, such as losing weight or gaining muscle mass. The app should then display a personalized plan with recommended exercises and a schedule to achieve my goals. I want to be able to track my progress over time and see how close I am to achieving my goals.
 
-**Scenario 2:**
+**Scenario 2:**\
 As a Uniandes student who enjoys practicing different sports, I want to keep track of my progress and see my improvement over time, so that I can stay motivated and reach my fitness goals. When I open the mobile app and select the "My Progress" option, I want to be able to select the sport that I'm practicing and see my performance metrics, such as time, distance, calories burned, and any other relevant information. The app should display a chart or graph that shows my progress over time, so that I can see how I'm improving. Additionally, the app should allow me to set goals for myself and track my progress towards those goals.

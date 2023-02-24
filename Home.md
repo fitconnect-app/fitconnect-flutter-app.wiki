@@ -15,3 +15,5 @@ Problem 2: Food and wasted time in cafetería central
     - [MS2](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS2)
     - [MS3](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS3)
     - [MS4](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-1/MS4)
+2. [Sprint 2](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-2)
+    - [MS5](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-2/MS5)

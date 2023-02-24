@@ -356,3 +356,7 @@ As a Uniandes student who wants to improve my overall health and fitness, I want
 
 **Scenario 2:**\
 As a Uniandes student who enjoys practicing different sports, I want to keep track of my progress and see my improvement over time, so that I can stay motivated and reach my fitness goals. When I open the mobile app and select the "My Progress" option, I want to be able to select the sport that I am practicing and see my performance metrics, such as time, distance, or calories burned. The app should display a graph that shows my progress over time, so that I can see how I am improving. Additionally, the app should allow me to set goals for myself and track my progress towards those goals.
+
+## Ethical reflection video
+
+Here you can find a link to our reflection video: []()

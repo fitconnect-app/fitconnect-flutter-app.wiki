@@ -36,7 +36,7 @@ This is the main wiki page for the Sprint 1 development by the Team 24. Here you
 
 [Link](https://app.diagrams.net/?title=Context%20canvas#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1JsjONnAACC735NRLxOq-JkDk-QPjiX2Q%26export%3Ddownload)
 
-![Context_canvas.drawio](uploads/221da3deaad0e674ebd21a0b1fa2b184/Context_canvas.drawio.png)
+![Context_canvas__2_](uploads/1911975906ff907768913bd9a08b38cb/Context_canvas__2_.jpg)
 
 ## Personas
 

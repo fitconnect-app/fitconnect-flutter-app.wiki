@@ -121,7 +121,7 @@ We have created two personas that represent the types of students who might use 
 
 [Link to full resolution diagram](https://drive.google.com/file/d/1ZCA8pheN4z9sgo-m9bGtXLspNc--gI-9/view?usp=sharing)
 
-![VD_Map.drawio](uploads/8a742487b4b7fa42b8dcf8224f4381f0/VD_Map.drawio.png)
+![VD_Map](uploads/676f7c2083ec86323172860e8aabd4a4/VD_Map.png)
 
 ## Quality Scenarios
 
@@ -510,4 +510,5 @@ As a Uniandes student who wants to join a sports group, I want to have this opti
 
 ## Ethical reflection video
 
-Here you can find a link to our reflection video: [Link](https://youtu.be/r7tZ-i7h9vM)
+Here you can find a link to our reflection video: 
+- [Link](https://youtu.be/r7tZ-i7h9vM)

@@ -119,7 +119,7 @@ We have created two personas that represent the types of students who might use 
 
 ## VD Map
 
-[Link to full resolution diagram](https://drive.google.com/file/d/1ZCA8pheN4z9sgo-m9bGtXLspNc--gI-9/view?usp=sharing)
+[Link to full resolution diagram](https://app.diagrams.net/#G1ZCA8pheN4z9sgo-m9bGtXLspNc--gI-9)
 
 ![VD_Map](uploads/676f7c2083ec86323172860e8aabd4a4/VD_Map.png)
 

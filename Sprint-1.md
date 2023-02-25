@@ -399,7 +399,7 @@ We have created two personas that represent the types of students who might use 
 
 <div>
 
-<span dir="">The app must provide an accessible and inclusive user interface that accommodates users with various abilities, languages, and cultural backgrounds. The app should use clear and simple language, with easy-to-understand navigation and instructions. The app should also have accessibility features, such as support for screen readers and keyboard navigation, for users with visual or physical impairments. Additionally, the app should support multiple languages and allow users to customize their interface based on their cultural preferences. </span>
+<span dir="">The app must provide an accessible and inclusive user interface that accommodates users with various abilities, languages, and cultural backgrounds. The app should use clear and simple language, with easy-to-understand navigation and instructions. The app should also have accessibility features, such as support for screen readers and keyboard navigation, for users with visual or physical impairments. Additionally, the app should support multiple languages </span>
 
 </div></td>
 </tr>
@@ -458,7 +458,7 @@ We have created two personas that represent the types of students who might use 
 
 <div>
 
-<span dir="">The app must ensure the security and privacy of user data at all times. The app should use strong encryption methods to protect user data, and should have multiple layers of security to prevent unauthorized access. The app should also be able to handle any unexpected system failures or attacks, without compromising the security or privacy of user data. The app should also comply with any relevant data protection regulations, such as GDPR or CCPA.</span>
+<span dir="">The app must ensure the security and privacy of user data at all times. The app should use strong encryption methods to protect user data, and should have multiple layers of security to prevent unauthorized access. The app should also be able to handle any unexpected system failures or attacks, without compromising the security or privacy of user data. </span>
 
 </div></td>
 </tr>

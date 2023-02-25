@@ -80,8 +80,7 @@ We have created two personas that represent the types of students who might use 
 
 ![Empathy_Map_-_Ana_Patiño_2023-02-24_16-21-22](uploads/72841429aecdf56e5105f988f0ea9914/Empathy_Map_-_Ana_Patiño_2023-02-24_16-21-22.png)
 
-4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269) ![image](uploads/2d5f2d2d99cdd5ffe1cf705ca68a4cbc/image.png)
-
+4. Luis Castro: [Empathy Map: Laura Herrera](https://app.mural.co/t/uniandes9101/m/uniandes9101/1675991389120/07eb307fbbd74f4e180f9cda74423e87b453735c?sender=u4806d11e7eaad0b61b288269) ![Untitled_2023-02-25_03-11-26](uploads/cc675e53889257edd29f8f98d144c8a2/Untitled_2023-02-25_03-11-26.png)
 5. Javier Peniche:
 
    ![Untitled_2023-02-10_12-10-09](uploads/30fc4d4558cc3c1dcac9624daa009d7f/Untitled_2023-02-10_12-10-09.png)

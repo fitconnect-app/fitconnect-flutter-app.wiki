@@ -124,8 +124,6 @@ We have created two personas that represent the types of students who might use 
 
 ![VD_Map.drawio](uploads/8a742487b4b7fa42b8dcf8224f4381f0/VD_Map.drawio.png)
 
-## Functional Scenarios
-
 ## Quality Scenarios
 
 - Juan Andrés Romero:

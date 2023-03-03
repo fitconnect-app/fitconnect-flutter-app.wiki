@@ -5,7 +5,8 @@ The mobile app aims to address the problem of "Difficulties finding people to pr
 
 ## Color Pallete
 Colors to use:
-![Captura_de_pantalla_2023-03-03_182834]
+
+![Captura_de_pantalla_2023-03-03_182834](uploads/be380009c89e539cf6769d31a15b18ea/Captura_de_pantalla_2023-03-03_182834.png)
 
 The color palette chosen for this sports and fitness application includes bright and bold shades that convey energy, strength, and vitality, which are all qualities associated with physical fitness and athleticism. The colors were chosen based on their ability to create a visually engaging and cohesive interface that is easy to read and navigate.
 

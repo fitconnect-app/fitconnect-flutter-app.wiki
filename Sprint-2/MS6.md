@@ -30,8 +30,9 @@ Using a combination of Roboto and Nunito fonts in a our app can create a visuall
 ## Icons
 
 ## Prototype Demo
-(uploads/62bb0caf4cfd40f87db8dc2ccceaa322/Captura_de_pantalla_2023-03-03_182834.png)
-Here you can demo our prototype: [Penpot Demo Link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)
+Here you can try a demo from our prototype: [Penpot Demo Link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)
 
 ## Navigational Patterns
+
+
 

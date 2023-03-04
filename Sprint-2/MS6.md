@@ -27,9 +27,13 @@ For our application we have decided to use the fonts Roboto and Nunito for our t
 
 Using a combination of Roboto and Nunito fonts in a our app can create a visually engaging and clear user interface. Roboto is a modern sans-serif font that is easy to read and great for headings, while Nunito is a rounded sans-serif font that is friendly and approachable, and suitable for body text. Together, they can create a visual hierarchy that helps guide the user's attention to important information while maintaining a friendly and approachable feel. The combination of these fonts can help to break up long blocks of text and create a more dynamic and visually interesting interface that is easy to use and navigate.
 
+https://m3.material.io/styles/typography/overview
+
 ## Icons
 
 For our app we're planning on using Material UI Icons because they can improve the user experience by making it easier for users to identify and interact with different parts of the interface. These icons have a simple and intuitive design that is easily recognizable and universally understood. Incorporating Material UI icons can also help to create a consistent and cohesive design language throughout the application, complementing the overall visual style and creating a polished and professional look. Overall, using Material UI icons is a smart choice for a sports and fitness application, as it can improve usability and visual appeal.
+
+https://m3.material.io/styles/icons/overview
 
 ## Prototype Demo
 Here you can try a demo from our prototype: [Penpot Demo Link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)

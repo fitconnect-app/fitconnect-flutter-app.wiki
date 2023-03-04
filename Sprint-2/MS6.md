@@ -29,6 +29,8 @@ Using a combination of Roboto and Nunito fonts in a our app can create a visuall
 
 ## Icons
 
+For our app we're planning on using Material UI Icons because they can improve the user experience by making it easier for users to identify and interact with different parts of the interface. These icons have a simple and intuitive design that is easily recognizable and universally understood. Incorporating Material UI icons can also help to create a consistent and cohesive design language throughout the application, complementing the overall visual style and creating a polished and professional look. Overall, using Material UI icons is a smart choice for a sports and fitness application, as it can improve usability and visual appeal.
+
 ## Prototype Demo
 Here you can try a demo from our prototype: [Penpot Demo Link](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa)
 

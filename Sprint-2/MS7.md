@@ -8,6 +8,11 @@ Furthermore, regarding smart features help a lot with the value proposition by p
 
 On another hand, Context Aware features can help to add value to the app's proposition by providing personalized recommendations based on the real time context of the app. For example, one of these features could suggest the best time of day to engage in physical activity, based on the real time tracking of current sports events. Additionally, another CAS feature such as Friends' Activity Tracking could identify and suggest specific times to play sports based on the user's Friends real time event activities.
 
+## Changes in UI compared to MS6
+After prototyping our new screens for a while, we made the decision to change the color palette.
+
+![newPalette](uploads/6ebeead8c4bbc88e12c4c67132296b40/newPalette.jpeg)
+
 ## App Protoype Views
 For this microsprint we have designed 10 different app views. All of these were created and developed by the whole group. The specific views are the following:
 

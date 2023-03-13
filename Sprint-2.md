@@ -18,7 +18,11 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _Which are the most searched/played sports by the user per week?_ This can help us recommend better information regarding exercises and food to eat during/after playing the sport.
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
+
 ## Analytics Pipeline
+To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firebase, Firebase Analytics, and Firebase Crashlytics within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
+
+## TODO Diagram
 
 ## Architectural Design
 ### Architecture Patterns

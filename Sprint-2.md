@@ -22,7 +22,7 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firebase, Firebase Analytics, and Firebase Crashlytics within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
 
-## TODO Diagram
+Diagram
 
 ## Architectural Design
 ### Architecture Patterns

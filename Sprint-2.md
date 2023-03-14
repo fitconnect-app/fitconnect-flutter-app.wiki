@@ -20,9 +20,16 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
 ## Analytics Pipeline
-To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firebase, Firebase Analytics, and Firebase Crashlytics within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
+To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
 
-Diagram
+
+![image](uploads/32983338fa67866df33aa60836d3e07c/image.png)
+For this pipeline we propose 4 main layers that will handle the data collected:
+
+- **Data Source:** In this case, the data source are our mobile app users. Data is sent from the app usage, which can include a wide range of data points such as user behavior, user demographics, user preferences, performance and analytics metrics and more.
+- **Data Storage:** The data is stored in Firebase's Firestore, which is a cloud-hosted NoSQL database. The data is collected through Firebase Analytics, Crashlytics, and Performance, which are all part of the Firebase platform. Firebase Analytics collects usage and event data, Crashlytics collects data about app crashes and errors, and Performance collects data about app performance.
+- **Data Processing:** Data is then gathered by BigQuery, which is a cloud-based data warehousing and processing platform. BigQuery is used to process and analyze large datasets, and it integrates with many different data sources. In this case, BigQuery is used to process the data from Firebase and prepare it for analysis. Google Data Prep is also used for data processing, which is a data preparation tool that helps clean and transform data for analysis.
+- **Data Visualization:** The final layer in the analytics pipeline is data visualization, which is where the data is presented to an analytics user. In this case, the data is presented via Google Data Studio, which is a data visualization tool that allows us to create interactive dashboards and reports. Data Studio integrates with many different data sources, including BigQuery, making it a great choice for visualizing data from this analytics pipeline.
 
 ## Architectural Design
 ### Architecture Patterns

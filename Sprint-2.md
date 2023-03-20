@@ -47,3 +47,5 @@ Overall we used the MVVM (Provider) Pattern for working in flutter, while the Ja
 1. Authentication (Login and Signup)
 2. Profile view
 3. BPM Heart Monitor (Flutter)
+
+## Ethics Video

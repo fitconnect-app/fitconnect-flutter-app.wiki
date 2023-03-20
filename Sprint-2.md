@@ -32,8 +32,18 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 - **Data Visualization:** The final layer in the analytics pipeline is data visualization, which is where the data is presented to an analytics user. In this case, the data is presented via Google Data Studio, which is a data visualization tool that allows us to create interactive dashboards and reports. Data Studio integrates with many different data sources, including BigQuery, making it a great choice for visualizing data from this analytics pipeline.
 
 ## Architectural Design
+![image](uploads/bc3b428ec28a2e99b2b9835c5c1c8c8e/image.png)
 ### Architecture Patterns
+Overall we used the MVVM (Provider) Pattern for working in flutter, while the Java team worked with an MVC architecture.
+
 ### Design Patterns
+1. MVVM (Provider) and MVC
+2. Repository
+3. Singleton
+4. DTO
+5. Builder
 
 ## Implemented Features
-
+1. Authentication (Login and Signup)
+2. Profile view
+3. BPM Heart Monitor (Flutter)

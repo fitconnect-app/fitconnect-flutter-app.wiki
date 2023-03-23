@@ -39,10 +39,20 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 ### Flutter
 ![image](uploads/2f20f97e733cad11e63e282ab680b5fd/image.png)
 
-### Architecture Patterns
-Overall we used the MVVM (Provider) Pattern for working in flutter, while the Java team worked with an MVC architecture.
+### Diagram Rationale
+- Java team:
 
-### Design Patterns
+The Java team has opted for the Model-View-Controller (MVC) pattern in their software architecture diagram. The MVC pattern is a widely-used design pattern that separates the concerns of an application into three components: the model, the view, and the controller. The model represents the data and business logic of the application, the view represents the user interface, and the controller acts as the mediator between the two. By separating the concerns of the application in this way, the Java team has made their application more modular, maintainable, and scalable.
+
+In addition, the Java team has implemented the Repository pattern to access Firebase, which provides a layer of abstraction between the database and the application. This allows for easy integration with other data sources in the future. The use of Data Transfer Objects (DTOs) ensures that the model is not tightly coupled to the database structure, making it easier to make changes to the database schema without affecting the application's code. Factories are also used to handle the construction of DTO and Model classes, providing an additional layer of abstraction and making it easy to add new data types to the application. Finally, the Java team has implemented the Singleton pattern to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts
+
+- Flutter team:
+
+The Flutter team has decided to use the Model-View-ViewModel (MVVM) pattern with the Provider implementation for their software architecture diagram. The MVVM pattern is similar to the MVC pattern in that it separates the concerns of an application into three components: the model, the view, and the view model. However, in the MVVM pattern, the view model acts as an intermediary between the view and the model, which makes it easier to update the user interface in response to changes in the model. By using Provider, the Flutter team has also ensured that their application is reactive, meaning that the UI updates automatically when the underlying data changes.
+
+As with the Java team's architecture, the Flutter team has implemented the Repository pattern to access Firebase, providing a layer of abstraction between the database and the application. DTOs are used to handle the data and ensure that the model is not tightly coupled to the database structure, and factories are used to handle the construction of DTO and Model classes, providing an additional layer of abstraction and making it easy to add new data types to the application. The Singleton pattern is used to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts.
+
+### Design Patterns Used
 1. MVVM (Provider) and MVC
 2. Repository
 3. Singleton

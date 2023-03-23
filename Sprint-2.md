@@ -31,8 +31,14 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 - **Data Processing:** Data is then gathered by BigQuery, which is a cloud-based data warehousing and processing platform. BigQuery is used to process and analyze large datasets, and it integrates with many different data sources. In this case, BigQuery is used to process the data from Firebase and prepare it for analysis. Google Data Prep is also used for data processing, which is a data preparation tool that helps clean and transform data for analysis.
 - **Data Visualization:** The final layer in the analytics pipeline is data visualization, which is where the data is presented to an analytics user. In this case, the data is presented via Google Data Studio, which is a data visualization tool that allows us to create interactive dashboards and reports. Data Studio integrates with many different data sources, including BigQuery, making it a great choice for visualizing data from this analytics pipeline.
 
-## Architectural Design
-![image](uploads/bc3b428ec28a2e99b2b9835c5c1c8c8e/image.png)
+## Components Diagram
+
+### Java
+![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)
+
+### Flutter
+![image](uploads/2f20f97e733cad11e63e282ab680b5fd/image.png)
+
 ### Architecture Patterns
 Overall we used the MVVM (Provider) Pattern for working in flutter, while the Java team worked with an MVC architecture.
 
@@ -41,11 +47,13 @@ Overall we used the MVVM (Provider) Pattern for working in flutter, while the Ja
 2. Repository
 3. Singleton
 4. DTO
-5. Builder
+5. Factory
 
 ## Implemented Features
 1. Authentication (Login and Signup)
-2. Profile view
-3. BPM Heart Monitor (Flutter)
+2. List Events
+3. Create Event
+5. Profile view
+4. BPM Heart Monitor (Flutter)
 
 ## Ethics Video

@@ -66,11 +66,27 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 4. DTO
 5. Factory
 
-## Implemented Features
-1. Authentication (Login and Signup)
-2. List Events
-3. Create Event
-5. Profile view
-4. BPM Heart Monitor (Flutter)
+## Personal Contributions and Implemented Features
+
+### Flutter Team
+Juan Andrés Romero:
+- Home View
+- Stats view and features (Type 2 BQs display)
+- Profile View
+- BPM Monitor view and features
+- Firebase Singleton implementation
+
+Juan Sebastián Alegría:
+- Authentication view and features (Login/signup)
+- List Events view
+- Icon selection and importing
+- User model, DTO and Repository implementation
+
+Luis Castro
+- Create Event view and features
+- Event details view and features
+- Event model, DTO and Repository implementation
+
+### Java team
 
 ## Ethics Video

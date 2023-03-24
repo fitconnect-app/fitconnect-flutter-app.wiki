@@ -6,7 +6,13 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - [MS6](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-2/MS6)
 - [MS7](https://gitlab.com/ISIS3510_202310_Team24/wiki/-/wikis/Sprint-2/MS7)
 
+## GitLab Repositories
+
+- [Flutter](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/tree/main)
+- [Java](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/tree/main)
+
 # Sprint 2 Deliverable
+
 ## Implemented Business Questions
 ### Type 1
 
@@ -37,7 +43,7 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 ![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)
 
 ### Flutter
-![image](uploads/e6039d58914d018e7f310232d2fdc69e/image.png)
+![image](uploads/2f20f97e733cad11e63e282ab680b5fd/image.png)
 
 ### Diagram Rationale
 - Java team:
@@ -66,16 +72,9 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 4. DTO
 5. Factory
 
-## Personal Contributions and Implemented Features
 
-### Flutter Team
 
-At the Flutter team, we prioritize following the best Git Flow practices by creating separate branches for each feature or fix, which are then merged onto the development branch. Additionally, we link these branches with relevant issues and conduct Pull Request reviews amongst our team members. Our team also engages in discussions such as the one found at this [link](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests/14#note_1326088548).
-
-![Screenshot_2023-03-24_at_4.36.59_PM](uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png)
-
-#### General tasks by team member
-##### Juan Andrés Romero
+#### Juan Andrés Romero
 - Home View
 - Stats view and features (Type 2 BQs display)
 - Profile View
@@ -84,7 +83,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
 
-##### Juan Sebastián Alegría
+#### Juan Sebastián Alegría
 - Authentication view and features (Login/signup)
 - List Events view
 - Icon selection and importing
@@ -92,7 +91,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran)
 
-##### Luis Castro
+#### Luis Castro
 - Create Event view and features
 - Event details view and features
 - Event model, DTO and Repository implementation

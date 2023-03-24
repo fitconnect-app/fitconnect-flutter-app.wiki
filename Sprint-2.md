@@ -69,7 +69,13 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 ## Personal Contributions and Implemented Features
 
 ### Flutter Team
-#### Juan Andrés Romero
+
+At the Flutter team, we prioritize following the best Git Flow practices by creating separate branches for each feature or fix, which are then merged onto the development branch. Additionally, we link these branches with relevant issues and conduct Pull Request reviews amongst our team members. Our team also engages in discussions such as the one found at this [link](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests/14#note_1326088548).
+
+![Screenshot_2023-03-24_at_4.36.59_PM](uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png)
+
+#### General tasks by team member
+##### Juan Andrés Romero
 - Home View
 - Stats view and features (Type 2 BQs display)
 - Profile View
@@ -78,7 +84,7 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
 
-#### Juan Sebastián Alegría
+##### Juan Sebastián Alegría
 - Authentication view and features (Login/signup)
 - List Events view
 - Icon selection and importing
@@ -86,7 +92,7 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran)
 
-#### Luis Castro
+##### Luis Castro
 - Create Event view and features
 - Event details view and features
 - Event model, DTO and Repository implementation

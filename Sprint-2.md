@@ -37,7 +37,7 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 ![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)
 
 ### Flutter
-![image](uploads/2f20f97e733cad11e63e282ab680b5fd/image.png)
+![image](uploads/e6039d58914d018e7f310232d2fdc69e/image.png)
 
 ### Diagram Rationale
 - Java team:

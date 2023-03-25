@@ -41,12 +41,16 @@ Analyze and fix crashes: Reviewed crash details in the Firebase Crashlytics cons
 Test and validate the solutions: After fixing the issues in the code, I did extensive testing to make sure the crashes no longer occurred. Also, I continued to monitor the Firebase Crashlytics console to make sure no new crashes were being reported.
 
 By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
+
+<img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="500" alt="view"><br>
 In this image we can see that there were 567 failures in the last week
-- ![image](uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png)
+
+<img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="500" alt="project_files"><br>
 In this image we can see where these failures are being caused, in which project files
-- ![image](uploads/33cb885f827e89ed9de5e0e3c6538df5/image.png)
+
+<img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
 Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.
-- ![image](uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png)
+
 
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:

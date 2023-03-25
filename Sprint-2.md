@@ -68,20 +68,20 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 
 ### Design Patterns Used
 1. Repository<br>
-<img src="uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png" width="300" height="600" alt="Repository"><br>
+<img src="uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png" width="500" height="600" alt="Repository"><br>
 2. DTO<br>
-<img src="uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png" width="300" height="600" alt="eventDTO"><br>
+<img src="uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png" width="500" height="600" alt="eventDTO"><br>
 3. MVVM (Provider) and MVC<br>
 Model<br>
-<img src="uploads/9214a76dcd88030e318ed704f02131b2/model.png" width="300" height="600" alt="model"><br>
+<img src="uploads/9214a76dcd88030e318ed704f02131b2/model.png" width="500" height="600" alt="model"><br>
 View Model<br>
-<img src="uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png" width="300" height="600" alt="viewModel"><br>
+<img src="uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png" width="500" height="600" alt="viewModel"><br>
 View<br>
-<img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="300" height="600" alt="view"><br>
+<img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="500" height="600" alt="view"><br>
 4. Factory<br>
-<img src="uploads/e74612edaa30745312130b909b36e1aa/Factory.png" width="300" height="600" alt="Factory"><br>
+<img src="uploads/e74612edaa30745312130b909b36e1aa/Factory.png" width="500" height="600" alt="Factory"><br>
 5. Singleton<br>
-<img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="300" height="600" alt="Singleton">
+<img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="500" height="600" alt="Singleton"><br>
 
 
 

@@ -8,8 +8,8 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 
 ## GitLab Repositories
 
-- [Flutter](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/tree/main)
-- [Java](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/tree/main)
+- [Flutter](https://gitlab.com/ISIS3510_202310_Team24/flutter/)
+- [Java](https://gitlab.com/ISIS3510_202310_Team24/android-java/)
 
 # Sprint 2 Deliverable
 

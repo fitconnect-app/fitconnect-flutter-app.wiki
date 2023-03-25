@@ -124,6 +124,8 @@ Factory|  Singleton
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 ## Ethics Video
 
+In this [YouTube link](https://www.youtube.com/watch?v=nv1leWl3LxY) you can check our ethical thoughts about our project. 
+
 # Microsprint Addendums
 
 ## Value Proposition and how the smart features and CAS generate value

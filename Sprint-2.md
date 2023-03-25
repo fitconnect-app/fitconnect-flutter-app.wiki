@@ -171,8 +171,9 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 ##### Juan Sebastián Alegría
 - Authentication view and features (Login/signup)
 - List Events view
-- Icon selection and importing
 - User model, DTO and Repository implementation
+- Icon selection and importing
+- Firebase Performance Dashboard Integration: (BQ type 2) Which are the local features that take the longest time to execute compared to the average execution time? Which part in the code is causing this performance impact?
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran)
 

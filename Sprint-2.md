@@ -69,9 +69,14 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 ### Design Patterns Used
 1. MVVM (Provider) and MVC
 2. Repository
-3. Singleton
-4. DTO
-5. Factory
+![Repository](uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png)
+3. DTO
+![eventDTO](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
+4. Factory
+![Factory](uploads/e74612edaa30745312130b909b36e1aa/Factory.png)
+5. Singleton
+![Signleton](uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png)
+
 
 
 

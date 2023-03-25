@@ -41,7 +41,7 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 (You can click on the diagrams to open them at full resolution)
 
 ### Java
-![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)
+![image](uploads/766ede6a369a89d359d07607bea6a41e/Architecture_Diagram_FitConnect-For_Java.drawio.png)
 
 ### Flutter
 ![image](uploads/e6039d58914d018e7f310232d2fdc69e/image.png)
@@ -49,9 +49,9 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 ### Diagram Rationale
 - Java team:
 
-The Java team has opted for the Model-View-Controller (MVC) pattern in their software architecture diagram. The MVC pattern is a widely-used design pattern that separates the concerns of an application into three components: the model, the view, and the controller. The model represents the data and business logic of the application, the view represents the user interface, and the controller acts as the mediator between the two. By separating the concerns of the application in this way, the Java team has made their application more modular, maintainable, and scalable.
+The Java team has opted for the Model-View-ViewModel pattern in their software architecture diagram. The MVVM pattern separates the concerns of an application into three components: the model, the view, and the view model. The model represents the data and business logic of the application, the view represents the user interface, and the view model acts as an intermediary between the view and the model, which makes it easier to update the user interface in response to changes in the model. By separating the concerns of the application in this way, the Java team has made their application more modular, maintainable, and scalable.
 
-In addition, the Java team has implemented the Repository pattern to access Firebase, which provides a layer of abstraction between the database and the application. This allows for easy integration with other data sources in the future. The use of Data Transfer Objects (DTOs) ensures that the model is not tightly coupled to the database structure, making it easier to make changes to the database schema without affecting the application's code. Factories are also used to handle the construction of DTO and Model classes, providing an additional layer of abstraction and making it easy to add new data types to the application. Finally, the Java team has implemented the Singleton pattern to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts
+In addition, the Java team has implemented the Repository pattern to access Firebase, which provides a layer of abstraction between the database and the application. This allows for easy integration with other data sources in the future. The use of Data Transfer Objects (DTOs) ensures that the model is not tightly coupled to the database structure, making it easier to make changes to the database schema without affecting the application's code. Finally, the Java team has implemented the Singleton pattern to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts
 
 - Flutter team:
 
@@ -71,7 +71,7 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 <img src="uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png" width="500" alt="Repository"><br>
 2. DTO<br>
 <img src="uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png" width="500" alt="eventDTO"><br>
-3. MVVM (Provider) and MVC<br>
+3. MVVM (Provider) and MVVM<br>
 Model<br>
 <img src="uploads/9214a76dcd88030e318ed704f02131b2/model.png" width="500" alt="model"><br>
 View Model<br>
@@ -83,7 +83,7 @@ View<br>
 5. Singleton<br>
 <img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="500" alt="Singleton"><br>
 
-
+### Flutter team
 #### Juan Andrés Romero
 - Home View
 - Stats view and features (Type 2 BQs display)
@@ -111,7 +111,14 @@ View<br>
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
 
 ### Java team
-
+#### Maria Camila Gómez
+- Auth features and views (login/signup)
+- Crashlytics and performance analysis feature (BQ type 1).
+- MVVM implementation
+- Singleton implementation
+- Models, DTO and repository implementation
+- [Assigned issues] (https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
+- [Merge issues] (https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 ## Ethics Video
 
 # Microsprint Addendums

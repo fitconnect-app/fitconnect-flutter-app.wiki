@@ -67,11 +67,15 @@ Furthermore, both teams have chosen to process their data using Google's BigQuer
 Finally, both teams are using Google's Data Studio to display their data in a user-friendly way. By using Data Studio, both teams are able to easily create visualizations of their data that can be shared with others.
 
 ### Design Patterns Used
-1. MVVM (Provider) and MVC
-2. Repository
+1. Repository
 ![Repository](uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png)
-3. DTO
+2. DTO
 ![eventDTO](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
+3. MVVM (Provider) and MVC
+View Model
+![viewModel](uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png)
+View
+![view](uploads/cadf6303c6aaaa5b705741d642828240/view.png)
 4. Factory
 ![Factory](uploads/e74612edaa30745312130b909b36e1aa/Factory.png)
 5. Singleton

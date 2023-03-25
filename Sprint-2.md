@@ -70,6 +70,10 @@ Finally, we showed the user how many hours they had practiced a specific sport d
 
 You can see an example of this dashboard in action below:
 
+<img src="uploads/5045801f7961aedb385121120895e793/Screenshot_2023-03-25-17-19-31-61_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
+
+<img src="uploads/6da35f23b78ca6f20cf6bf818125262b/Screenshot_2023-03-25-17-19-35-82_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
+
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
 

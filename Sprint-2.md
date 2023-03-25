@@ -49,6 +49,7 @@ In this image we can see that there were 567 failures in the last week
 
 <img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="500" alt="project_files"><br>
 In this image we can see where these failures are being caused, in which project files
+![image](uploads/2a6bc978ca99f322168f5426991acb65/image.png)
 
 <img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
 Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.

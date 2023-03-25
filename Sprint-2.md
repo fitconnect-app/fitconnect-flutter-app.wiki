@@ -195,9 +195,32 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - Context aware feature: Landscape and vertical design depending of orientation.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+
 ## Ethics Video
 
-In this [YouTube link](https://www.youtube.com/watch?v=nv1leWl3LxY) you can check our ethical thoughts about our project. 
+In this [YouTube link](https://www.youtube.com/watch?v=nv1leWl3LxY) you can check our ethical thoughts about our project.
+
+
+## FitConnect Working App Screenshots
+
+### Flutter Team
+
+Log In|Sign Up|Home 1|Home 2!
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+![Screenshot_2023-03-25-17-17-18-13_657c91132dd0c6c6f27ad33f666ec13e](uploads/4d3ac56d0d7d81b64c0870b9c6790c84/Screenshot_2023-03-25-17-17-18-13_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-17-22-10_657c91132dd0c6c6f27ad33f666ec13e](uploads/b47faa27022709331ec228effc704db8/Screenshot_2023-03-25-17-17-22-10_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-17-36-54_657c91132dd0c6c6f27ad33f666ec13e](uploads/a83be749e61d818b2a9f2e25b487efc9/Screenshot_2023-03-25-17-17-36-54_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-17-49-73_657c91132dd0c6c6f27ad33f666ec13e](uploads/94cea603838ebbd4ff4cf54805a169f7/Screenshot_2023-03-25-17-17-49-73_657c91132dd0c6c6f27ad33f666ec13e.jpg)
+
+Profile|List Events|Create Event|Event Details
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+![Screenshot_2023-03-25-17-17-55-83_657c91132dd0c6c6f27ad33f666ec13e](uploads/d8ad74da29ccfdb87afe7ad2dd7beb37/Screenshot_2023-03-25-17-17-55-83_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-18-01-20_657c91132dd0c6c6f27ad33f666ec13e](uploads/9f607bcb1691dd5112b5cad303b50e8f/Screenshot_2023-03-25-17-18-01-20_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-18-07-86_657c91132dd0c6c6f27ad33f666ec13e](uploads/4af269eb74201ef20c8e1723f5e6881b/Screenshot_2023-03-25-17-18-07-86_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-18-22-45_657c91132dd0c6c6f27ad33f666ec13e](uploads/850fcf9b73027554c52b38115db41f45/Screenshot_2023-03-25-17-18-22-45_657c91132dd0c6c6f27ad33f666ec13e.jpg)
+
+Event Details (joined)|Leave Event|BPM Monitor (disabled)|BPM Monitor (enabled)
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+![Screenshot_2023-03-25-17-18-30-08_657c91132dd0c6c6f27ad33f666ec13e](uploads/1bd8514ebfa7bed2176de719cc608246/Screenshot_2023-03-25-17-18-30-08_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-18-33-80_657c91132dd0c6c6f27ad33f666ec13e](uploads/a3ce996f64d3c3078782640814bc752f/Screenshot_2023-03-25-17-18-33-80_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-18-57-35_657c91132dd0c6c6f27ad33f666ec13e](uploads/3898115240ff69e5afecf8ea05c42eea/Screenshot_2023-03-25-17-18-57-35_657c91132dd0c6c6f27ad33f666ec13e.jpg)|![Screenshot_2023-03-25-17-19-24-52_657c91132dd0c6c6f27ad33f666ec13e](uploads/1d066e2b9ad7849ab63f815401ce888f/Screenshot_2023-03-25-17-19-24-52_657c91132dd0c6c6f27ad33f666ec13e.jpg)
+
+**Stats View** 
+
+<img src="uploads/5045801f7961aedb385121120895e793/Screenshot_2023-03-25-17-19-31-61_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
+<img src="uploads/6da35f23b78ca6f20cf6bf818125262b/Screenshot_2023-03-25-17-19-35-82_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
 
 # Microsprint Addendums
 

@@ -121,7 +121,10 @@ Factory|  Singleton
 At the Flutter team, we prioritize following the best Git Flow practices by creating separate branches for each feature or fix, which are then merged onto the development branch. Additionally, we link these branches with relevant issues and conduct Pull Request reviews amongst our team members. Our team also engages in discussions such as the one found at this [link](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests/14#note_1326088548).
 
 ![Screenshot_2023-03-24_at_4.36.59_PM](uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png)
-<img style="margin-left: 100px;" src="uploads/14b8ad481f95dc89a6ab54293c0951c0/image.png" width="700" alt="view"><br>
+<div style="margin-left: 20px;">
+  <img src="uploads/14b8ad481f95dc89a6ab54293c0951c0/image.png" width="700" alt="view"><br>
+</div>
+
 
 #### General tasks by team member
 

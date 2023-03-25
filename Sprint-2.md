@@ -25,7 +25,7 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
-# How many times has the app crashed over the past week? Which elements are causing the crashes? (Luis Castro)
+### How many times has the app crashed over the past week? Which elements are causing the crashes? (Luis Castro)
 
 Set up and integrate Firebase Crashlytics into your app: 
 
@@ -45,12 +45,12 @@ Test and validate the solutions: After fixing the issues in the code, I did exte
 By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
 
 
-In this image we can see that there were 567 failures in the last week.
+In this image we can see that there were 567 failures in the last week.<br>
 
 <img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="700" alt="project_files"><br>
-In this image we can see where these failures are being caused, in which project files.
+In this image we can see where these failures are being caused, in which project files.<br>
 <img src="uploads/2a6bc978ca99f322168f5426991acb65/image.png" width="700" alt="view"><br>
-Lastly, we can see how many users of the application this fail is affecting, the error and a possible solution.
+Lastly, we can see how many users of the application this fail is affecting, the error and a possible solution.<br>
 <img src="uploads/b876c16e5aaa41b3ef02e4dee7eedaa3/image.png" width="700" alt="bug_report"><br>
 
 ## Analytics Pipeline

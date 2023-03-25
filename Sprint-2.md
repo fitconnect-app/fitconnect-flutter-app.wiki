@@ -50,10 +50,8 @@ In this image we can see that there were 567 failures in the last week
 <img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="500" alt="project_files"><br>
 In this image we can see where these failures are being caused, in which project files
 <img src="uploads/2a6bc978ca99f322168f5426991acb65/image.png" width="500" alt="view"><br>
-
-<img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
 Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.
-
+<img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
 
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:

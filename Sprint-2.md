@@ -38,6 +38,7 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 - **Data Visualization:** The final layer in the analytics pipeline is data visualization, which is where the data is presented to an analytics user. In this case, the data is presented via Google Data Studio, which is a data visualization tool that allows us to create interactive dashboards and reports. Data Studio integrates with many different data sources, including BigQuery, making it a great choice for visualizing data from this analytics pipeline.
 
 ## Components Diagram
+(You can click on the diagrams to open them at full resolution)
 
 ### Java
 ![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)

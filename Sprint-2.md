@@ -44,12 +44,12 @@ Test and validate the solutions: After fixing the issues in the code, I did exte
 
 By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
 
-<img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="500" alt="view"><br>
+
 In this image we can see that there were 567 failures in the last week
 
 <img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="500" alt="project_files"><br>
 In this image we can see where these failures are being caused, in which project files
-![image](uploads/2a6bc978ca99f322168f5426991acb65/image.png)
+<img src="uploads/2a6bc978ca99f322168f5426991acb65/image.png" width="500" alt="view"><br>
 
 <img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
 Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.

@@ -27,7 +27,7 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 
 ### How many times has the app crashed over the past week? Which elements are causing the crashes? (Luis Castro)
 
-Set up and integrate Firebase Crashlytics into your app: 
+- Set up and integrate Firebase Crashlytics into your app: 
 
 <img src="uploads/9c62e0423fc5eaf503145a4dcffe901d/ray-so-export__3_.png" width="600" alt="image_name"><br>
 

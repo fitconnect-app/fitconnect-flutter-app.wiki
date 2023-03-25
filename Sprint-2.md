@@ -26,6 +26,7 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
 ## Answers to Business Questions
+### Type 1
 #### How many times has the app crashed over the past week? Which elements are causing the crashes? 
 
 - Set up and integrate Firebase Crashlytics into your app: 
@@ -33,20 +34,20 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 <img src="uploads/9c62e0423fc5eaf503145a4dcffe901d/ray-so-export__3_.png" width="600" alt="image_name"><br>
 
 
-- Testing Crashlytics: I verified that Crashlytics was working correctly in my app by forcing a crash and checking the Crashlytics dashboard in the Firebase console.
+- Testing Crashlytics: We verified that Crashlytics was working correctly in our app by forcing a crash and checking the Crashlytics dashboard in the Firebase console.
 
-- Monitor crashes in the Firebase console: I've logged into the Firebase console and selected my project. I then navigated to the Crashlytics section (Quality > Crashlytics) to view my app's crash reports.
+- Monitor crashes in the Firebase console: We logged in into the Firebase console and selected the FitConnect project. Then we navigated to the Crashlytics section (Quality > Crashlytics) to view the app crash reports.
 
-- Filter crash reports by date: In the Crashlytics section, I used the filters to select a specific date range. In this case, I filtered the crash reports to show only those that occurred in the last week.
+- Filter crash reports by date: In the Crashlytics section, we can use the filters to select a specific date range. In this case, the crash reports were filtered to show only those that occurred in the last week.
 
-- Analyze and fix crashes: Reviewed crash details in the Firebase Crashlytics console, including the number of times a crash occurred, the percentage of users affected, and the associated stack trace. I identified the problematic elements in the code that were causing the crashes, and worked to fix them based on the information provided by Crashlytics.
+- Analyze and fix crashes: Reviewed crash details in the Firebase Crashlytics console, including the number of times a crash occurred, the percentage of users affected, and the associated stack trace. With this we identified the problematic elements in our code that were causing the crashes, and worked to fix them based on the information provided by Crashlytics.
 
-- Test and validate the solutions: After fixing the issues in the code, I did extensive testing to make sure the crashes no longer occurred. Also, I continued to monitor the Firebase Crashlytics console to make sure no new crashes were being reported.
+- Test and validate the solutions: After fixing the issues in the code, we did extensive testing to make sure the crashes no longer occurred. Also, we continued to monitor the Firebase Crashlytics console to make sure no new crashes were being reported.
 
-By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
+By following these steps, we were able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, we worked on solving the problems found to improve the stability and quality of the application.
 
 
-In this image we can see that there were 567 failures in the last week.<br>
+For instance, in this image we can see that there were 567 failures in the last week.<br>
 
 <img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="800" alt="project_files"><br>
 
@@ -57,6 +58,9 @@ In this image we can see where these failures are being caused, in which project
 Lastly, we can see how many users of the application this fail is affecting, the error and a possible solution.<br>
 
 <img src="uploads/b876c16e5aaa41b3ef02e4dee7eedaa3/image.png" width="800" alt="bug_report"><br>
+
+### Type 2 Questions
+
 
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:

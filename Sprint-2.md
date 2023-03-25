@@ -118,14 +118,13 @@ Factory|  Singleton
 
 ## Individual Contributions and Implemented Features
 
-### Flutter Team
-
 At the Flutter team, we prioritize following the best Git Flow practices by creating separate branches for each feature or fix, which are then merged onto the development branch. Additionally, we link these branches with relevant issues and conduct Pull Request reviews amongst our team members. Our team also engages in discussions such as the one found at this [link](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests/14#note_1326088548).
 
 ![Screenshot_2023-03-24_at_4.36.59_PM](uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png)
 
 #### General tasks by team member
 
+### Flutter Team
 ##### Juan Andrés Romero
 - Home View
 - Stats view and features (Type 2 BQs display)

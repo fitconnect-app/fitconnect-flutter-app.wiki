@@ -84,6 +84,8 @@ Factory|  Singleton
 :-------------------------:|:-------------------------:
 ![](uploads/e74612edaa30745312130b909b36e1aa/Factory.png)  |  ![](uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png)
 
+## Individual Contributions and Implemented Features
+
 ### Flutter team
 #### Juan Andrés Romero
 - Home View

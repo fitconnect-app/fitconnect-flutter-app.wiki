@@ -73,8 +73,6 @@ Repository           |  DTO
 :-------------------------:|:-------------------------:
 ![](uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png)  |  ![](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
 
-MVVM (Provider) and MVC
-
 Model|  ViewModel
 :-------------------------:|:-------------------------:
 ![](uploads/9214a76dcd88030e318ed704f02131b2/model.png)  |  ![](uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png)

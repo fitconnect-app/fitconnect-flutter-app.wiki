@@ -67,21 +67,24 @@ Furthermore, both teams have chosen to process their data using Google's BigQuer
 Finally, both teams are using Google's Data Studio to display their data in a user-friendly way. By using Data Studio, both teams are able to easily create visualizations of their data that can be shared with others.
 
 ### Design Patterns Used
-1. Repository<br>
-<img src="uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png" width="500" alt="Repository"><br>
-2. DTO<br>
-<img src="uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png" width="500" alt="eventDTO"><br>
-3. MVVM (Provider) and MVVM<br>
-Model<br>
-<img src="uploads/9214a76dcd88030e318ed704f02131b2/model.png" width="500" alt="model"><br>
-View Model<br>
-<img src="uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png" width="500" alt="viewModel"><br>
-View<br>
+(As with the diagrams, you can click on each image to see them at full resolution)
+
+Repository           |  DTO
+:-------------------------:|:-------------------------:
+![](uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png)  |  ![](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
+
+MVVM (Provider) and MVC
+
+Model|  ViewModel
+:-------------------------:|:-------------------------:
+![](uploads/9214a76dcd88030e318ed704f02131b2/model.png)  |  ![](uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png)
+
+#### View (AKA Screen) 
 <img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="500" alt="view"><br>
-4. Factory<br>
-<img src="uploads/e74612edaa30745312130b909b36e1aa/Factory.png" width="500" alt="Factory"><br>
-5. Singleton<br>
-<img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="500" alt="Singleton"><br>
+
+Factory|  Singleton
+:-------------------------:|:-------------------------:
+![](uploads/e74612edaa30745312130b909b36e1aa/Factory.png)  |  ![](uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png)
 
 ### Flutter team
 #### Juan Andrés Romero

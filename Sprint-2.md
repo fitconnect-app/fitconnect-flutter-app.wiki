@@ -41,7 +41,7 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 (You can click on the diagrams to open them at full resolution)
 
 ### Java
-![image](uploads/766ede6a369a89d359d07607bea6a41e/Architecture_Diagram_FitConnect-For_Java.drawio.png)
+![image](uploads/dd093412a91459a2a1e7307eaf3b521a/image.png)
 
 ### Flutter
 ![image](uploads/e6039d58914d018e7f310232d2fdc69e/image.png)
@@ -49,9 +49,9 @@ For this pipeline we propose 4 main layers that will handle the data collected:
 ### Diagram Rationale
 - Java team:
 
-The Java team has opted for the Model-View-ViewModel pattern in their software architecture diagram. The MVVM pattern separates the concerns of an application into three components: the model, the view, and the view model. The model represents the data and business logic of the application, the view represents the user interface, and the view model acts as an intermediary between the view and the model, which makes it easier to update the user interface in response to changes in the model. By separating the concerns of the application in this way, the Java team has made their application more modular, maintainable, and scalable.
+The Java team has opted for the Model-View-Controller (MVC) pattern in their software architecture diagram. The MVC pattern is a widely-used design pattern that separates the concerns of an application into three components: the model, the view, and the controller. The model represents the data and business logic of the application, the view represents the user interface, and the controller acts as the mediator between the two. By separating the concerns of the application in this way, the Java team has made their application more modular, maintainable, and scalable.
 
-In addition, the Java team has implemented the Repository pattern to access Firebase, which provides a layer of abstraction between the database and the application. This allows for easy integration with other data sources in the future. The use of Data Transfer Objects (DTOs) ensures that the model is not tightly coupled to the database structure, making it easier to make changes to the database schema without affecting the application's code. Finally, the Java team has implemented the Singleton pattern to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts
+In addition, the Java team has implemented the Repository pattern to access Firebase, which provides a layer of abstraction between the database and the application. This allows for easy integration with other data sources in the future. The use of Data Transfer Objects (DTOs) ensures that the model is not tightly coupled to the database structure, making it easier to make changes to the database schema without affecting the application's code. Factories are also used to handle the construction of DTO and Model classes, providing an additional layer of abstraction and making it easy to add new data types to the application. Finally, the Java team has implemented the Singleton pattern to handle the Firebase instance, ensuring that there is only one instance of the database connection in the application and preventing conflicts
 
 - Flutter team:
 
@@ -67,26 +67,14 @@ Furthermore, both teams have chosen to process their data using Google's BigQuer
 Finally, both teams are using Google's Data Studio to display their data in a user-friendly way. By using Data Studio, both teams are able to easily create visualizations of their data that can be shared with others.
 
 ### Design Patterns Used
-(As with the diagrams, you can click on each image to see them at full resolution)
+1. MVVM (Provider) and MVC
+2. Repository
+3. Singleton
+4. DTO
+5. Factory
 
-Repository           |  DTO
-:-------------------------:|:-------------------------:
-![](uploads/01a55a15a2ccf010d7668e9115b46ebb/Repository.png)  |  ![](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
 
-Model|  ViewModel
-:-------------------------:|:-------------------------:
-![](uploads/9214a76dcd88030e318ed704f02131b2/model.png)  |  ![](uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png)
 
-#### View (AKA Screen) 
-<img src="uploads/cadf6303c6aaaa5b705741d642828240/view.png" width="500" alt="view"><br>
-
-Factory|  Singleton
-:-------------------------:|:-------------------------:
-![](uploads/e74612edaa30745312130b909b36e1aa/Factory.png)  |  ![](uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png)
-
-## Individual Contributions and Implemented Features
-
-### Flutter team
 #### Juan Andrés Romero
 - Home View
 - Stats view and features (Type 2 BQs display)
@@ -114,15 +102,10 @@ Factory|  Singleton
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
 
 ### Java team
-#### Maria Camila Gómez
-- Auth features and views (login/signup)
-- Crashlytics and performance analysis feature (BQ type 1).
-- MVVM implementation
-- Singleton implementation
-- Models, DTO and repository implementation
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
-- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+
 ## Ethics Video
+
+[YouTube Link](https://youtu.be/nv1leWl3LxY)
 
 # Microsprint Addendums
 
@@ -182,26 +165,14 @@ Our sports app is going to use bottom navigation combined with the movement by p
 ## App Protoype Views
 For this microsprint we have designed 10 different app views. All of these were created and developed by the whole group. The specific views are the following:
 
-Sign In|ViewModel
-:-------------------------:|:-------------------------:
-![](uploads/4059d7893913e059b210590ec5d4d5a8/image.png)  |  ![](uploads/e429ea4b37448683ab4b98112036e1a2/image.png)
 
-Home|Profile
-:-------------------------:|:-------------------------:
-![](uploads/718d915c6e8afca99d276d633919a7bc/image.png)  |  ![](uploads/e6313f289613a7939132f7b54be14ba6/image.png)
-
-Edit Profile|Event List
-:-------------------------:|:-------------------------:
-![](uploads/1e666925fabb7e0e9187c065f65722de/image.png)  |  ![](uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png)
-
-Create Event|Event Details
-:-------------------------:|:-------------------------:
-![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |  ![](uploads/221235966cb018bce9e02cf3723e58f9/image.png)
-
-Exercise Guide List|Exercise Details
-:-------------------------:|:-------------------------:
-![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)  |  ![](uploads/346af606759e0466fec36cad0615ade6/image.png)
-
-
+1. Sign In
+<img src="uploads/4059d7893913e059b210590ec5d4d5a8/image.png"  width="300" height="600">
+2. Sign Up
+<img src="uploads/e429ea4b37448683ab4b98112036e1a2/image.png"  width="300" height="600">
+3. Home
+<img src="uploads/718d915c6e8afca99d276d633919a7bc/image.png"  width="300" height="600">
+4. Profile Detail
+<img src="uploads/e6313f289613a7939132f7b54be14ba6/image.png"  width="300" height="600">
 ### Native digital prototype
 You can check out the native digital prototype [here](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa).

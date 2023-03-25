@@ -81,7 +81,7 @@ View<br>
 4. Factory<br>
 <img src="uploads/e74612edaa30745312130b909b36e1aa/Factory.png" width="500" alt="Factory"><br>
 5. Singleton<br>
-<img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="500" alt="Singleton">
+<img src="uploads/4ab040d8d9b6f28863e7e3aa07a41d91/Signleton.png" width="500" alt="Singleton"><br>
 
 
 #### Juan Andrés Romero

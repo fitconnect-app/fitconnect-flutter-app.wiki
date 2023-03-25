@@ -59,6 +59,22 @@ Lastly, we can see how many users of the application this fail is affecting, the
 
 <img src="uploads/b876c16e5aaa41b3ef02e4dee7eedaa3/image.png" width="800" alt="bug_report"><br>
 
+#### Which are the local features that take the longest time to execute compared to the average execution time? Which part in the code is causing this performance impact?
+
+Regarding the local features that take the longest time to execute compared to the average execution time, we used custom traces from Flutter and the performance dashboard from Firebase to analyze the application's performance. These tools helped us identify the specific parts of the code that were causing performance issues and taking longer to execute than average.
+
+[Here](https://firebase.google.com/docs/perf-mon/custom-code-traces?platform=flutter) you can find how to use this:
+
+![Screenshot_2023-03-25_at_6.02.41_PM](uploads/02f0899c1c265b6e12d18f3186ba89d8/Screenshot_2023-03-25_at_6.02.41_PM.png)
+
+This is our Firebase Performance dashboard, where we can find our user loading times from main events defined with the custom traces:
+
+![Screenshot_2023-03-25_at_6.01.09_PM](uploads/1ae68ca5b2e8ab4d73d44dad67c7aa69/Screenshot_2023-03-25_at_6.01.09_PM.png)
+
+After analyzing the performance data, we were able to pinpoint the problematic code and optimize it to improve the app's overall performance. This process involved reviewing the code and identifying any potential bottlenecks or inefficiencies, as well as making any necessary changes to improve the performance of the application.
+
+By optimizing the code in this way, we were able to significantly improve the performance of the application and provide a better user experience for our users.
+
 ### Type 2 Questions
 To answer these questions, we collected and analyzed user data such as search history, play activity, and event attendance.
 
@@ -71,7 +87,6 @@ Finally, we showed the user how many hours they had practiced a specific sport d
 You can see an example of this dashboard in action below:
 
 <img src="uploads/5045801f7961aedb385121120895e793/Screenshot_2023-03-25-17-19-31-61_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
-
 <img src="uploads/6da35f23b78ca6f20cf6bf818125262b/Screenshot_2023-03-25-17-19-35-82_657c91132dd0c6c6f27ad33f666ec13e.jpg" width="250" alt="view">!
 
 ## Analytics Pipeline

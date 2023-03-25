@@ -73,6 +73,8 @@ Finally, both teams are using Google's Data Studio to display their data in a us
 ![eventDTO](uploads/d04b6fdc352ece2c532f375d6fbda733/eventDTO.png)
 3. MVVM (Provider) and MVC
 
+Model
+![model](uploads/9214a76dcd88030e318ed704f02131b2/model.png)
 View Model
 ![viewModel](uploads/4bda58f96e769d1d4dad4d56ef4b6770/viewModel.png)
 View

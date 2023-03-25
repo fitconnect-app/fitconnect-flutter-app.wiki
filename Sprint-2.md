@@ -41,8 +41,11 @@ Analyze and fix crashes: Reviewed crash details in the Firebase Crashlytics cons
 Test and validate the solutions: After fixing the issues in the code, I did extensive testing to make sure the crashes no longer occurred. Also, I continued to monitor the Firebase Crashlytics console to make sure no new crashes were being reported.
 
 By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
+In this image we can see that there were 567 failures in the last week
 - ![image](uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png)
+In this image we can see where these failures are being caused, in which project files
 - ![image](uploads/33cb885f827e89ed9de5e0e3c6538df5/image.png)
+Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.
 - ![image](uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png)
 
 ## Analytics Pipeline

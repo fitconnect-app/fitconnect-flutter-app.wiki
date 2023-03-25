@@ -25,7 +25,7 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
-#### How many times has the app crashed over the past week? Which elements are causing the crashes? (Luis Castro)
+#### How many times has the app crashed over the past week? Which elements are causing the crashes? 
 
 - Set up and integrate Firebase Crashlytics into your app: 
 
@@ -148,7 +148,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - Event details view and features
 - Event model, DTO and Repository implementation
 - Join event feature
-- Crashlytics analysis feature (BQ type 1).
+- (BQ type 1) How many times has the app crashed over the past week? Which elements are causing the crashes?
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
 

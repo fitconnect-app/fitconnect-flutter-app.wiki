@@ -60,7 +60,15 @@ Lastly, we can see how many users of the application this fail is affecting, the
 <img src="uploads/b876c16e5aaa41b3ef02e4dee7eedaa3/image.png" width="800" alt="bug_report"><br>
 
 ### Type 2 Questions
+To answer these questions, we collected and analyzed user data such as search history, play activity, and event attendance.
 
+Once we had analyzed the data, we displayed the results back to the user in a personalized format such as a dashboard in the "My Stats" view screen. For example, we showed the user the most searched/played sports per week in a chart or graph format, making it easy for them to see their preferences at a glance.
+
+Similarly, we displayed the most frequent hours the user attended or created events in a similar format, providing recommendations for existing matches based on their history of played matches.
+
+Finally, we showed the user how many hours they had practiced a specific sport during the week, along with their personal statistics and achievements. This included a star of the week by sport, as well as notifications if they had lost their ranking podium, motivating them to continue practicing the sport.
+
+You can see an example of this dashboard in action below:
 
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:

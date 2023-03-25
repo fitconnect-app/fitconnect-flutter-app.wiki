@@ -26,7 +26,8 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
 How many times has the app crashed over the past week? Which elements are causing the crashes? (Luis Castro)
-- Set up and integrate Firebase Crashlytics into your app: Set up and integrate Firebase Crashlytics into your Flutter project.
+
+Set up and integrate Firebase Crashlytics into your app: Set up and integrate Firebase Crashlytics into your Flutter project.
 
 Testing Crashlytics: I verified that Crashlytics was working correctly in my app by forcing a crash and checking the Crashlytics dashboard in the Firebase console.
 

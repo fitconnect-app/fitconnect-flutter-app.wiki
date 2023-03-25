@@ -251,12 +251,9 @@ Profile|Edit Profile|Event List
 ![](uploads/e6313f289613a7939132f7b54be14ba6/image.png) | ![](uploads/1e666925fabb7e0e9187c065f65722de/image.png)  |  ![](uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png)
 
 
-Create Event|Event Details|Exercise Guide List
-:-------------------------:|:-------------------------:|:-------------------------:
-![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |![](uploads/221235966cb018bce9e02cf3723e58f9/image.png) |![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)
-
-#### Exercise Details
-<img src="uploads/46aea1772f5a316549bd5e6df66b4820/image.png" width="250" alt="view">
+Create Event|Event Details|Exercise Guide List|Exercise Details
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |![](uploads/221235966cb018bce9e02cf3723e58f9/image.png) |![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)|![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)
 
 
 ### Native digital prototype

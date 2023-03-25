@@ -121,7 +121,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
 
 ### Java team
-#### Maria Camila Gómez
+##### Maria Camila Gómez
 - Auth features and views (login/signup)
 - Crashlytics and performance analysis feature (BQ type 1).
 - MVVM implementation

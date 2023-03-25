@@ -180,35 +180,26 @@ Our sports app is going to use bottom navigation combined with the movement by p
 ## App Protoype Views
 For this microsprint we have designed 10 different app views. All of these were created and developed by the whole group. The specific views are the following:
 
-#### 1. Sign In
-<img src="uploads/4059d7893913e059b210590ec5d4d5a8/image.png"  width="300" height="600">
+Sign In|ViewModel
+:-------------------------:|:-------------------------:
+![](uploads/4059d7893913e059b210590ec5d4d5a8/image.png)  |  ![](uploads/e429ea4b37448683ab4b98112036e1a2/image.png)
 
-#### 2. Sign Up
-<img src="uploads/e429ea4b37448683ab4b98112036e1a2/image.png"  width="300" height="600">
+Home|Profile
+:-------------------------:|:-------------------------:
+![](uploads/718d915c6e8afca99d276d633919a7bc/image.png)  |  ![](uploads/e6313f289613a7939132f7b54be14ba6/image.png)
 
-#### 3. Home
-<img src="uploads/718d915c6e8afca99d276d633919a7bc/image.png"  width="300" height="600">
+Edit Profile|Event List
+:-------------------------:|:-------------------------:
+![](uploads/1e666925fabb7e0e9187c065f65722de/image.png)  |  ![](uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png)
 
-#### 4. Profile Detail
-<img src="uploads/e6313f289613a7939132f7b54be14ba6/image.png"  width="300" height="600">
+Create Event|Event Details
+:-------------------------:|:-------------------------:
+![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |  ![](uploads/221235966cb018bce9e02cf3723e58f9/image.png)
 
-#### 5. Edit Profile
-<img src="uploads/1e666925fabb7e0e9187c065f65722de/image.png"  width="300" height="600">
+Exercise Guide List|Exercise Details
+:-------------------------:|:-------------------------:
+![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)  |  ![](uploads/346af606759e0466fec36cad0615ade6/image.png)
 
-#### 6. Event List 
-<img src="uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png"  width="300" height="600">
-
-#### 7. Event Creation
-<img src="uploads/4351f82e76792ce2274be8066431350c/image.png"  width="300" height="600">
-
-#### 8. Event Details
-<img src="uploads/221235966cb018bce9e02cf3723e58f9/image.png"  width="300" height="600">
-
-#### 9. Exercise Guide List
-<img src="uploads/46aea1772f5a316549bd5e6df66b4820/image.png"  width="300" height="600">
-
-#### 10. Exercise Details
-<img src="uploads/346af606759e0466fec36cad0615ade6/image.png"  width="300" height="600">
 
 ### Native digital prototype
 You can check out the native digital prototype [here](https://design.penpot.app/#/view/c4eddcd7-b3ea-8069-8001-feba28bd109b?page-id=34793203-0c1c-8065-8002-018466083639&section=interactions&index=0&share-id=e454fca8-d3da-80ae-8002-01cba53efdaa).

@@ -29,7 +29,7 @@ How many times has the app crashed over the past week? Which elements are causin
 
 Set up and integrate Firebase Crashlytics into your app: 
 
-<img src="uploads/9c62e0423fc5eaf503145a4dcffe901d/ray-so-export__3_.png" width="500" alt="image_name"><br>
+<img src="uploads/9c62e0423fc5eaf503145a4dcffe901d/ray-so-export__3_.png" width="600" alt="image_name"><br>
 
 
 Testing Crashlytics: I verified that Crashlytics was working correctly in my app by forcing a crash and checking the Crashlytics dashboard in the Firebase console.
@@ -47,11 +47,11 @@ By following these steps, I was able to determine how many times the app had cra
 
 In this image we can see that there were 567 failures in the last week
 
-<img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="500" alt="project_files"><br>
+<img src="uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png" width="700" alt="project_files"><br>
 In this image we can see where these failures are being caused, in which project files
-<img src="uploads/2a6bc978ca99f322168f5426991acb65/image.png" width="500" alt="view"><br>
+<img src="uploads/2a6bc978ca99f322168f5426991acb65/image.png" width="700" alt="view"><br>
 Lastly, we can see how many users of the application this bug is affecting, the error and a possible solution.
-<img src="uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png" width="500" alt="bug_report"><br>
+<img src="uploads/b876c16e5aaa41b3ef02e4dee7eedaa3/image.png" width="700" alt="bug_report"><br>
 
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:

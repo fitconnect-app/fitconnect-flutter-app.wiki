@@ -149,6 +149,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 - Event details view and features
 - Event model, DTO and Repository implementation
 - Join event feature
+- Crashlytics analysis feature (BQ type 1).
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
 

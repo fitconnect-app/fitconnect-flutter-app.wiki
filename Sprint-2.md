@@ -155,7 +155,7 @@ At the Flutter team, we prioritize following the best Git Flow practices by crea
 
 <img src="uploads/6ca85e8560ce0445b4cb3bf2b9582927/image.png" width="500" alt="view"><br>
 
-#### General tasks by team member
+#### Implemented Features by Team Member
 
 ### Flutter Team
 ##### Juan Andrés Romero

@@ -25,6 +25,24 @@ This is the main wiki page for the Sprint 2 development by the Team 24. Here you
 - _What are the most frequent hours in which the user attends or creates events?_ Recommend existing matches to the user based on their history of played matches.
 - _How many hours has the user practiced a specific sport during the week?_ This information is used for the functionalities of personal statistics, achievements and university ranking, there will be an achievement that is the star of the week by sport, and the user will also be notified if they have lost the ranking podium so that they can continue practicing the sport.
 
+- _How many times has the app crashed over the past week? Which elements are causing the crashes?_ (Luis Castro)
+- Set up and integrate Firebase Crashlytics into your app: Set up and integrate Firebase Crashlytics into your Flutter project.
+
+Testing Crashlytics: I verified that Crashlytics was working correctly in my app by forcing a crash and checking the Crashlytics dashboard in the Firebase console.
+
+Monitor crashes in the Firebase console: I've logged into the Firebase console and selected my project. I then navigated to the Crashlytics section (Quality > Crashlytics) to view my app's crash reports.
+
+Filter crash reports by date: In the Crashlytics section, I used the filters to select a specific date range. In this case, I filtered the crash reports to show only those that occurred in the last week.
+
+Analyze and fix crashes: Reviewed crash details in the Firebase Crashlytics console, including the number of times a crash occurred, the percentage of users affected, and the associated stack trace. I identified the problematic elements in the code that were causing the crashes, and worked to fix them based on the information provided by Crashlytics.
+
+Test and validate the solutions: After fixing the issues in the code, I did extensive testing to make sure the crashes no longer occurred. Also, I continued to monitor the Firebase Crashlytics console to make sure no new crashes were being reported.
+
+By following these steps, I was able to determine how many times the app had crashed in the last week and what elements were causing the crashes. In addition, I worked on solving the problems found to improve the stability and quality of the application.
+- ![image](uploads/a7d38cc02a53f4cfafe9aa4bb9da0833/image.png)
+- ![image](uploads/33cb885f827e89ed9de5e0e3c6538df5/image.png)
+- ![image](uploads/eaa3a1e319f6baf975e55faa53dc8599/image.png)
+
 ## Analytics Pipeline
 To ensure a fast and reliable backend system for our app, we decided to use Firebase and its services as our primary set of tools. By using Firestore, Firebase Analytics, Firebase Crashlytics and Firebase performance within our analysis pipeline, we can track user behavior in real-time, monitor custom events specific to our app, and receive detailed crash and performance reports. Additionally, with the scalability of Firebase, we can trust that it will handle the large volume of data our app generates. With that in mind, we propose the following design for our analytics pipeline:
 

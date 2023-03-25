@@ -120,7 +120,8 @@ Factory|  Singleton
 ## Individual Contributions and Implemented Features
 
 At the Flutter team, we prioritize following the best Git Flow practices by creating separate branches for each feature or fix, which are then merged onto the development branch. Additionally, we link these branches with relevant issues and conduct Pull Request reviews amongst our team members. Our team also engages in discussions such as the one found at this [link](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests/14#note_1326088548).
-<img src="uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png" width="700" alt="view"><br>
+<img src="uploads/35473fc941e78af235beca0fd0088e96/Screenshot_2023-03-24_at_4.36.59_PM.png" width="700" alt="view"><br> 
+
 <img src="uploads/6ca85e8560ce0445b4cb3bf2b9582927/image.png" width="500" alt="view"><br>
 
 #### General tasks by team member
@@ -224,25 +225,21 @@ Our sports app is going to use bottom navigation combined with the movement by p
 ## App Protoype Views
 For this microsprint we have designed 10 different app views. All of these were created and developed by the whole group. The specific views are the following:
 
-Sign In|ViewModel
-:-------------------------:|:-------------------------:
-![](uploads/4059d7893913e059b210590ec5d4d5a8/image.png)  |  ![](uploads/e429ea4b37448683ab4b98112036e1a2/image.png)
+Sign In|Sign Up|Home
+:-------------------------:|:-------------------------:|:-------------------------:
+![](uploads/4059d7893913e059b210590ec5d4d5a8/image.png)  |  ![](uploads/e429ea4b37448683ab4b98112036e1a2/image.png) | ![](uploads/718d915c6e8afca99d276d633919a7bc/image.png)
 
-Home|Profile
-:-------------------------:|:-------------------------:
-![](uploads/718d915c6e8afca99d276d633919a7bc/image.png)  |  ![](uploads/e6313f289613a7939132f7b54be14ba6/image.png)
+Profile|Edit Profile|Event List
+:-------------------------:|:-------------------------:|:-------------------------:
+![](uploads/e6313f289613a7939132f7b54be14ba6/image.png) | ![](uploads/1e666925fabb7e0e9187c065f65722de/image.png)  |  ![](uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png)
 
-Edit Profile|Event List
-:-------------------------:|:-------------------------:
-![](uploads/1e666925fabb7e0e9187c065f65722de/image.png)  |  ![](uploads/c92d9dc42ca4731d50a26ee6f20b93a7/image.png)
 
-Create Event|Event Details
-:-------------------------:|:-------------------------:
-![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |  ![](uploads/221235966cb018bce9e02cf3723e58f9/image.png)
+Create Event|Event Details|Exercise Guide List
+:-------------------------:|:-------------------------:|:-------------------------:
+![](uploads/4351f82e76792ce2274be8066431350c/image.png)  |![](uploads/221235966cb018bce9e02cf3723e58f9/image.png) |![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)
 
-Exercise Guide List|Exercise Details
-:-------------------------:|:-------------------------:
-![](uploads/46aea1772f5a316549bd5e6df66b4820/image.png)  |  ![](uploads/346af606759e0466fec36cad0615ade6/image.png)
+#### Exercise Details
+<img src="uploads/46aea1772f5a316549bd5e6df66b4820/image.png" width="250" alt="view">
 
 
 ### Native digital prototype

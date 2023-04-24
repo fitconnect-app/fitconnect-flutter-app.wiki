@@ -12,7 +12,13 @@ Since our app's functionality is dependent on other users' activities, it is imp
 
 The second strategy we have implemented is the "Data fetching strategies: Pull (on user demand)" approach. As the name suggests, this approach involves retrieving the data from the network when the user commands it. In our app, we have ensured that no data is downloaded in the background. This is because the nature of our app does not require continuous background data downloading.
 
-## EC Scenarios
+### EC Scenarios
+
+Scenario 1: A user is using our app to browse upcoming sports events in their area. While they are browsing, their internet connection suddenly drops. In this case, our app would detect the loss of connectivity and automatically switch to the cached version of the content. The user would be able to continue browsing and view the most recent sports events that were previously downloaded and cached on their device. Once the network connection is restored, the app would sync with the server and update the content with the latest data.
+
+Scenario 2: A user creates an event in our app while they are offline. The app would automatically queue the event creation request and store it locally on their device. Once the user regains connectivity, the app would sync with the server and publish the event on our platform. This approach ensures that users can continue to use our app's features even when they are offline, and their data would be saved and synced automatically once the network connection is restored.
+
+Overall, our app's "Network falling back to cache" approach and event queuing system are designed to provide a seamless user experience, regardless of connectivity issues. By allowing users to access cached content and queue their actions while offline, we can ensure that our users always have access to the most relevant and up-to-date content on our platform.
 
 ## Implemented Functionalities per Team Member
 

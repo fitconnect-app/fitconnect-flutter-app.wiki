@@ -2,6 +2,15 @@
 
 ## Eventual Connectivity Scenarios
 
+As per our app's development plan, we have incorporated two important strategies to ensure that our users have a seamless experience while using our application.
+
+The first strategy is the "Network falling back to cache" approach. We understand that in today's world, having a reliable internet connection at all times is not always possible. Hence, we have designed our app in a way that even when the network is not available, our users can still access our app's features. In such cases, we provide our users with an older cached version of the content. We are mainly using Firebase caching to achieve this.
+
+Since our app's functionality is dependent on other users' activities, it is imperative to ensure that our users can still access our app's content even when the network is not available. For instance, a user can plan their own events and create them, but they would need to connect to the network if they want to see the most recent activity related to sport events. With our "Network falling back to cache" approach, our users can access the most recent cached content even when the network is not available.
+
+The second strategy we have implemented is the "Data fetching strategies: Pull (on user demand)" approach. As the name suggests, this approach involves retrieving the data from the network when the user commands it. In our app, we have ensured that no data is downloaded in the background. This is because the nature of our app does not require continuous background data downloading.
+
+
 ## Implemented Functionalities per Team Member
 
 ### Flutter Team

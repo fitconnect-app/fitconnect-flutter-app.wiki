@@ -1,6 +1,8 @@
 # Sprint 3 Deliverable
 
-## Eventual Connectivity Scenarios
+## General Eventual Connectivity Handling
+
+### EC Strategies
 
 As per our app's development plan, we have incorporated two important strategies to ensure that our users have a seamless experience while using our application.
 
@@ -10,6 +12,7 @@ Since our app's functionality is dependent on other users' activities, it is imp
 
 The second strategy we have implemented is the "Data fetching strategies: Pull (on user demand)" approach. As the name suggests, this approach involves retrieving the data from the network when the user commands it. In our app, we have ensured that no data is downloaded in the background. This is because the nature of our app does not require continuous background data downloading.
 
+## EC Scenarios
 
 ## Implemented Functionalities per Team Member
 

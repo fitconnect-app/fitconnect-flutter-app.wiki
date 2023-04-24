@@ -20,19 +20,43 @@
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
 
 ##### Sprint 3
-- Business Question Implemented: What is the distribution of users per sport? (Type 4)  
+- **Business Question Implemented:**   
+    ***What is the distribution of users per sport? (Type 4)***  
 
-This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:  
+    This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:  
 
-Cloud Functions source code:  
+  - Cloud Functions source code:  
+  - **Google Data Studio Dasbhoard:**  
 
-**Google Data Studio Dasbhoard:**  
+    <img src="uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png" width=800></img>
 
-<img src="uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png" width=800></img>
+    Link to the dashboard: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
 
-Link to the dashboard: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
+- **Eventual Connectivity Strategies:** 
+    All of the EC strategies implemented were all of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy.  
+  The specific features that had these strategies implemented were:
+  - My Stats Feature
+  - My Profile Feature
+- **Local Storage Strategies:**
+  The local storage strategies used were Shared Preferences and DB Storage, more precisely, the use of RealmDB.
+  The specific features that had these strategies implemented were:
+  - BPM Measurement feature (now the BPM data is stored locally in Realm)
+  - **New:** Settings View (Settings are stored in Shared Preferences)
 
+- **Multithreading Strategies:**
+  The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
+  - My Stats feature (all of the calculations and rendering are now done asynchronously, previously it was sequential)
+  - **New:** RealmDB Cleanup feature (An isolate is spawned once the app is launched to clean old db data)
+  - **New:** Shared Preferences retrieval on Startup (A future is used to control succesful data retrieval)
+  - My Stats initial retrieval (A future is used to control succesful data retrieval)
+  - BPM Controllers initialization (Futures are used to control proper functionality in the BPM viewmodel)
 
+- **Caching Strategies:**  
+  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. Furthermore, a manual max caching size set in Firebase's configuration. On another note, we also implemented CachedNetworkImages from the "Cached Network Image" library in order to store network images and handling proper caching.
+
+  The functionalities that use caching are:
+    - My Stats Feature (Firebase Caching)
+    - My Profile Feature (Firebase Caching and CachedNetworkImage)
 
 #### Juan Sebastián Alegría
 

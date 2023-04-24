@@ -20,6 +20,19 @@
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
 
 ##### Sprint 3
+- Business Question Implemented: What is the distribution of users per sport? (Type 4)  
+
+This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:  
+
+Cloud Functions source code:  
+
+**Google Data Studio Dasbhoard:**  
+
+<img src="uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png" width=800></img>
+
+Link to the dashboard: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
+
+
 
 #### Juan Sebastián Alegría
 

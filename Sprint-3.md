@@ -116,6 +116,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - Singleton implementation
 - Models, DTO and repository implementation
 - Context aware feature: Landscape and vertical design depending of orientation.
+- Functionality that uses external services (different from authentication): Crashlytics and performance analysis.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 

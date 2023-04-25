@@ -38,43 +38,36 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
 
 ##### Sprint 3
-- **Business Question Implemented:**   
-    ***What is the distribution of users per sport? (Type 4)***  
 
-    This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:  
+- **Business Question Implemented:**\
+  **_What is the distribution of users per sport? (Type 4)_**
 
-  - Cloud Functions source code:  
-  - **Google Data Studio Dasbhoard:**  
+  This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
+  - Cloud Functions source code:
+  - **Google Data Studio Dasbhoard:**
 
-    <img src="uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png" width=800></img>
+    ![](uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png){width="800"}
 
     Link to the dashboard: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
-
-- **Eventual Connectivity Strategies:** 
-    All of the EC strategies implemented were all of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy.  
+- **Eventual Connectivity Strategies:** All of the EC strategies implemented were all of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy.\
   The specific features that had these strategies implemented were:
   - My Stats Feature
   - My Profile Feature
-- **Local Storage Strategies:**
-  The local storage strategies used were Shared Preferences and DB Storage, more precisely, the use of RealmDB.
-  The specific features that had these strategies implemented were:
+- **Local Storage Strategies:** The local storage strategies used were Shared Preferences and DB Storage, more precisely, the use of RealmDB. The specific features that had these strategies implemented were:
   - BPM Measurement feature (now the BPM data is stored locally in Realm)
   - **New:** Settings View (Settings are stored in Shared Preferences)
-
-- **Multithreading Strategies:**
-  The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
+- **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
   - My Stats feature (all of the calculations and rendering are now done asynchronously, previously it was sequential)
   - **New:** RealmDB Cleanup feature (An isolate is spawned once the app is launched to clean old db data)
   - **New:** Shared Preferences retrieval on Startup (A future is used to control succesful data retrieval)
   - My Stats initial retrieval (A future is used to control succesful data retrieval)
   - BPM Controllers initialization (Futures are used to control proper functionality in the BPM viewmodel)
-
-- **Caching Strategies:**  
+- **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. Furthermore, a manual max caching size set in Firebase's configuration. On another note, we also implemented CachedNetworkImages from the "Cached Network Image" library in order to store network images and handling proper caching.
 
   The functionalities that use caching are:
-    - My Stats Feature (Firebase Caching)
-    - My Profile Feature (Firebase Caching and CachedNetworkImage)
+  - My Stats Feature (Firebase Caching)
+  - My Profile Feature (Firebase Caching and CachedNetworkImage)
 
 #### Juan Sebastián Alegría
 
@@ -136,3 +129,11 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=merged&author_username=penichejr)
 
 ##### Sprint 3
+
+* **Caching Strategy implemented:** The Picasso library was used to display the user's profile photo, and to display the image of the user's achievement.
+
+![ray-so-export__3\_](uploads/7570498f83c6845960ff802c9279977e/ray-so-export__3\_.png)
+
+**Local Storage strategy implemented:** The EventAdapter class uses the ViewHolder pattern to assign view objects via the onBindViewHolder() method. This pattern is an optimization technique used in adapter implementations for RecyclerView in Android, and its goal is to minimize the number of calls to the expensive findViewById() function, which looks for a view within the layout hierarchy on each call.
+
+![ray-so-export__4\_](uploads/6316ac39d46de2ec3cde6914809a2992/ray-so-export__4\_.png)

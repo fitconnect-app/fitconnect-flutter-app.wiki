@@ -132,8 +132,8 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 * **Caching Strategy implemented:** The Picasso library was used to display the user's profile photo, and to display the image of the user's achievement.
 
-![ray-so-export__3\_](uploads/7570498f83c6845960ff802c9279977e/ray-so-export__3\_.png)
+![ray-so-export__3\_](uploads/a916c0af999a961896210a7dbafe2a88/ray-so-export__3\_.png)
 
 **Local Storage strategy implemented:** The EventAdapter class uses the ViewHolder pattern to assign view objects via the onBindViewHolder() method. This pattern is an optimization technique used in adapter implementations for RecyclerView in Android, and its goal is to minimize the number of calls to the expensive findViewById() function, which looks for a view within the layout hierarchy on each call.
 
-![ray-so-export__4\_](uploads/6316ac39d46de2ec3cde6914809a2992/ray-so-export__4\_.png)
+![ray-so-export__4<span data-escaped-char>\_</span>](uploads/6316ac39d46de2ec3cde6914809a2992/ray-so-export__4<span%20data-escaped-char>\_</span>.png)

@@ -117,6 +117,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 - **Caching strategy**: Data is being cached over Firebase caching strategies defined by them. Even though, at the time Firestore is defined caching come along with its definition, I changed its configuration manually to make caching space unlimited. Caching configuration: 
 ![image](uploads/f9350bb2fbc0af2c097e7b119046a434/image.png)
+- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache.
 
 #### Javier Peniche
 

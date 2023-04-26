@@ -34,10 +34,13 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - BPM Monitor view and features
 - Firebase Singleton implementation
 - Leave event feature
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20)
-- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%202)
 
 ##### Sprint 3
+
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%203)
 
 - **Business Question Implemented:**\
   **_What is the distribution of users per sport? (Type 4)_**
@@ -75,10 +78,13 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - User model, DTO and Repository implementation
 - Icon selection and importing
 - Firebase Performance Dashboard Integration: (BQ type 1) Which are the local features that take the longest time to execute compared to the average execution time? Which part in the code is causing this performance impact?
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20)
-- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%202)
 
 ##### Sprint 3
+
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%203)
 
 - **Business Question Implemented:**\
   **_Which is the most used feature and why is it the most used? (Type 3)_**
@@ -122,10 +128,13 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - Event model, DTO and Repository implementation
 - Join event feature
 - (BQ type 1) How many times has the app crashed over the past week? Which elements are causing the crashes?
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20)
-- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%202)
 
 ##### Sprint 3
+
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%203)
 
 - **Business Question Implemented:**\
   **_Which is the most used feature and why is it the most used? (Type 3)_**

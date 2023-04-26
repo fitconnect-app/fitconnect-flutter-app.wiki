@@ -83,6 +83,39 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 ##### Sprint 3
 
+- **Business Question Implemented:**\
+  **_Which is the most used feature and why is it the most used? (Type 3)_**
+
+  This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
+  - Cloud Functions source code:
+  - **Google Data Studio Dasbhoard:**
+
+    ![](){width="800"}
+
+    Link to the dashboard: 
+- **Eventual Connectivity Strategies:** 
+
+    There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. The specific features that had these strategies implemented were:
+    - List Events Feature
+    - List Events with Filters Feature
+ 
+    There were EC strategies implemented of the type "network only". The specific features that had these strategies implemented were:
+    - Login Feature
+    - SignUp Feature
+- **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
+  - **New:** Add a new section on List Events for filtering by certain filters (The last used user preferences are now stored on Shared Preferences).
+- **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
+  - **New:** Get hour on List Events (Now we are obtaining the current hour from an API asynchronously to help the user in the events scheduling).
+  - **New:** New events available notification on List Events (An isolate is spawned to notify the user when there are new events to visualize on the list)
+  - Events retrieval (A future is used to manage getting the list of events).
+  - User creation (A future is used to manage user signup).
+  - User login (A future is used to manage user login).
+- **Caching Strategies:**\
+  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. On another note, we also implemented CachedNetworkImages from the "Cached Network Image" library in order to store network images and handling proper caching.
+  The functionalities that use caching are:
+  - List Events Feature (Firebase Caching and CachedNetworkImage)
+  - List Events with Filter Feature (Firebase Caching and CachedNetworkImage)
+
 #### Luis Castro
 
 ##### Sprint 2

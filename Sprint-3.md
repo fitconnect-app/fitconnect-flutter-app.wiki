@@ -110,7 +110,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
     - SignUp Feature
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add a new section on List Events for filtering by certain filters (The last used user preferences are now stored on Shared Preferences).
-  - **New:** Add Turn Off Setting (Settings are stored in Shared Preferences).
+  - **New:** Add turn off setting (Settings are stored in Shared Preferences).
 - **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
   - **New:** Get hour on List Events (Now we are obtaining the current hour from an API asynchronously to help the user in the events scheduling).
   - **New:** New events available notification on List Events (An isolate is spawned to notify the user when there are new events to visualize on the list)

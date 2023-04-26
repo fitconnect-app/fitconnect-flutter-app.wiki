@@ -44,7 +44,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
   This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
   - Cloud Functions source code:
-  - **Google Data Studio Dasbhoard:**
+  - **Google Data Studio Dashboard:**
 
 - **Eventual Connectivity Strategies:** All of the EC strategies implemented were all of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy.\
   The specific features that had these strategies implemented were:
@@ -85,7 +85,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
   This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
   - Cloud Functions source code:
-  - **Google Data Studio Dasbhoard:**
+  - **Google Data Studio Dashboard:**
 
     ![](){width="800"}
 

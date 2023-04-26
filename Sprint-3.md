@@ -108,7 +108,9 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - MVVM implementation
 - Singleton implementation
 - Models, DTO and repository implementation
-- Context aware feature: Landscape and vertical design depending of orientation.
+- Context aware feature: Weather notifications for sports. TBD
+- Feature that uses a phone sensor: Weather notifications for sports. TBD
+- BQ2: Show the most played sports during the week. TBD
 - Functionality that uses external services (different from authentication): Crashlytics and performance analysis.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
@@ -117,7 +119,12 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 - **Caching strategy**: Data is being cached over Firebase caching strategies defined by them. Even though, at the time Firestore is defined caching come along with its definition, I changed its configuration manually to make caching space unlimited. Caching configuration: 
 ![image](uploads/f9350bb2fbc0af2c097e7b119046a434/image.png)
-- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache.
+- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. When there is no content to fetch from cache, a message will be popped up on the screen until there is internet connection. TBD
+- **Local storage strategy**: Settings feature needs to store user preferences somewhere, so because of the advantages SharedPreferences offer that data is going to be stored there. TBD
+- **Multithreading strategy**: Improve stats with multithreading. TBD
+- **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity? TBD
+
+
 
 #### Javier Peniche
 

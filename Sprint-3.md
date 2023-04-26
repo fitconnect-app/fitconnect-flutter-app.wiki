@@ -49,6 +49,9 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   - Cloud Functions source code:
   - **Google Data Studio Dashboard:**
 
+    ![](uploads/c53cf85ca1c71ae0ac5eab783e5cc955/image.png){width="800"}
+
+    Link to the dashboard: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
 - **Eventual Connectivity Strategies:** All of the EC strategies implemented were all of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy.\
   The specific features that had these strategies implemented were:
   - My Stats Feature

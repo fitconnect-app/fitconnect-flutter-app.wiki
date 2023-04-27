@@ -118,10 +118,10 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   - User creation (A future is used to manage user signup).
   - User login (A future is used to manage user login).
 - **Caching Strategies:**\
-  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. On another note, we also implemented CachedNetworkImages from the "Cached Network Image" library in order to store network images and handling proper caching.
+  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
   The functionalities that use caching are:
-  - List Events Feature (Firebase Caching and CachedNetworkImage)
-  - List Events with Filter Feature (Firebase Caching and CachedNetworkImage)
+  - List Events Feature (Firebase Caching)
+  - List Events with Filter Feature (Firebase Caching)
 
 #### Luis Castro
 

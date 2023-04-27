@@ -110,7 +110,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
     - SignUp Feature.
 
     There were EC strategies implemented of the type "generic fallback". The specific features that had these strategies implemented were:
-    - Local time feature on List Events.
+    - **New:** Local time feature on List Events.
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add "Turn Off Notifications from List Events" setting (Settings are stored in Shared Preferences).
 - **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:

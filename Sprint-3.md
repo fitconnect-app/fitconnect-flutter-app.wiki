@@ -102,12 +102,15 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Eventual Connectivity Strategies:** 
 
     There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. The specific features that had these strategies implemented were:
-    - List Events Feature
-    - List Events with Filters Feature
+    - List Events Feature.
+    - List Events with Filters Feature.
  
     There were EC strategies implemented of the type "network only". The specific features that had these strategies implemented were:
-    - Login Feature
-    - SignUp Feature
+    - Login Feature.
+    - SignUp Feature.
+
+    There were EC strategies implemented of the type "generic fallback". The specific features that had these strategies implemented were:
+    - Local time feature on List Events.
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add a new section on List Events for filtering by certain filters (The last used user preferences are now stored on Shared Preferences).
   - **New:** Add turn off setting (Settings are stored in Shared Preferences).

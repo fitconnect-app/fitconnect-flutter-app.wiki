@@ -252,6 +252,9 @@ Get Events using Network falling back to cache. In case there is internet connec
 ![ray-so-export__10_](uploads/894035823f31e6ec3ede03bda9cc747f/ray-so-export__10_.png){width="700"}
 
 ## App Prototype Screenshots from this Sprint
+
+PS: Not all EC screens were shown since most have a similar message to the user that indicates the lack of internet connection.
+
 ### Flutter
 
 | EC on Auth| Current Time | BPM Stats (Local Storage)|

@@ -249,4 +249,19 @@ To access the local database, an ExecutorService (ExecutorService is an interfac
 - **Eventual connectivity strategy**
 Get Events using Network falling back to cache. In case there is internet connection, the events are fetched from the firestore events collection. Otherwise, the user is shown the events stored in the local db, along with a notice telling him that he is offline.
 
-![ray-so-export__10_](uploads/894035823f31e6ec3ede03bda9cc747f/ray-so-export__10_.png)
+![ray-so-export__10_](uploads/894035823f31e6ec3ede03bda9cc747f/ray-so-export__10_.png){width="700"}
+
+## App Prototype Screenshots from this Sprint
+### Flutter
+
+| EC on Auth| Current Time | BPM Stats (Local Storage)|
+|---------|---------|------|
+| ![](uploads/7eb7b308b523baee7a047198cfb4d187/image.png) | ![](uploads/e6558d19d6d2f138b7be88d33ccb82f4/image.png) | ![](uploads/ba488f6ff93b39ab682e16c9712ac0a0/image.png) |
+
+| Event Create Templates (Local Storage)| Settings (Local Storage) | Weather Forecast (CAS Isolate)|
+|---------|---------|------|
+| ![](uploads/7190f7a3f81fdd85acc90e091399c4bd/image.png) | ![](uploads/c0173fe98302bdd1ab02c1eaee1d1ab6/image.png) | ![](uploads/3413a9b2bb24a5fda746d123fe1140a2/image.png) |
+
+| EC on Event Details | EC on My Stats| EC on List Events
+|---------|---------|---------|
+| ![](uploads/df77fce3c1183ac664aadef2c3baadae/image.png) | ![](uploads/cefb32f8f643d87b1f7fec100c96c78a/image.png) | ![](uploads/1dc3e55949ff18d0afb13c728a90c5b5/image.png) | 

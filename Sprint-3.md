@@ -242,7 +242,7 @@ A local database was implemented using the Room library. In the explore view, wh
 ![ray-so-export__6_](uploads/5f7f404c24671de20a779ba4f81ac6b1/ray-so-export__6_.png){width="700"}
 
 - **Multi-threading strategy:**
-To access the loca database, an ExecutorService (ExecutorService is an interface in Java that provides a way to run tasks in background threads) was used to create background threads and perform read/write operations on the database so as not to block the main thread and to not interrupt the user experience.
+To access the local database, an ExecutorService (ExecutorService is an interface in Java that provides a way to run tasks in background threads) was used to create background threads and perform read/write operations on the database so as not to block the main thread and to not interrupt the user experience.
 
 ![ray-so-export__8_](uploads/5677f7b5ee219d933a06b19f34b66f5e/ray-so-export__8_.png){width="700"}
 

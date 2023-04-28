@@ -117,7 +117,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   - **New:** Add "Turn Off Autoreload from List Events" setting (Settings are stored in Shared Preferences).
 - **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
   - **New:** Get hour on List Events (Now we are obtaining the current hour from an API asynchronously to help the user in the events scheduling).
-  - **New:** New events available notification on List Events (An isolate is spawned to notify the user when there are new events to visualize on the list)
+  - **New:** New events autoreload feature on List Events (A stream is used to notify the screen when there are new events to visualize on the list)
   - Events retrieval (A future is used to manage getting the list of events).
   - User creation (A future is used to manage user signup).
   - User login (A future is used to manage user login).

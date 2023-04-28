@@ -195,7 +195,8 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 - **Caching strategy**: Data is being cached over Firebase caching strategies defined by them. Even though, at the time Firestore is defined caching come along with its definition, I changed its configuration manually to make caching space unlimited. Caching configuration: 
 ![image](uploads/f9350bb2fbc0af2c097e7b119046a434/image.png)
-- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. When there is no content to fetch from cache, a message will be popped up on the screen until there is internet connection. Also, Network Only was implemented on SignUp and LogIn processes. TBD
+- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. Also, Network Only was implemented on SignUp and LogIn processes. The following screenshots show how the system informs the user that that feature is not available until there is internet again, it block the login/signup button so user cannot login/signup until there is internet connection
+![image](uploads/4393ffe44857a7a70fbe9f278ddc97e1/image.png) 
 - **Local storage strategy**: The local storage strategy was implemented to save user configuration information, which depends on the user's preferences. This was done by storing that information in a sharedPreferences file. This file is written every time the user manipulates the application settings. The implementation can be seen in the Settings ViewModel of the application, and the following code snippet shows the initialization:
 ![image](uploads/97af83914a8519de6d98e05f2f6e4b3b/image.png)
 - **Multithreading strategy**: Improve stats with multithreading. TBD

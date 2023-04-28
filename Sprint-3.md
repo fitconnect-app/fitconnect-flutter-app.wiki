@@ -12,6 +12,8 @@ Since our app's functionality is dependent on other users' activities, it is imp
 
 The second strategy we have implemented is the "Data fetching strategies: Pull (on user demand)" approach. As the name suggests, this approach involves retrieving the data from the network when the user commands it. In our app, we have ensured that no data is downloaded in the background. This is because the nature of our app does not require continuous background data downloading.
 
+Additionally, we also implemented always online for the authentication features and default resources when nothing is stored in cache.
+
 ### EC Scenarios
 
 Scenario 1: A user is using our app to browse upcoming sports events in their area. While they are browsing, their internet connection suddenly drops. In this case, our app would detect the loss of connectivity and automatically switch to the cached version of the content. The user would be able to continue browsing and view the most recent sports events that were previously downloaded and cached on their device. Once the network connection is restored, the app would sync with the server and update the content with the latest data.
@@ -160,11 +162,11 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
  
 
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
-  - **New:** Add a new section on Create event.
+  - **New:** Add a new feature in Create event that allows the user to save and load an event tameplate (Shared Preferences).
 - **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
   - In the Context Aware feature an Isolate was implemented to be able to signal the user without blocking the main thread
-  - Event Detail
-  - Create Event
+  - Event Detail (Async)
+  - Create Event (Futures)
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
   The functionalities that use caching are:

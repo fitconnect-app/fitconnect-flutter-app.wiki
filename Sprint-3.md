@@ -249,4 +249,4 @@ To access the loca database, an ExecutorService (ExecutorService is an interface
 - **Eventual connectivity strategy**
 Get Events using Network falling back to cache. In case there is internet connection, the events are fetched from the firestore events collection. Otherwise, the user is shown the events stored in the local db, along with a notice telling him that he is offline.
 
-![ray-so-export__9_](uploads/19959b2f3fd8ac6cf2cf271e2e18e7b8/ray-so-export__9_.png){width="700"}
+![ray-so-export__10_](uploads/894035823f31e6ec3ede03bda9cc747f/ray-so-export__10_.png)

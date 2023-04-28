@@ -143,7 +143,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%203)
 
 - **Business Question Implemented:**\
-  **_Which is the most used feature and why is it the most used? (Type 3)_**
+  **_What are the most requested or desired features by users who are looking for sports partners? (Type 3)_**
 
   This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
   - Cloud Functions source code:
@@ -162,14 +162,14 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add a new section on Create event.
 - **Multithreading Strategies:** The multithreading strategies used were Futures, asynchronous functions and Isolates, the specific features that had these strategies implemented were:
-  - in the context aware a stream is implemented to be able to consult the constant information
+  - In the Context Aware feature an Isolate was implemented to be able to signal the user without blocking the main thread
   - Event Detail
   - Create Event
 - **Caching Strategies:**\
-  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. On another note, we also implemented CachedNetworkImages from the "Cached Network Image" library in order to store network images and handling proper caching.
+  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
   The functionalities that use caching are:
-  - Detail Event Feature (Firebase Caching and CachedNetworkImage)
-  - Create Event Feature (Firebase Caching and CachedNetworkImage)
+  - Detail Event Feature (Firebase Caching)
+  - Create Event Feature (Firebase Caching)
 
 ##### Sprint 3
 

@@ -219,10 +219,30 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 ##### Sprint 3
 
+* **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended. The implemented algorithm is in the EventRecommender class within the Controller folder.
+
 * **Caching Strategy implemented:** The Picasso library was used to display the user's profile photo, and to display the image of the user's achievement, in the ProfileView.
 
 ![ray-so-export__3_](uploads/32a5b022ef98926a3adcd55d2f8232df/ray-so-export__3_.png)
 
-**Local Storage strategy implemented:** The Events adapter class is used to load the events in the ExploreView (it uses the ViewHolder pattern to assign view objects via the onBindViewHolder() method). This pattern is an optimization technique used in adapter implementations for RecyclerView in Android, and its goal is to minimize the number of calls to the expensive findViewById() function, which looks for a view within the layout hierarchy on each call.
+**Local Storage strategies implemented:**
+- **ViewHolder pattern:**
+The Events adapter class is used to load the events in the ExploreView (it uses the ViewHolder pattern to assign view objects via the onBindViewHolder() method). This pattern is an optimization technique used in adapter implementations for RecyclerView in Android, and its goal is to minimize the number of calls to the expensive findViewById() function, which looks for a view within the layout hierarchy on each call.
 
 ![ray-so-export__4_](uploads/9b6911450b26129572877d45544ea188/ray-so-export__4_.png)
+
+- **Local Database:**
+A local database was implemented using the Room library. In the explore view, where we get the events of the last 30 days, it serves as a fallback, in case there is no internet connection.
+
+![ray-so-export__5_](uploads/fee891f601693c6294b6188dc44e9210/ray-so-export__5_.png)
+![ray-so-export__6_](uploads/5f7f404c24671de20a779ba4f81ac6b1/ray-so-export__6_.png)
+
+- **Multi-threading strategy:**
+To access the loca database, an ExecutorService (ExecutorService is an interface in Java that provides a way to run tasks in background threads) was used to create background threads and perform read/write operations on the database so as not to block the main thread and to not interrupt the user experience.
+
+![ray-so-export__8_](uploads/5677f7b5ee219d933a06b19f34b66f5e/ray-so-export__8_.png)
+
+- **Eventual connectivity strategy**
+Get Events using Network falling back to cache. In case there is internet connection, the events are fetched from the firestore events collection. Otherwise, the user is shown the events stored in the local db, along with a notice telling him that he is offline.
+
+![ray-so-export__9_](uploads/19959b2f3fd8ac6cf2cf271e2e18e7b8/ray-so-export__9_.png)

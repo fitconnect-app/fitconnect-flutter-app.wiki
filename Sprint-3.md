@@ -198,9 +198,9 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Caching strategy**: Data is being cached over Firebase caching strategies defined by them. Even though, at the time Firestore is defined caching come along with its definition, I changed its configuration manually to make caching space unlimited. Caching configuration: 
 ![image](uploads/f9350bb2fbc0af2c097e7b119046a434/image.png)
 - **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. Also, Network Only was implemented on SignUp and LogIn processes. The following screenshots show how the system informs the user that that feature is not available until there is internet again, it block the login/signup button so user cannot login/signup until there is internet connection
-![image](uploads/4393ffe44857a7a70fbe9f278ddc97e1/image.png) 
+![image](uploads/4393ffe44857a7a70fbe9f278ddc97e1/image.png){width="800"}
 - **Local storage strategy**: The local storage strategy was implemented to save user configuration information, which depends on the user's preferences. This was done by storing that information in a sharedPreferences file. This file is written every time the user manipulates the application settings. The implementation can be seen in the Settings ViewModel of the application, and the following code snippet shows the initialization:
-![image](uploads/97af83914a8519de6d98e05f2f6e4b3b/image.png)
+![image](uploads/97af83914a8519de6d98e05f2f6e4b3b/image.png){width="800"}
 - **Multithreading strategy**: Improve stats with multithreading. TBD
 - **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity? TBD
 
@@ -225,26 +225,26 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 * **Caching Strategy implemented:** The Picasso library was used to display the user's profile photo, and to display the image of the user's achievement, in the ProfileView.
 
-![ray-so-export__3_](uploads/32a5b022ef98926a3adcd55d2f8232df/ray-so-export__3_.png)
+![ray-so-export__3_](uploads/32a5b022ef98926a3adcd55d2f8232df/ray-so-export__3_.png){width="700"}
 
 **Local Storage strategies implemented:**
 - **ViewHolder pattern:**
 The Events adapter class is used to load the events in the ExploreView (it uses the ViewHolder pattern to assign view objects via the onBindViewHolder() method). This pattern is an optimization technique used in adapter implementations for RecyclerView in Android, and its goal is to minimize the number of calls to the expensive findViewById() function, which looks for a view within the layout hierarchy on each call.
 
-![ray-so-export__4_](uploads/9b6911450b26129572877d45544ea188/ray-so-export__4_.png)
+![ray-so-export__4_](uploads/9b6911450b26129572877d45544ea188/ray-so-export__4_.png){width="700"}
 
 - **Local Database:**
 A local database was implemented using the Room library. In the explore view, where we get the events of the last 30 days, it serves as a fallback, in case there is no internet connection.
 
-![ray-so-export__5_](uploads/fee891f601693c6294b6188dc44e9210/ray-so-export__5_.png)
-![ray-so-export__6_](uploads/5f7f404c24671de20a779ba4f81ac6b1/ray-so-export__6_.png)
+![ray-so-export__5_](uploads/fee891f601693c6294b6188dc44e9210/ray-so-export__5_.png){width="700"}
+![ray-so-export__6_](uploads/5f7f404c24671de20a779ba4f81ac6b1/ray-so-export__6_.png){width="700"}
 
 - **Multi-threading strategy:**
 To access the loca database, an ExecutorService (ExecutorService is an interface in Java that provides a way to run tasks in background threads) was used to create background threads and perform read/write operations on the database so as not to block the main thread and to not interrupt the user experience.
 
-![ray-so-export__8_](uploads/5677f7b5ee219d933a06b19f34b66f5e/ray-so-export__8_.png)
+![ray-so-export__8_](uploads/5677f7b5ee219d933a06b19f34b66f5e/ray-so-export__8_.png){width="700"}
 
 - **Eventual connectivity strategy**
 Get Events using Network falling back to cache. In case there is internet connection, the events are fetched from the firestore events collection. Otherwise, the user is shown the events stored in the local db, along with a notice telling him that he is offline.
 
-![ray-so-export__9_](uploads/19959b2f3fd8ac6cf2cf271e2e18e7b8/ray-so-export__9_.png)
+![ray-so-export__9_](uploads/19959b2f3fd8ac6cf2cf271e2e18e7b8/ray-so-export__9_.png){width="700"}

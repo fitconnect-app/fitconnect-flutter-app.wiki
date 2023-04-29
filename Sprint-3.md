@@ -5,6 +5,10 @@
 - [Flutter](https://gitlab.com/ISIS3510_202310_Team24/flutter/)
 - [Java](https://gitlab.com/ISIS3510_202310_Team24/android-java/)
 
+## Ethics Video
+
+In this [YouTube link](https://youtu.be/75cGJjRbbk8) you can check our ethical thoughts about our project.
+
 ## General Eventual Connectivity Handling
 
 ### EC Strategies

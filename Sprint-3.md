@@ -158,11 +158,9 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
   This business question was implemented via in-app Forms and displayed in a Google Data Studio dashboard:
 
-  - **Google Data Studio Dasbhoard:**
-
-    ![](){width="800"}
-
-    Link to the dashboard: 
+  - **Dasbhoard:**
+![image](uploads/79b820fc42b6ad8774d38d7b7b5079eb/image.png)
+    Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
 - **Eventual Connectivity Strategies:** 
 
     There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. On another note, we also implemented Firebase Caching that allowed us to queue user actions, such as create event so they are performed once the device reconnects to the network.    The specific features that had these strategies implemented were:

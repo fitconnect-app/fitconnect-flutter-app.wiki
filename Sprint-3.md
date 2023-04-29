@@ -175,8 +175,8 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   - In the Context Aware feature an Isolate was implemented to be able to signal the user without blocking the main thread
   - Event Detail (Async)
   - Create Event (Futures)
-  - Google Spread Sheets API (Futures, Async)
-  - Geolocalizator call (Async)
+  - Google Spread Sheets API (Futures, Async, uses asynchronous calls to be able to modify the google sheets database)
+  - Geolocalizator call (Async, waits for the user to grant permissions to access the location and then makes an asynchronous request to get the data)
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
   The functionalities that use caching are:

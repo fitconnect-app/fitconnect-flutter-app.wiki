@@ -158,7 +158,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
   This business question was implemented via in-app Forms and displayed in a Google Data Studio dashboard:
 
-  - **Dasbhoard:**
+  - **Dashboard:**
 ![image](uploads/79b820fc42b6ad8774d38d7b7b5079eb/image.png)
     Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
 - **Eventual Connectivity Strategies:** 

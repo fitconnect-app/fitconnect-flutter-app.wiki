@@ -147,6 +147,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - (BQ type 1) How many times has the app crashed over the past week? Which elements are causing the crashes?
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%202)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%202)
+- Smart Feature
 
 ##### Sprint 3
 
@@ -167,7 +168,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
     There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. On another note, we also implemented Firebase Caching that allowed us to queue user actions, such as create event so they are performed once the device reconnects to the network.    The specific features that had these strategies implemented were:
     - Event Detail
     - Create Event (Creation queued with Firebase)
-    - Screen Help
+    - Screen Help (Smart Feature with openai)
 
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add a new feature in Create event that allows the user to save and load an event tameplate (Shared Preferences).

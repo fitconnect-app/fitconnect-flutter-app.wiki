@@ -1,5 +1,10 @@
 # Sprint 3 Deliverable
 
+## GitLab Repositories
+
+- [Flutter](https://gitlab.com/ISIS3510_202310_Team24/flutter/)
+- [Java](https://gitlab.com/ISIS3510_202310_Team24/android-java/)
+
 ## General Eventual Connectivity Handling
 
 ### EC Strategies

@@ -48,7 +48,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   **_What is the distribution of users per sport? (Type 4)_**
 
   This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
-  - Cloud Functions source code:
+  - Cloud Functions source code: https://gitlab.com/ISIS3510_202310_Team24/Analytics_Engine/-/blob/main/functions/src/index.ts
   - **Google Data Studio Dashboard:**
 
     ![image](uploads/ad06ea6657e979708403ba6bc8012bc3/image.png){width="800"}
@@ -147,8 +147,8 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Business Question Implemented:**\
   **_What are the most requested or desired features by users who are looking for sports partners? (Type 3)_**
 
-  This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
-  - Cloud Functions source code:
+  This business question was implemented via in-app Forms and displayed in a Google Data Studio dashboard:
+
   - **Google Data Studio Dasbhoard:**
 
     ![](){width="800"}

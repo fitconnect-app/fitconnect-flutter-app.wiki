@@ -7,7 +7,7 @@
 
 ## Ethics Video
 
-In this [YouTube link](https://youtu.be/75cGJjRbbk8) you can check our ethical thoughts about our project.
+In this [YouTube link](https://youtu.be/75cGJjRbbk8) you can check our ethical reflection about this sprint.
 
 ## General Eventual Connectivity Handling
 

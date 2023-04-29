@@ -102,6 +102,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 
 - **Business Question Implemented:**\
   **_Which is the most used feature and why is it the most used? (Type 3)_**
+  **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_**
 
   This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard:
   - **Google Data Studio Dashboard:**

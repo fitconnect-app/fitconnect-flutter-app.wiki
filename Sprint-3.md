@@ -166,7 +166,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
     There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. On another note, we also implemented Firebase Caching that allowed us to queue user actions, such as create event so they are performed once the device reconnects to the network.    The specific features that had these strategies implemented were:
     - Event Detail
     - Create Event (Creation queued with Firebase)
- 
+    - Screen Help
 
 - **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. The specific features that had these strategies implemented were:
   - **New:** Add a new feature in Create event that allows the user to save and load an event tameplate (Shared Preferences).
@@ -174,6 +174,8 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
   - In the Context Aware feature an Isolate was implemented to be able to signal the user without blocking the main thread
   - Event Detail (Async)
   - Create Event (Futures)
+  - Google Spread Sheets API (Futures, Async)
+  - Geolocalizator call (Async)
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
   The functionalities that use caching are:

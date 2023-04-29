@@ -94,13 +94,13 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Business Question Implemented:**\
   **_Which is the most used feature and why is it the most used? (Type 3)_**
 
-  This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
-  - Cloud Functions source code:
+  This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard:
   - **Google Data Studio Dashboard:**
 
-    ![](){width="800"}
+    ![bq3-20201282](uploads/11a1c0f416318a76db80e69c0e910e7f/bq3-20201282.png){width="800"}
 
-    Link to the dashboard: 
+    Link to the dashboard: https://lookerstudio.google.com/reporting/9d320892-5b22-407d-900c-43723cffb673/page/rgIKD
+
 - **Eventual Connectivity Strategies:** 
 
     There were EC strategies implemented of the type "network falling back to cache", with a "Pull (On user demand) data fetching strategy. The specific features that had these strategies implemented were:

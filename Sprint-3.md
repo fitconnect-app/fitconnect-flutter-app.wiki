@@ -195,9 +195,6 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - MVVM implementation
 - Singleton implementation
 - Models, DTO and repository implementation
-- Context aware feature: Weather notifications for sports.
-- Feature that uses a phone sensor: Weather notifications for sports.
-- BQ2: Show the most played sports during the week.
 - Functionality that uses external services (different from authentication): Crashlytics and performance analysis.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
@@ -207,14 +204,17 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Caching strategy**: Data is being cached over Firebase caching strategies defined by them. Even though, at the time Firestore is defined caching come along with its definition, I changed its configuration manually to make caching space unlimited. Caching configuration: 
 
 ![image](uploads/f9350bb2fbc0af2c097e7b119046a434/image.png){width="700"}
-- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. Also, Network Only was implemented on SignUp and LogIn processes. The following screenshots show how the system informs the user that that feature is not available until there is internet again, it block the login/signup button so user cannot login/signup until there is internet connection
+- **Eventual Connectivity strategy**: Network failling back to cache is implemented with Firestore help, when there is no connection Firestore will fetch its data with the one stored on cache. Also, Network Only was implemented on SignUp and LogIn processes. The following screenshots show how the system informs the user that that feature is not available until there is internet again, it block the login/signup button so user cannot login/signup until there is internet connection.
 ![image](uploads/4393ffe44857a7a70fbe9f278ddc97e1/image.png){width="700"}
+Aditionally, Room database serves as a fallback when there is no internet connection when consulting data for the feature made for BQ type described below.
 - **Local storage strategy**: The local storage strategy was implemented to save user configuration information, which depends on the user's preferences. This was done by storing that information in a sharedPreferences file. This file is written every time the user manipulates the application settings. The implementation can be seen in the Settings ViewModel of the application, and the following code snippet shows the initialization:
 
 ![image](uploads/97af83914a8519de6d98e05f2f6e4b3b/image.png){width="700"}
-- **Multithreading strategy**: Improve stats with multithreading. TBD
-- **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity? TBD
-
+A local database was implemented using the Room library. In the statistics view, where we get the amount of events that didn't get enough participants, it serves as a fallback, in case there is no internet connection.
+- **Multithreading strategy**: When consulting Room DB for resolving BQ type 2 described below or consulting Firestore events, I used multithreading. Those callings are not made on the main thread, as well as when the counting is being done.
+- **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity?
+- Home, stats and settings view/feature.
+![image](uploads/ffe9629e581fcb880aae843374e3da6e/image.png)
 
 
 #### Javier Peniche

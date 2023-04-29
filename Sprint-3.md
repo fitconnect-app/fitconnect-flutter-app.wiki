@@ -156,9 +156,7 @@ Overall, our app's "Network falling back to cache" approach and event queuing sy
 - **Business Question Implemented:**\
   **_What are the most requested or desired features by users who are looking for sports partners? (Type 3)_**
 
- **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_**
-
-  This business question was implemented via in-app Forms and displayed in a Google Data Studio dashboard:
+  **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_**
 
   - **Dashboard:**
 ![image](uploads/79b820fc42b6ad8774d38d7b7b5079eb/image.png)

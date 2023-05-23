@@ -79,7 +79,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Google Data Studio Dashboard:**
 
-    ![image](){width="800"}
+    ![image](uploads/f293b1bfaad7f01d85bf48cf67d398ff/image.png){width="800"}
 
     Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
 

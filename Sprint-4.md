@@ -64,6 +64,7 @@ In summary, the app's value proposition lies in its ability to connect Uniandes 
 
   This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
   - Cloud Functions source code: https://gitlab.com/ISIS3510_202310_Team24/Analytics_Engine/-/blob/main/functions/src/index.ts
+  - Dashoard Link: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
 
 ##### Sprint 4
 - **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)
@@ -81,3 +82,106 @@ This business question was implemented via Firebase Analytics, data collected in
     ![image](){width="800"}
 
     Link to the dashboard: 
+
+#### Juan Sebastián Alegría
+
+##### Sprint 2
+
+- Authentication view and features (Login/signup)
+- List Events view
+- User model, DTO and Repository implementation
+- Icon selection and importing
+- Firebase Performance Dashboard Integration: (BQ type 1) Which are the local features that take the longest time to execute compared to the average execution time? Which part in the code is causing this performance impact?
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%202)
+
+##### Sprint 3
+- Local time feature on List Events.
+- Add "Turn Off Autoreload from List Events" setting (Settings are stored in Shared Preferences).
+- New events autoreload feature on List Events (Stream).
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%203)
+
+- **Business Question Implemented:**\
+  **_Which is the most used feature and why is it the most used? (Type 3)_**
+This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard.
+Link to the dashboard: https://lookerstudio.google.com/reporting/9d320892-5b22-407d-900c-43723cffb673/page/rgIKD
+
+##### Sprint 4
+- 
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%204)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%204)
+
+#### Luis Castro
+
+##### Sprint 2
+
+- Create Event view and features
+- Event details view and features
+- Event model, DTO and Repository implementation
+- Join event feature
+- (BQ type 1) How many times has the app crashed over the past week? Which elements are causing the crashes?
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%202)
+- Smart Feature
+
+##### Sprint 3
+- Help/Feedback Screen
+- feature in Create event that allows the user to save and load an event tameplate (Shared Preferences).
+- Weather Notification on Create Event.
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%203)
+
+- **Business Questions Implemented:**\
+  **_What are the most requested or desired features by users who are looking for sports partners? (Type 3)_**
+
+  **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_**
+Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
+
+##### Sprint 4
+-
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
+
+### Java team
+
+#### Maria Camila Gómez
+
+##### Sprint 2
+
+- Auth features and views (login/signup)
+- Crashlytics and performance analysis feature (BQ type 1).
+- MVVM implementation
+- Singleton implementation
+- Models, DTO and repository implementation
+- Functionality that uses external services (different from authentication): Crashlytics and performance analysis.
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
+- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+
+##### Sprint 3
+- Home, stats and settings view/feature.
+- **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity?
+
+##### Sprint 4
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
+- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+#### Javier Peniche
+
+##### Sprint 2
+
+- Design pattern implemented: Observer (BrightnessController, BrightnessObserver)
+- View implemented: ProfileActivity (activity_profile.xml)
+- ViewModels implemented: PhotoViewModel, UserViewModel
+- Repositories implemented: PhotoRepository, UserRepository
+- Context aware functionality: Change the brightness of the screen depending on the brightness.
+- Functionalities using sensors: Taking a photo to change the user picture. Change the brightness of the screen depending on the brightness
+- Functionality that uses external services (different from authentication): Uploading user photo to Firebase Storage.
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=merged&author_username=penichejr)
+
+##### Sprint 3
+- List events
+- Recommend events
+- Explore view
+* **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
+
+##### Sprint 4

@@ -81,7 +81,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
     ![image](){width="800"}
 
-    Link to the dashboard: 
+    Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
 
 #### Juan Sebastián Alegría
 

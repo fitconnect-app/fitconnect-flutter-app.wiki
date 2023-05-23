@@ -29,3 +29,55 @@ The proposed freemium subscription-based revenue model provides users with a fre
 The collected data on the distribution of devices and target users using the app provides insights into the user demographics and preferences. Understanding the devices used by the target audience helps optimize the app's compatibility and user experience across various platforms. Additionally, knowing the interests and preferences of the app's users enables effective targeting of marketing campaigns and potential partnerships.
 
 In summary, the app's value proposition lies in its ability to connect Uniandes students with like-minded individuals, overcome barriers to practicing sports, and foster a sense of community. The implemented features, business questions, revenue model, and collected data contribute to the app's convenience, efficiency, personalization, data-driven insights, and revenue generation, ultimately addressing the problem of difficulties in finding people to practice a sport and promoting improved physical and mental health among users.
+
+## Profiling and Micro Optimizations implemented in the apps
+### Flutter Team
+
+### Java Team
+
+## Implemented Functionalities per Team Member
+
+### Flutter Team
+
+#### Juan Andrés Romero
+
+##### Sprint 2
+
+- Home View
+- Stats view and features (Type 2 BQs display)
+- Profile View
+- BPM Monitor view and features
+- Firebase Singleton implementation
+- Leave event feature
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%202)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%202)
+
+##### Sprint 3
+ - BPM Measurement feature (now the BPM data is stored locally in Realm)
+ - Settings View (Settings are stored in Shared Preferences)
+ - RealmDB Cleanup feature (Isolates)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%203)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%203)
+
+- **Business Question Implemented:**\
+  **_What is the distribution of users per sport? (Type 4)_**
+
+  This business question was implemented via GCP Cloud Functions and displayed in a Google Data Studio dashboard:
+  - Cloud Functions source code: https://gitlab.com/ISIS3510_202310_Team24/Analytics_Engine/-/blob/main/functions/src/index.ts
+
+##### Sprint 4
+- **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)
+- **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
+
+- **Business Question Implemented:**\
+  **_What is the distribution of devices and target users that use our app? (Which kind of people are interested in looking for sports and which devices do they use) (Type 4)_**
+
+This business question was implemented via Firebase Analytics, data collected in BigQuery and displayed in a Google Data Studio dashboard:
+
+- **Google Data Studio Dashboard:**
+
+    ![image](){width="800"}
+
+    Link to the dashboard: 

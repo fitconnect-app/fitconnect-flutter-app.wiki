@@ -139,7 +139,7 @@ This business question was implemented via Firebase Analytics, data collected in
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New: </span>**
-  * **<span dir="">New: </span>** A Future was implemented to load animations and avoid blank screen areas.
+  * **<span dir="">New: </span>** A Future was implemented to
   * **<span dir="">New: </span>** Emergency Service Stream to know if an administrator has approved a pending help request.
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:

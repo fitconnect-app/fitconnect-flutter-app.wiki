@@ -133,7 +133,7 @@ This business question was implemented via Firebase Analytics, data collected in
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection and notify user of this.
-    * **<span dir="">New:</span>**<span dir=""> Get last emergency</span> ID from cache, when there is no internet connection.
+    * **<span dir="">New:</span>** Get emergencies status from cache, when there is no internet connection.
 - **Local Storage Strategies:** 
   * As local storage strategy I used Shared Preferences:
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.

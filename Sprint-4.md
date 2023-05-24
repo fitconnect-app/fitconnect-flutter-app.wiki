@@ -126,7 +126,10 @@ This business question was implemented via Firebase Analytics, data collected in
 
 
 - **New feature optimizations:**
-  * **<span dir="">New: </span>** Lottie files are used in the emergency screen to optimize the main animations.
+  * **<span dir="">New: </span>** Lottie files are employed in the emergency screen to enhance the main animations. These files are highly efficient, typically ranging from 10-20KB in size. In comparison, animations in JSON format are approximately 10 times larger, and GIF files perform even worse in terms of performance and size. By utilizing Lottie files, we ensure optimal animation quality while keeping the overall file size and performance impact to a minimum. For more information, check out: https://lottiefiles.com/what-is-lottie
+
+![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="800"}
+
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection and notify user of this.

@@ -113,19 +113,23 @@ This business question was implemented via Firebase Analytics, data collected in
 
 > **New:**
 >
-> **Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on caching.
+> **Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on cache.
 >
-> After the request is sent, help request ID is stored on local storage, in order to know if there is already a pending request, and the emergency screen transitions to a state where it is waiting for administrator approval. Simultaneously, the administrator receives a notification in their Svelte dashboard, indicating a new emergency request. The administrator reviews the request and can choose to approve or ignore it.
+> After the request is sent, emergency help request ID is stored on local storage, in order to know if there is already a pending request when user closes app, and the emergency screen transitions to a state where it is waiting for administrator approval. Simultaneously, the administrator receives a notification in their Svelte dashboard, indicating a new emergency request. The administrator reviews the request and can choose to approve or ignore it.
 >
-> Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the user receives a notification through the notification service. The emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
+> Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
 >
 > This flow allows users to request emergency help through the emergency screen, administrators to manage and respond to those requests in the Svelte dashboard, and users to receive notifications and updates regarding the status of their emergency request.
 
+- **Sequence Diagram:**
+
+
+
 - **New feature optimizations:**
-  * **<span dir="">New: </span>**Lottie files are used in the emergency screen to optimize the main animations.
+  * **<span dir="">New: </span>** Lottie files are used in the emergency screen to optimize the main animations.
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
-    * **<span dir="">New:</span>** <span dir="">E</span>nqueue help request on emergencies, if there is no connection and notify user of this.
+    * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection and notify user of this.
     * **<span dir="">New:</span>**<span dir=""> Get last emergency</span> ID from cache, there is no internet connection.
 - **Local Storage Strategies:** 
   * As local storage strategy I used Shared Preferences:
@@ -133,7 +137,7 @@ This business question was implemented via Firebase Analytics, data collected in
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New: </span>**
   * **<span dir="">New: </span>**
-  * **<span dir="">New: </span>**Emergency Service Stream to know if an administrator has approved a pending help request.
+  * **<span dir="">New: </span>** Emergency Service Stream to know if an administrator has approved a pending help request.
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:
   - Emergency Repository (Firebase Caching)

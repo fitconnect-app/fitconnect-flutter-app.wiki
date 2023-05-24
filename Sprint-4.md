@@ -13,24 +13,16 @@ In this [YouTube link]() you can check our ethical reflection about this sprint.
 
 The value proposition of our mobile app is to provide Uniandes students with a convenient and efficient platform to connect with like-minded individuals, overcome barriers to practicing sports, and engage in regular physical activity. The implemented features, business questions, revenue model, and collected data contribute to the overall value proposition in the following ways:
 
-1. Addressing the Problem:
-The app addresses the problem of "Difficulties finding people to practice a sport" by offering a solution that connects users with others who share similar interests. The implemented features such as Home View, List Events view, and Create Event view facilitate easy and efficient interaction between users, allowing them to find sports partners, organize events, and join existing activities. By providing a platform for users to connect, the app helps overcome social barriers and enables users to engage in physical activities more readily.
-
-2. Convenience and Efficiency:
-The app offers a range of features to enhance convenience and efficiency for users. The Home View provides a centralized dashboard where users can access various tools and information, making it easier to navigate the app and find relevant content. The Profile View allows users to customize their preferences and display their sports interests, facilitating targeted connections with like-minded individuals. The List Events view and Create Event view enable users to explore and schedule activities conveniently, streamlining the process of finding and organizing sports events.
-
-3. Data-Driven Insights:
-The implementation of business questions allows the app to gather relevant data about user preferences, sports distribution, and desired features. By analyzing the distribution of users per sport, the app can provide insights into popular sports and tailor its offerings accordingly. The most used feature analysis helps identify the app's key functionality and optimize its user experience. Understanding the most requested or desired features by users looking for sports partners allows the app to prioritize and enhance those features to meet user expectations. Identifying sports highly requested by users but not yet available in the app can guide future expansion plans. Additionally, monitoring the success rate of event creators in bringing the expected number of participants helps ensure the reliability and quality of organized activities.
-
-4. Revenue Model:
-The proposed freemium subscription-based revenue model provides users with a free version of the app that offers essential features, while premium features are available through a subscription fee. This model allows users to access basic functionality without barriers, while generating revenue from those who desire additional benefits and personalized recommendations. The revenue generated through sponsorships or partnerships with local sports centers and related companies further supports the sustainability and growth of the app.
-
-5. Target Audience and Device Compatibility:
-The collected data on the distribution of devices and target users using the app provides insights into the user demographics and preferences. Understanding the devices used by the target audience helps optimize the app's compatibility and user experience across various platforms. Additionally, knowing the interests and preferences of the app's users enables effective targeting of marketing campaigns and potential partnerships.
+1. Addressing the Problem: The app addresses the problem of "Difficulties finding people to practice a sport" by offering a solution that connects users with others who share similar interests. The implemented features such as Home View, List Events view, and Create Event view facilitate easy and efficient interaction between users, allowing them to find sports partners, organize events, and join existing activities. By providing a platform for users to connect, the app helps overcome social barriers and enables users to engage in physical activities more readily.
+2. Convenience and Efficiency: The app offers a range of features to enhance convenience and efficiency for users. The Home View provides a centralized dashboard where users can access various tools and information, making it easier to navigate the app and find relevant content. The Profile View allows users to customize their preferences and display their sports interests, facilitating targeted connections with like-minded individuals. The List Events view and Create Event view enable users to explore and schedule activities conveniently, streamlining the process of finding and organizing sports events.
+3. Data-Driven Insights: The implementation of business questions allows the app to gather relevant data about user preferences, sports distribution, and desired features. By analyzing the distribution of users per sport, the app can provide insights into popular sports and tailor its offerings accordingly. The most used feature analysis helps identify the app's key functionality and optimize its user experience. Understanding the most requested or desired features by users looking for sports partners allows the app to prioritize and enhance those features to meet user expectations. Identifying sports highly requested by users but not yet available in the app can guide future expansion plans. Additionally, monitoring the success rate of event creators in bringing the expected number of participants helps ensure the reliability and quality of organized activities.
+4. Revenue Model: The proposed freemium subscription-based revenue model provides users with a free version of the app that offers essential features, while premium features are available through a subscription fee. This model allows users to access basic functionality without barriers, while generating revenue from those who desire additional benefits and personalized recommendations. The revenue generated through sponsorships or partnerships with local sports centers and related companies further supports the sustainability and growth of the app.
+5. Target Audience and Device Compatibility: The collected data on the distribution of devices and target users using the app provides insights into the user demographics and preferences. Understanding the devices used by the target audience helps optimize the app's compatibility and user experience across various platforms. Additionally, knowing the interests and preferences of the app's users enables effective targeting of marketing campaigns and potential partnerships.
 
 In summary, the app's value proposition lies in its ability to connect Uniandes students with like-minded individuals, overcome barriers to practicing sports, and foster a sense of community. The implemented features, business questions, revenue model, and collected data contribute to the app's convenience, efficiency, personalization, data-driven insights, and revenue generation, ultimately addressing the problem of difficulties in finding people to practice a sport and promoting improved physical and mental health among users.
 
 ## Profiling and Micro Optimizations implemented in the apps
+
 ### Flutter Team
 
 ### Java Team
@@ -53,12 +45,12 @@ In summary, the app's value proposition lies in its ability to connect Uniandes 
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%202)
 
 ##### Sprint 3
- - BPM Measurement feature (now the BPM data is stored locally in Realm)
- - Settings View (Settings are stored in Shared Preferences)
- - RealmDB Cleanup feature (Isolates)
+
+- BPM Measurement feature (now the BPM data is stored locally in Realm)
+- Settings View (Settings are stored in Shared Preferences)
+- RealmDB Cleanup feature (Isolates)
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%203)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%203)
-
 - **Business Question Implemented:**\
   **_What is the distribution of users per sport? (Type 4)_**
 
@@ -67,11 +59,11 @@ In summary, the app's value proposition lies in its ability to connect Uniandes 
   - Dashoard Link: https://lookerstudio.google.com/reporting/12d7ac50-3afd-4940-94f4-78c609f58695
 
 ##### Sprint 4
+
 - **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)
 - **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
-
 - **Business Question Implemented:**\
   **_What is the distribution of devices and target users that use our app? (Which kind of people are interested in looking for sports and which devices do they use) (Type 4)_**
 
@@ -79,9 +71,9 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Google Data Studio Dashboard:**
 
-    ![image](uploads/f293b1bfaad7f01d85bf48cf67d398ff/image.png){width="800"}
+  ![image](uploads/f293b1bfaad7f01d85bf48cf67d398ff/image.png){width="800"}
 
-    Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
+  Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
 
 #### Juan Sebastián Alegría
 
@@ -96,22 +88,19 @@ This business question was implemented via Firebase Analytics, data collected in
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%202)
 
 ##### Sprint 3
+
 - Local time feature on List Events.
 - Add "Turn Off Autoreload from List Events" setting (Settings are stored in Shared Preferences).
 - New events autoreload feature on List Events (Stream).
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%203)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%203)
-
 - **Business Question Implemented:**\
-  **_Which is the most used feature and why is it the most used? (Type 3)_**
-This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard.
-Link to the dashboard: https://lookerstudio.google.com/reporting/9d320892-5b22-407d-900c-43723cffb673/page/rgIKD
+  **_Which is the most used feature and why is it the most used? (Type 3)_** This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard. Link to the dashboard: https://lookerstudio.google.com/reporting/9d320892-5b22-407d-900c-43723cffb673/page/rgIKD
 
 ##### Sprint 4
 
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%204)
-
 - **Business Question Implemented:**\
   **_Which is the most used feature and why is it the most used? (Type 3)_**
 
@@ -120,32 +109,33 @@ Link to the dashboard: https://lookerstudio.google.com/reporting/9d320892-5b22-4
 
     TODO: screenshot
 
-    Link to the dashboard: 
+    Link to the dashboard:
 
-**New:** Emergency Requests Feature:
+> **New:**
+>
+> **Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on caching.
+>
+> After the request is sent, help request ID is stored on local storage, in order to know if there is already a pending request, and the emergency screen transitions to a state where it is waiting for administrator approval. Simultaneously, the administrator receives a notification in their Svelte dashboard, indicating a new emergency request. The administrator reviews the request and can choose to approve or ignore it.
+>
+> Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the user receives a notification through the notification service. The emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
+>
+> This flow allows users to request emergency help through the emergency screen, administrators to manage and respond to those requests in the Svelte dashboard, and users to receive notifications and updates regarding the status of their emergency request.
 
-Lottie files are used in the emergency screen to optimize the main animations. The emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on caching.
-
-After the request is sent, help request ID is stored on local storage, in order to know if there is already a pending request, and the emergency screen transitions to a state where it is waiting for administrator approval. Simultaneously, the administrator receives a notification in their Svelte dashboard, indicating a new emergency request. The administrator reviews the request and can choose to approve or ignore it.
-
-Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the user receives a notification through the notification service. The emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
-
-This flow allows users to request emergency help through the emergency screen, administrators to manage and respond to those requests in the Svelte dashboard, and users to receive notifications and updates regarding the status of their emergency request.
-
-- **Eventual Connectivity Strategies:** 
-
-- There were EC strategies implemented of the type "network falling back to cache" data fetching strategy. 
- 
-- **Local Storage Strategies:** The local storage strategies used were the use of Shared Preferences. 
-
-- The specific features that had these strategies implemented were:
-  - **New:** Last emergency request is stored in Shared Preferences.
-
+- **New feature optimizations:**
+  * **<span dir="">New: </span>**Lottie files are used in the emergency screen to optimize the main animations.
+- **Eventual Connectivity Strategies:**
+  * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
+    * **<span dir="">New:</span>** <span dir="">E</span>nqueue help request on emergencies, if there is no connection and notify user of this.
+    * **<span dir="">New:</span>**<span dir=""> Get last emergency</span> ID from cache, there is no internet connection.
+- **Local Storage Strategies:** 
+  * As local storage strategy I used Shared Preferences:
+    - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
-
+  * **<span dir="">New: </span>**
+  * **<span dir="">New: </span>**
+  * **<span dir="">New: </span>**Emergency Service Stream to know if an administrator has approved a pending help request.
 - **Caching Strategies:**\
-  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically.
-  The functionalities that use caching are:
+  The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:
   - Emergency Repository (Firebase Caching)
 
 #### Luis Castro
@@ -162,20 +152,20 @@ This flow allows users to request emergency help through the emergency screen, a
 - Smart Feature
 
 ##### Sprint 3
+
 - Help/Feedback Screen
 - feature in Create event that allows the user to save and load an event tameplate (Shared Preferences).
 - Weather Notification on Create Event.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%203)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%203)
-
 - **Business Questions Implemented:**\
   **_What are the most requested or desired features by users who are looking for sports partners? (Type 3)_**
 
-  **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_**
-Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
+  **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_** Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
 
 ##### Sprint 4
--
+
+- 
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 
@@ -195,12 +185,15 @@ Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 
 ##### Sprint 3
+
 - Home, stats and settings view/feature.
 - **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity?
 
 ##### Sprint 4
+
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+
 #### Javier Peniche
 
 ##### Sprint 2
@@ -215,9 +208,12 @@ Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=merged&author_username=penichejr)
 
 ##### Sprint 3
+
 - List events
 - Recommend events
 - Explore view
+
+
 * **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
 
 ##### Sprint 4

@@ -111,9 +111,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
     Link to the dashboard:
 
-> **New:**
->
-> **Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on cache.
+> **New Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on cache.
 >
 > After the request is sent, emergency help request ID is stored on local storage, in order to know if there is already a pending request when user closes app, and the emergency screen transitions to a state where it is waiting for administrator approval. Simultaneously, the administrator receives a notification in their Svelte dashboard, indicating a new emergency request. The administrator reviews the request and can choose to approve or ignore it.
 >
@@ -129,6 +127,14 @@ This business question was implemented via Firebase Analytics, data collected in
   * **<span dir="">New: </span>** Lottie files are employed in the emergency screen to enhance the main animations. These files are highly efficient, typically ranging from 10-20KB in size. In comparison, animations in JSON format are approximately 10 times larger, and GIF files perform even worse in terms of performance and size. By utilizing Lottie files, we ensure optimal animation quality while keeping the overall file size and performance impact to a minimum. For more information, check out: https://lottiefiles.com/what-is-lottie
 
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="800"}
+
+- **New files:** Created new DTO, Model, Repository, View Model, Screen and Service.
+  * lib/model/emergency/emergency_dto.dart
+  * lib/model/emergency/emergency_model.dart
+  * lib/model/emergency/emergency_repository.dart
+  * lib/view_model/emergency_view_model.dart
+  * lib/screens/emergency/emergency_screen.dart
+  * lib/services/emergency/emergency_service.dart
 
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.

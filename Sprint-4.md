@@ -24,6 +24,46 @@ In summary, the app's value proposition lies in its ability to connect Uniandes 
 ## Profiling and Micro Optimizations implemented in the apps
 
 ### Flutter Team
+For the case of the flutter team, we conducted a profiling and hardware analysis to identify the frequently used features within our app that could potentially pose performance issues. This was done with the intent of solving these issues by implementing micro optimization strategies and addressing any potential bottlenecks within the FitConnect app.
+
+The features analyzed here were:
+- BPM Sensor
+- My stats display
+- Creating events with new Map
+- Emergency call feature
+- List Events
+
+#### Optimizations done
+These are the results we got running the profiling tool and before applying microoptimizations to the app:
+
+#### BPM Sensor
+##### Before
+- **GPU Rendering**
+![Untitled](uploads/c66f954fa84cdcf737bc900c4be70a57/Untitled.png)
+- **Memory Consumption**
+![Untitled_1](uploads/3f14952564324f0f3c32fa522a12b159/Untitled_1.png)
+- **CPU Tracing and Execution times**
+![Untitled_3](uploads/fece12696e32682c25051e429646bbe1/Untitled_3.png)
+
+Overall we noticed that this feature has good rendering times but it is a CPU intensive scenario due to constant image processing and and infinite iteration (given that the user doesn't stop measuring) with a main processing while loop. It also had a lot of garbage collection events indicating that a lot of data is being generated. In order to improve this, since the sensor code was already optimized we decided to increase the sampling window and decrease the amount of data taken but in a lesser proportion compared to the window length.  
+We changed the code from these parameters (30 samples every 6 seconds, around 5 samples per second):
+
+![image](uploads/7124f996bbb55bc2d33895e76e12e618/image.png)
+
+To these (35 samples every 10 seconds, around 3.5 samples per second):
+
+![image](uploads/6daccae0e998eaf8bd861ade499cd883/image.png)
+
+
+
+##### After Optimizing
+
+- CPU Execution Times
+![Untitled_27](uploads/648cdaf377eeb1296eb1be0390f7155c/Untitled_27.png)
+- Memory Consumption
+![Untitled_1](uploads/3f14952564324f0f3c32fa522a12b159/Untitled_1.png)
+
+While the memory consumption didn't really change (GC events happened at the same rate) and the amount of RAM used was literally the same, we noticed a slight improve in performance in around 100ms overall (CPU times) in the whole scenario. We have to note however, that we tried to increase the window size even more, but the measurements turned into a slow process and rather more inaccurate compared to their more time consuming counterparts. 
 
 ### Java Team
 

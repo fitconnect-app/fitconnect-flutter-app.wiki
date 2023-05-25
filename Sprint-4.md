@@ -56,7 +56,7 @@ To these (35 samples every 10 seconds, around 3.5 samples per second):
 
 #### After Optimizing
 
-- **CPU Execution Times**
+- **CPU Tracing and Execution times**
 ![Untitled_27](uploads/648cdaf377eeb1296eb1be0390f7155c/Untitled_27.png)
 - **Memory Consumption**
 ![Untitled_1](uploads/3f14952564324f0f3c32fa522a12b159/Untitled_1.png)
@@ -85,11 +85,35 @@ Therefore we decided to eliminate this redundant memory allocation to see how th
 
 - **Memory Consumption**
 ![Untitled_9](uploads/65c6eb10e51a21b6962e3059cfc800a9/Untitled_9.png)
-- **CPU Traces**
+- **CPU Tracing and Execution times**
 ![image](uploads/113a37cd0bef924809a5275c16fa4187/image.png)
 
 In the case of this scenario, the CPU execution times were decreased overall leading to a better performance than before. We can note that the longest element, the reportTaskEvent took a few miliseconds more to execute, but the rest of the items had in average a lower execution time compared to before optimizing. On the side of the memory consumption, we noticed that the average allocated size for lists and objects in memory was decreased by about 0.3 MB, which it might not sound as much, but in terms of mobile phones performance, every small bit counts.
 
+###  Greating an Event with map
+#### Before Optimizing
+- **GPU Rendering**
+![Untitled_17](uploads/15138d7a1b68711182757bc5b3f35768/Untitled_17.png)
+- **Memory Consumption**
+![Untitled_18](uploads/3af01fe3f07d37e7f5169f6dc1f920fc/Untitled_18.png)
+- **CPU Tracing and Execution Times**
+![Untitled_19](uploads/6fabf4e429831131f0d6bfd018adaad0/Untitled_19.png)
+
+For the case of the event creation with map, just as before we noticed that the performance was good overall without having any deep memory allocations or high CPU execution times. We noticed however a small increase in GPU render times due to showing an interactive map on the screen compared to static widgets.
+
+For the case of the optimizations, we noticed that this screen was implemented with direct stateful widgets before, causing a greater impact on the device due to how flutter manages these kind of widgets and their state within the compiler. To change and improve this, we decided to move all the state related elements and functions to the screen viewmodel so that the stateful logic could be handled more easily in the background via Providers.
+
+- ##### Code before the change (State in widget)    
+![image](uploads/4dc8a377b95f5d57073e709f53cf97f5/image.png){width="600"}
+
+- ##### Code after: (State moved to Viewmodel with provider)
+![image](uploads/4991807f483a0b5bff259ae826486fb5/image.png){width="600"}
+![image](uploads/4fef10a8ce942014bc033ee4ff1b2cea/image.png){width="600"}
+
+#### After Optimizing
+
+- **Memory Consumption**
+- **CPU Tracing and Execution times**
 ### Java Team
 
 ## Implemented Functionalities per Team Member
@@ -296,7 +320,6 @@ This business question was implemented via Firebase Analytics, data collected in
 - List events
 - Recommend events
 - Explore view
-
 
 * **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
 

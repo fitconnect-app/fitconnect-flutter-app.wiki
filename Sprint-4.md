@@ -90,7 +90,7 @@ Therefore we decided to eliminate this redundant memory allocation to see how th
 
 In the case of this scenario, the CPU execution times were decreased overall leading to a better performance than before. We can note that the longest element, the reportTaskEvent took a few miliseconds more to execute, but the rest of the items had in average a lower execution time compared to before optimizing. On the side of the memory consumption, we noticed that the average allocated size for lists and objects in memory was decreased by about 0.3 MB, which it might not sound as much, but in terms of mobile phones performance, every small bit counts.
 
-###  Greating an Event with map
+###  Creating an Event with map
 #### Before Optimizing
 - **GPU Rendering**
 ![Untitled_17](uploads/15138d7a1b68711182757bc5b3f35768/Untitled_17.png)
@@ -99,9 +99,9 @@ In the case of this scenario, the CPU execution times were decreased overall lea
 - **CPU Tracing and Execution Times**
 ![Untitled_19](uploads/6fabf4e429831131f0d6bfd018adaad0/Untitled_19.png)
 
-For the case of the event creation with map, just as before we noticed that the performance was good overall without having any deep memory allocations or high CPU execution times. We noticed however a small increase in GPU render times due to showing an interactive map on the screen compared to static widgets.
+In the case of the event creation with map, just as before we noticed that the performance was good overall without having any deep memory allocations or high CPU execution times. We noticed however a small increase in GPU render times due to showing an interactive map on the screen compared to static widgets.
 
-For the case of the optimizations, we noticed that this screen was implemented with direct stateful widgets before, causing a greater impact on the device due to how flutter manages these kind of widgets and their state within the compiler. To change and improve this, we decided to move all the state related elements and functions to the screen viewmodel so that the stateful logic could be handled more easily in the background via Providers.
+On the side of possible optimizations, we noticed that this screen was implemented with direct stateful widgets before, causing a greater impact on the device due to how flutter manages these kind of widgets and their state within the compiler. To change and improve this, we decided to move all the state related elements and functions to the screen viewmodel so that the stateful logic could be handled more easily in the background via Providers.
 
 - ##### Code before the change (State in widget)    
 ![image](uploads/4dc8a377b95f5d57073e709f53cf97f5/image.png){width="600"}
@@ -113,7 +113,12 @@ For the case of the optimizations, we noticed that this screen was implemented w
 #### After Optimizing
 
 - **Memory Consumption**
+![image](uploads/3b677cc4d7cfb2881f0322a045d1ed5d/image.png)
 - **CPU Tracing and Execution times**
+![image](uploads/9d477e7538bafb8b9dbed35f099f5fd4/image.png)
+
+We can see when comparing the previous images with the ones before optimizing that in terms of CPU execution times, the overall timings had positive results with improvements of over 20 to 15 ms per item executed. Aditionally, when comparing memory consumption we also had a great improvement regarding lists and strings allocated in memory, however we can also see that the amount of GC events increased as well. This could be due to how providers work in terms of updating items. Here we can note an interesting tradeoff, better execution times and memory allocation in exchange for an increased number of GC events.
+
 ### Java Team
 
 ## Implemented Functionalities per Team Member

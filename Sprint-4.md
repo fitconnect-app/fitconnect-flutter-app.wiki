@@ -31,7 +31,6 @@ The features analyzed here were:
 - My Stats View
 - Creating events with new Map
 - Emergency call feature
-- List Events
 
 ### Optimizations done
 These are the results we got running the profiling tool and before applying microoptimizations to the app:
@@ -145,6 +144,13 @@ In the case of this feature we identified that in general it has higher GPU rend
 ![Untitled_28](uploads/ae2704dbb4140cfb462a86370d7872ed/Untitled_28.png)
 
 We noticed that after these optimizations, the overall CPU execution times greately improved with results of 50 - 80 ms lower execution times. This showed that accessing the disk multiple times was costly for the hardware. On another hand, regarding memory consumption, we identified that the memory allocation increased, this could be due to holding the shared preferences instance all the time compared to calling it multiple times, but not storing it after. This is a clear example of a tradeoff where we sacrifice RAM in order to get faster execution times.
+
+### Additional Notes
+When we were performing profiling in dart devtools we noticed that there were some instances of JIT shader compilation warnings that suggested us to precompile them before building the app. These messages looked like the following one:
+
+![Untitled_21](uploads/11f435c0fd28830b20887ddb795c4969/Untitled_21.png)
+
+We did execute the dart command, however we were unable to test it due to only being able to precompile them for the final release build. The command used was `flutter build apk --bundle-sksl-path flutter_01.sksl.json`
 
 ### Java Team
 

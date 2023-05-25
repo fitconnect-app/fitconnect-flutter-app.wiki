@@ -190,12 +190,12 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **New Firebase Hosted Dashboard:** You can find the administrators dashboard at this link: https://fitconnect-admin.web.app
 
-![Admin Dashboard](uploads/d9ee8ac1c2e643c18b558df4ff86bcf0/Screenshot_2023-05-25_at_11.22.48_AM.png)
+![Admin Dashboard](uploads/d9ee8ac1c2e643c18b558df4ff86bcf0/Screenshot_2023-05-25_at_11.22.48_AM.png){width="800"}
 
 - **New feature animations optimizations:**
   * **<span dir="">New: </span>** Lottie files are employed in the emergency screen to enhance the main animations. These files are highly efficient, typically ranging from 10-20KB in size. In comparison, animations in JSON format are approximately 10 times larger, and GIF files perform even worse in terms of performance and size. By utilizing Lottie files, we ensure optimal animation quality while keeping the overall file size and performance impact to a minimum. For more information, check out: https://lottiefiles.com/what-is-lottie
 
-![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="800"}
+![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width=400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="600"}
 
 - **New files:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
   * lib/model/emergency/emergency_dto.dart
@@ -216,7 +216,7 @@ This business question was implemented via Firebase Analytics, data collected in
     - **New:** Boolean isEmergencyRequestEnqueued is stored in Shared Preferences, in case that the user closes the application before sending help requests to the remote database. The app sends automatically a new request when app is opened again instead of asking again to create the request manually.
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New: </span>**
-  * **<span dir="">New: </span>** A Future was implemented to
+  * **<span dir="">New: </span>** A Future was implemented
   * **<span dir="">New: </span>** Emergency Service Stream to know if an administrator has approved a pending help request.
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:

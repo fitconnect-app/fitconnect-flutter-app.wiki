@@ -137,6 +137,7 @@ This business question was implemented via Firebase Analytics, data collected in
 - **Local Storage Strategies:** 
   * As local storage strategy I used Shared Preferences:
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
+    - **New:** Boolean isEmergencyRequestEnqueued is stored in Shared Preferences, in case that the user closes the application before sending help requests to the remote database. The app sends automatically a new request when app is opened again instead of asking again to create the request manually.
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New: </span>**
   * **<span dir="">New: </span>** A Future was implemented to

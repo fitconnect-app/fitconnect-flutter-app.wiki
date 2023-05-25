@@ -119,6 +119,33 @@ On the side of possible optimizations, we noticed that this screen was implement
 
 We can see when comparing the previous images with the ones before optimizing that in terms of CPU execution times, the overall timings had positive results with improvements of over 20 to 15 ms per item executed. Aditionally, when comparing memory consumption we also had a great improvement regarding lists and strings allocated in memory, however we can also see that the amount of GC events increased as well. This could be due to how providers work in terms of updating items. Here we can note an interesting tradeoff, better execution times and memory allocation in exchange for an increased number of GC events.
 
+###  Emergency call feature
+
+#### Before Optimizing
+
+- **GPU Rendering**
+![Untitled_13](uploads/08ef524223a83c595f02e2e3235c868c/Untitled_13.png)
+- **Memory Consumption**
+![Untitled_16](uploads/9544a4cbb3e4187dc32378900d9785cd/Untitled_16.png)
+- **CPU Tracing and Execution times**
+![Untitled_15](uploads/484bf79da251fa18703ae3db2fdf17dd/Untitled_15.png)
+
+In the case of this feature we identified that in general it has higher GPU rendering times due to the LottieFile animations, which is an expected behavior of these widgets. On another hand, in the memory consumption we noticed a bunch of GC events, but a relatively low amount of memory allocated similar to how the create event with map scenario worked. When analyzing the code, we noticed that the shared preferences instance was being retrieved multiple times from disk within the same execution, so for the case of this feature, we decided to solve it by calling it once and making it a property of the respective viewmodel class.
+
+##### Code before optimizing
+![code-snapshot](uploads/e8831c9457e71418ad77a888a625a75a/code-snapshot.png){width="600"}
+##### Code after optimizing
+![code-snapshot6](uploads/cee509e7c948bafdf8a8fbf3bc405924/code-snapshot6.png){width="600"}
+![code-snapshot5](uploads/92d7f9d8653d6f1169d7d64edb45155d/code-snapshot5.png){width="600"}
+
+#### After Optimizing
+- **Memory Consumption**
+![Untitled_29](uploads/1a4262581bb924fb239be2754ebd6614/Untitled_29.png)
+- **CPU Tracing and Execution times**
+![Untitled_28](uploads/ae2704dbb4140cfb462a86370d7872ed/Untitled_28.png)
+
+We noticed that after these optimizations, the overall CPU execution times greately improved with results of 50 - 80 ms lower execution times. This showed that accessing the disk multiple times was costly for the hardware. On another hand, regarding memory consumption, we identified that the memory allocation increased, this could be due to holding the shared preferences instance all the time compared to calling it multiple times, but not storing it after. This is a clear example of a tradeoff where we sacrifice RAM in order to get faster execution times.
+
 ### Java Team
 
 ## Implemented Functionalities per Team Member

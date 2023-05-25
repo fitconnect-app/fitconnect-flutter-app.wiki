@@ -239,4 +239,4 @@ This business question was implemented via Firebase Analytics, data collected in
 
 * **BQ implemented (Type 1):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
 
-![Screenshot_2023-05-25-15-12-14-41_a61628e89d2f85ef7f6f5d9754436cb7](uploads/e9c76bb11421f4f06409d4c6e483e650/Screenshot_2023-05-25-15-12-14-41_a61628e89d2f85ef7f6f5d9754436cb7.jpg)
+![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg)

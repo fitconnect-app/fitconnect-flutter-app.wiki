@@ -48,11 +48,11 @@ These are the results we got running the profiling tool and before applying micr
 Overall we noticed that this feature has good rendering times but it is a CPU intensive scenario due to constant image processing and and infinite iteration (given that the user doesn't stop measuring) with a main processing while loop. It also had a lot of garbage collection events indicating that a lot of data is being generated. In order to improve this, since the sensor code was already optimized we decided to increase the sampling window and decrease the amount of data taken but in a lesser proportion compared to the window length.  
 We changed the code from these parameters (30 samples every 6 seconds, around 5 samples per second):
 
-![image](uploads/7124f996bbb55bc2d33895e76e12e618/image.png)
+![image](uploads/7124f996bbb55bc2d33895e76e12e618/image.png){width="800"}
 
 To these (35 samples every 10 seconds, around 3.5 samples per second):
 
-![image](uploads/6daccae0e998eaf8bd861ade499cd883/image.png)
+![image](uploads/6daccae0e998eaf8bd861ade499cd883/image.png){width="800"}
 
 
 
@@ -105,7 +105,7 @@ While the memory consumption didn't really change (GC events happened at the sam
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
-  **_What is the distribution of devices and target users that use our app? (Which kind of people are interested in looking for sports and which devices do they use) (Type 4)_**
+  **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it) (Type 5) [Type 3 - Features analysis and Type 4 - Benefits from data]_**
 
 This business question was implemented via Firebase Analytics, data collected in BigQuery and displayed in a Google Data Studio dashboard:
 
@@ -277,6 +277,6 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 4
 
-* **BQ implemented (Type 1):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
+* **BQ implemented (Type 2):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
 
-![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg)
+![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="800"}

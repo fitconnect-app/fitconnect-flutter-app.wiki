@@ -56,9 +56,9 @@ To these (35 samples every 10 seconds, around 3.5 samples per second):
 
 #### After Optimizing
 
-- CPU Execution Times
+- **CPU Execution Times**
 ![Untitled_27](uploads/648cdaf377eeb1296eb1be0390f7155c/Untitled_27.png)
-- Memory Consumption
+- **Memory Consumption**
 ![Untitled_1](uploads/3f14952564324f0f3c32fa522a12b159/Untitled_1.png)
 
 While the memory consumption didn't really change (GC events happened at the same rate) and the amount of RAM used was literally the same, we noticed a slight improve in performance in around 100ms overall (CPU times) in the whole scenario. We have to note however, that we tried to increase the window size even more, but the measurements turned into a slow process and rather more inaccurate compared to their more time consuming counterparts. 
@@ -68,8 +68,8 @@ While the memory consumption didn't really change (GC events happened at the sam
 #### Before Optimizing
 - **GPU Rendering**
 ![Untitled_8](uploads/b59024924bdd820c04402b4f01d29c40/Untitled_8.png)
-- ** Memory Consumption**
-![Untitled_9](uploads/65c6eb10e51a21b6962e3059cfc800a9/Untitled_9.png)
+- **Memory Consumption**
+![image](uploads/5bbc186e36c20ccd1a2db81d063bf6ae/image.png)
 - **CPU Tracing and Execution times**
 ![Untitled_10](uploads/ea2ed7fba87c5bdb5d3b5c2633c46e8e/Untitled_10.png)
 
@@ -83,12 +83,12 @@ Therefore we decided to eliminate this redundant memory allocation to see how th
 
 #### After Optimizing
 
-- Memory Consumption
+- **Memory Consumption**
+![Untitled_9](uploads/65c6eb10e51a21b6962e3059cfc800a9/Untitled_9.png)
+- **CPU Traces**
+![image](uploads/113a37cd0bef924809a5275c16fa4187/image.png)
 
-- CPU Traces
-![Untitled_22](uploads/049feb7739fb7b86a20cf3069a6c15bb/Untitled_22.png)
-
-In the case of this scenario, the CPU execution times were dramatically decreased
+In the case of this scenario, the CPU execution times were decreased overall leading to a better performance than before. We can note that the longest element, the reportTaskEvent took a few miliseconds more to execute, but the rest of the items had in average a lower execution time compared to before optimizing. On the side of the memory consumption, we noticed that the average allocated size for lists and objects in memory was decreased by about 0.3 MB, which it might not sound as much, but in terms of mobile phones performance, every small bit counts.
 
 ### Java Team
 

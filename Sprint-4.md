@@ -121,7 +121,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Sequence Diagram:**
 
-![sequence_emergency](uploads/686054353715cde2026c00ad6fe9a8e2/sequence_emergency.png)
+![sequenceDiagram](uploads/ec077d523faa31ced5a3ed4886bcc0fe/sequenceDiagram.png)
 
 - **New Firebase Hosted Dashboard:** You can find the administrators dashboard at this link: https://fitconnect-admin.web.app
 

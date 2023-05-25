@@ -28,16 +28,16 @@ For the case of the flutter team, we conducted a profiling and hardware analysis
 
 The features analyzed here were:
 - BPM Sensor
-- My stats display
+- My Stats View
 - Creating events with new Map
 - Emergency call feature
 - List Events
 
-#### Optimizations done
+### Optimizations done
 These are the results we got running the profiling tool and before applying microoptimizations to the app:
 
-#### BPM Sensor
-##### Before
+### BPM Sensor
+#### Before Optimizing
 - **GPU Rendering**
 ![Untitled](uploads/c66f954fa84cdcf737bc900c4be70a57/Untitled.png)
 - **Memory Consumption**
@@ -48,15 +48,13 @@ These are the results we got running the profiling tool and before applying micr
 Overall we noticed that this feature has good rendering times but it is a CPU intensive scenario due to constant image processing and and infinite iteration (given that the user doesn't stop measuring) with a main processing while loop. It also had a lot of garbage collection events indicating that a lot of data is being generated. In order to improve this, since the sensor code was already optimized we decided to increase the sampling window and decrease the amount of data taken but in a lesser proportion compared to the window length.  
 We changed the code from these parameters (30 samples every 6 seconds, around 5 samples per second):
 
-![image](uploads/7124f996bbb55bc2d33895e76e12e618/image.png){width="800"}
+![image](uploads/7124f996bbb55bc2d33895e76e12e618/image.png){width="600"}
 
 To these (35 samples every 10 seconds, around 3.5 samples per second):
 
-![image](uploads/6daccae0e998eaf8bd861ade499cd883/image.png){width="800"}
+![image](uploads/6daccae0e998eaf8bd861ade499cd883/image.png){width="600"}
 
-
-
-##### After Optimizing
+#### After Optimizing
 
 - CPU Execution Times
 ![Untitled_27](uploads/648cdaf377eeb1296eb1be0390f7155c/Untitled_27.png)
@@ -64,6 +62,33 @@ To these (35 samples every 10 seconds, around 3.5 samples per second):
 ![Untitled_1](uploads/3f14952564324f0f3c32fa522a12b159/Untitled_1.png)
 
 While the memory consumption didn't really change (GC events happened at the same rate) and the amount of RAM used was literally the same, we noticed a slight improve in performance in around 100ms overall (CPU times) in the whole scenario. We have to note however, that we tried to increase the window size even more, but the measurements turned into a slow process and rather more inaccurate compared to their more time consuming counterparts. 
+
+###  My Stats View
+
+#### Before Optimizing
+- **GPU Rendering**
+![Untitled_8](uploads/b59024924bdd820c04402b4f01d29c40/Untitled_8.png)
+- ** Memory Consumption**
+![Untitled_9](uploads/65c6eb10e51a21b6962e3059cfc800a9/Untitled_9.png)
+- **CPU Tracing and Execution times**
+![Untitled_10](uploads/ea2ed7fba87c5bdb5d3b5c2633c46e8e/Untitled_10.png)
+
+In the case of the personal statistics view, we identified that there was a good general performance with good memory consumption and short CPU execution times. However, we noticed that in the code the loops that calculated the bar plots had variables instantiated within the loop iteration as can be seen below:
+
+![code-snapshot2](uploads/889024b716846e658fdacabbc4c7fe3b/code-snapshot2.png){width="600"}
+
+Therefore we decided to eliminate this redundant memory allocation to see how the app performs. This is the optimized code snippet:
+
+![code-snapshot3](uploads/96a311578743ccf66da5457885a9a064/code-snapshot3.png){width="600"}
+
+#### After Optimizing
+
+- Memory Consumption
+
+- CPU Traces
+![Untitled_22](uploads/049feb7739fb7b86a20cf3069a6c15bb/Untitled_22.png)
+
+In the case of this scenario, the CPU execution times were dramatically decreased
 
 ### Java Team
 

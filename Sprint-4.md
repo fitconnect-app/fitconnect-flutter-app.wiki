@@ -128,14 +128,14 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="800"}
 
-- **New files:** Created new DTO, Model, Repository, View Model, Screen and Service.
-  * admin-dashboard/
+- **New files:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
   * lib/model/emergency/emergency_dto.dart
   * lib/model/emergency/emergency_model.dart
   * lib/model/emergency/emergency_repository.dart
   * lib/view_model/emergency_view_model.dart
   * lib/screens/emergency/emergency_screen.dart
   * lib/services/emergency/emergency_service.dart
+  * admin-dashboard/*
 
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.

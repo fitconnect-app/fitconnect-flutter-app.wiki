@@ -121,7 +121,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Sequence Diagram:**
 
-
+![sequence_emergency](uploads/686054353715cde2026c00ad6fe9a8e2/sequence_emergency.png)
 
 - **New feature optimizations:**
   * **<span dir="">New: </span>** Lottie files are employed in the emergency screen to enhance the main animations. These files are highly efficient, typically ranging from 10-20KB in size. In comparison, animations in JSON format are approximately 10 times larger, and GIF files perform even worse in terms of performance and size. By utilizing Lottie files, we ensure optimal animation quality while keeping the overall file size and performance impact to a minimum. For more information, check out: https://lottiefiles.com/what-is-lottie

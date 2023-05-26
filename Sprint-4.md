@@ -269,14 +269,17 @@ This business question was implemented via Firebase Analytics, data collected in
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection, notify user of this, and put on waiting approval state. When connection is reestablished, automatically send the emergency request to Firestore DB.
     * **<span dir="">New:</span>** Get emergencies request status from cache, when there is no internet connection.
+
 - **Local Storage Strategies:**
   * As local storage strategy I used Shared Preferences:
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
     - **New:** Boolean isEmergencyRequestEnqueued is stored in Shared Preferences, in case that the user closes the application before sending help requests to the remote database. The app sends automatically a new request when app is opened again instead of asking again to create the request manually.
+
 - **Multithreading Strategies:** The multithreading strategies used were Futures, async functions, and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New:</span>** Emergency Service creates a Stream to know if an administrator has approved a pending help request. This is done by subscribing to a snapshot on Firebase and listening to changes. When, the user emergency request is approved the service informs the Emergency ViewModel that is necessary to change the screen status for showing the user this approval notification.
   * **<span dir="">New:</span>** Creation of sendHelpRequest() Future, that manages all the operations after user slides the emergency request button.
   * **<span dir="">New:</span>** The Emergency Service is initialized through a custom async function on Emergency View Model.
+
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:
   - Emergency Repository (Firebase Caching).

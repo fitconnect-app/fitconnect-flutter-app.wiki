@@ -311,7 +311,9 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 4
 
-- 
+- *New:* Added a map functionality when the user creates an event in order to select the location.
+- *New:* Added map settings with Shared Preferences to personalize the map view.
+- *New:* Added the university map as a resource with CachedNetworkImage in the map settings.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 

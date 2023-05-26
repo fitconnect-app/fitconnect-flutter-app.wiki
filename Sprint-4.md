@@ -375,7 +375,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 * **BQ implemented (Type 2):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
 
-![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="800"}
+![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png)
+* ![ray-so-export__15_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="700"}

@@ -332,11 +332,21 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 3
 
-- Home, stats and settings view/feature.
+- Eventual connectivity strategies in sign up and login views.
+- Home view/feature
+- Stats view/feature (uses multithreading)
+- Settings view/feature (uses shared preferences files)
 - **Business Question**: BQ type 2: How many times has an event creator failed to bring the number of people he signed up for the activity?
 
 ##### Sprint 4
 
+- Event create view and feature: This feature has its own eventual connectivity strategy, uses local storage and caching structures for performance and memory use. Its EC strategy is Network Only, however, user can save its changes to be manually loaded and uploaded later when internet connection is restored. This is possible because user can choose to save its data on a shared preferences file which will be used when the user wants to user that information. When there is no internet connection and the user tries to create a new event, the app will suggest the user to save the data for later.
+![image](uploads/bee53347fd3bbeb5940e1f32c9671655/image.png)
+- Local storage use on new features: Shared preferences file for offline event conneciton.
+![image](uploads/da60c598e048f8f9a3b4402676ebd065/image.png)
+- Caching structures: SparseArray to store restored event after getting it from SharedPreferences file
+![image](uploads/b7e7acdeb0ef3bc21379890471a48c2a/image.png)
+-Eventual connectivity strategies implemented: Network only for event create feature.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 

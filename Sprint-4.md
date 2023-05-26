@@ -346,9 +346,10 @@ This business question was implemented via Firebase Analytics, data collected in
 - Local storage use on new features: Shared preferences file for offline event conneciton. ![image](uploads/da60c598e048f8f9a3b4402676ebd065/image.png)
 - Caching structures: SparseArray to store restored event after getting it from SharedPreferences file ![image](uploads/b7e7acdeb0ef3bc21379890471a48c2a/image.png) -- Multithreading strategy: A task is executed on an executor service after receiving the data from the task created by firebase. Changes on data are view through a MutableLiveData variable.
 ![image](uploads/3176ff79d73c41cb7ed9110fca89f2ce/image.png)
+
 - Eventual connectivity strategies implemented: Network only for event create feature and for view most played sports (BQ2).
 - Bussiness Question type 2: Show the most played sports during the week. A new graphic is added to the statistics view
-![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png)
+![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png){width="500"}
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 

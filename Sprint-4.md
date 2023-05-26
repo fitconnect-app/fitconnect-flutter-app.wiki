@@ -187,8 +187,11 @@ We did execute the dart command, however we were unable to test it due to only b
 
 ##### Sprint 4
 
-- **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)
-- **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)
+- **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)  
+The Exercise List View is a new addition to the app that provides users with a curated list of exercises they can engage in to improve their fitness and well-being. Powered by a custom manager built on top of Flutter Cache Manager, the exercise list is efficiently cached to ensure fast and seamless access even in offline or low connectivity situations. Users can browse through a wide variety of exercises that can be performed in various settings, allowing them to stay active and healthy wherever they are.
+- **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)  
+With the exercise filtering feature, users have more control over the type of exercises they want to explore. By utilizing shared preferences, the app remembers the user's filtering preferences, allowing them to easily discover exercises that align with their specific goals or interests. Whether users prefer cardio workouts, strength training, yoga, or any other form of exercise, they can tailor the exercise list to suit their preferences. Additionally, the app stores the latest exercises viewed by the user, providing a convenient way to revisit previously explored exercises.
+
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
@@ -259,15 +262,6 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width=400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="600"}
 
-- **New files:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
-  * lib/model/emergency/emergency_dto.dart
-  * lib/model/emergency/emergency_model.dart
-  * lib/model/emergency/emergency_repository.dart
-  * lib/view_model/emergency_view_model.dart
-  * lib/screens/emergency/emergency_screen.dart
-  * lib/services/emergency/emergency_service.dart
-  * admin-dashboard/*
-
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection and notify user of this.
@@ -277,8 +271,6 @@ This business question was implemented via Firebase Analytics, data collected in
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
     - **New:** Boolean isEmergencyRequestEnqueued is stored in Shared Preferences, in case that the user closes the application before sending help requests to the remote database. The app sends automatically a new request when app is opened again instead of asking again to create the request manually.
 - **Multithreading Strategies:** The multithreading strategies used were Futures and Streams, the specific features that had these strategies implemented were:
-  * **<span dir="">New: </span>**
-  * **<span dir="">New: </span>** A Future was implemented
   * **<span dir="">New: </span>** Emergency Service Stream to know if an administrator has approved a pending help request.
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:

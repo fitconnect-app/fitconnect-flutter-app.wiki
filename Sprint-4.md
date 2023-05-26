@@ -196,6 +196,7 @@ With the exercise filtering feature, users have more control over the type of ex
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
   **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it) (Type 5) [Type 3 - Features analysis and Type 4 - Benefits from data]_**
+On one hand we can use this information to target specific groups with relevant advertising or partner with companies that cater to those groups of users, it also helps knowing which type of users are spending more time in our application and why.
 
 This business question was implemented via Firebase Analytics, data collected in BigQuery and displayed in a Google Data Studio dashboard:
 

@@ -147,6 +147,24 @@ We did execute the dart command, however we were unable to test it due to only b
 
 ### Java Team
 
+For the case of the java team, we conducted a profiling and hardware analysis to the most important features on our app. This was done with the intent of solving these issues by implementing micro optimization strategies and addressing any potential bottlenecks within the FitConnect app.
+
+The features analyzed here were:
+
+- Home View
+- Stats View
+- Login View
+- SignUp View
+- CreateEvent View
+- Settings View
+- Create event feature
+- Login feature
+- Signup feature
+
+### Home View
+#### Before Optimizing
+
+
 ## Implemented Functionalities per Team Member
 
 ### Flutter Team

@@ -248,14 +248,14 @@ The functionalities that use caching are:
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=zejiran&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=zejiran&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
-  **_Which is the most used feature and why is it the most used? (Type 3)_**
+  **_What is the distribution of emergencies by type and country? This data analysis can provide valuable insights for emergency response planning and resource allocation. Additionally, it can be of interest to, for example, insurance companies in deciding which types of insurance to offer in different countries. (Type 4)_**
 
   This business question was implemented by using BigQuery data warehouse and displayed in a Google Data Studio dashboard:
   - **Google Data Studio Dashboard:**
 
-    TODO: screenshot
+    ![looker-dashboard](uploads/80068630a46f1e5234b41d00166bf96f/looker-dashboard.png)
 
-    Link to the dashboard:
+    Link to the dashboard: https://lookerstudio.google.com/reporting/0edddd27-f892-4027-adb7-7c2054e683c3
 
 > **New Emergency Requests Feature:** the emergency screen includes a dropdown menu where the user can select the reason for the emergency. When the user slides the button, it triggers the emergency view model. The view model collects various information such as the user's name, location, reason, timestamp, and sets the status as "PENDING". The view model utilizes the emergency repository, emergency model, and emergency DTO to handle the data. Caching is made at repository on getEmergency(). If there is no internet connection request is enqueued on cache.
 >

@@ -377,5 +377,5 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="800"}
 
-* **Concurrency:**To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
+* **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
 * ![ray-so-export__15_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png)

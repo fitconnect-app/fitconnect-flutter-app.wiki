@@ -163,7 +163,39 @@ The features analyzed here were:
 
 ### Home View
 #### Before Optimizing
+#### After Optimizing
 
+### Stats View
+#### Before Optimizing
+#### After Optimizing
+
+### Login View
+#### Before Optimizing
+#### After Optimizing
+
+### SignUp View
+#### Before Optimizing
+#### After Optimizing
+
+### Create Event View
+#### Before Optimizing
+#### After Optimizing
+
+### Settings View
+#### Before Optimizing
+#### After Optimizing
+
+### Create event feature
+#### Before Optimizing
+#### After Optimizing
+
+### Login feature
+#### Before Optimizing
+#### After Optimizing
+
+### SignUp feature
+#### Before Optimizing
+#### After Optimizing
 
 ## Implemented Functionalities per Team Member
 

@@ -205,6 +205,21 @@ This business question was implemented via Firebase Analytics, data collected in
 
   Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
 
+- **Eventual Connectivity Strategies:**
+  * There were EC strategies implemented of the type "cache, falling back to network" data fetching strategy.
+    * **<span dir="">New:</span>** The exercise list works by using a custom cache manager that checks if the requested exercise is stored locally or if it needs to be retrieved from the network. In case it is not stored, the manager will reach out to the API and return the response to the user, then storing the response in cache.
+- **Local Storage Strategies:** 
+  * As local storage strategy I used Shared Preferences:
+    - **New:** User exercise choices and last seen exercises are stored in Shared Preferences.
+  
+- **Multithreading Strategies:** The multithreading strategies involved the use of futures and asynchronous functions, specifically wheen designing the new cache manager:
+  * **<span dir="">New: </span>** Custom API cache manager built on top of the "Flutter Cache Manager" library that uses futures to properly handle API requests made to the exercise API. Additionally the creation of the exercise list is done via an asynchronous function that executes when the main thread is frree.
+- **Caching Strategies:**\
+  The caching strategies used relied on a custom cache manager built on top of the Flutter Cache Manager package. Aditionally to store the images for each exercise we also used CachedNetworkImage. 
+The functionalities that use caching are:
+  - Exercise List (Custom Cache Manager)
+  - Exercise Images (Cached Network Image)
+
 #### Juan Sebastián Alegría
 
 ##### Sprint 2

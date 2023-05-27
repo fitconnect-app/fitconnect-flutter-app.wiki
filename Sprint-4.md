@@ -417,21 +417,21 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Eventual Connectivity Strategies:**
 
-For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user.
+  - For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user.
 On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
 
 - **Local Storage Strategies:**
 
-For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
+  - For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
 
 - **Multithreading Strategies:**
 
-The showPicker function uses a Future<void> return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
+  - The showPicker function uses a Future<void> return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
 
 - **Business Questions:**
 
-What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)  
-What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
+  - What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)  
+  - What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 
@@ -492,7 +492,7 @@ What are the least utilized features in the FitConnect application, with the pos
 - Explore view
 
 
-**BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
+* **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
 
 ##### Sprint 4
 **Features implemented:**  
@@ -504,15 +504,15 @@ What are the least utilized features in the FitConnect application, with the pos
 - User events distribution view
 
 
-**BQ implemented (Type 2):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
+* **BQ implemented (Type 2):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
 
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
-**Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
+* **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
 * ![ray-so-export__15\_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 
-**Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
+* **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 
-**Eventual connectivity:** 
+* **Eventual connectivity:** 
 - Join feature: This follows the eventual connectivity strategy of "Network only", so if the user tries to enter an event when he has no connection, an ad will be shown to the user indicating that he cannot perform the action
 - Download user event distribution image: This follows the eventual connectivity strategy called "Cached on network response", so that the information about the events that the user has attended is obtained from the cache, once they have already been brought from the network.

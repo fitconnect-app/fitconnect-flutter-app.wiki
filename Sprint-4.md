@@ -7,7 +7,7 @@
 
 ## Ethics Video
 
-In this [YouTube link]() you can check our ethical reflection about this sprint.
+In this [YouTube link](https://youtu.be/q_7ixEcb4vI) you can check our ethical reflection about this sprint.
 
 ## App's Value Proposition
 

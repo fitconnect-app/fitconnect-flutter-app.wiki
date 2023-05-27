@@ -400,13 +400,13 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 4
 
-- **New Feature: Enhanced Event Creation with Google Maps Integration**\
+- **New Feature: Enhanced Event Creation with Google Maps Integration**
 
-Summary:
+- **Summary:**
 
 We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
 
-Details:
+- **Details:**
 
 Accessing the Location Picker: When creating a sports event, you will now see an option to choose the location. Clicking on this field will open a map interface powered by Google Maps.
 
@@ -416,20 +416,20 @@ Auto-filling the Location: Once you have selected the desired location on the ma
 
 University of Los Andes Map: Additionally, we have included a map specifically tailored to the University of Los Andes. This map displays the names of various places within the campus, such as buildings, sports facilities, and landmarks. If you prefer, you can refer to this map to manually enter the location information instead of using the Google Maps picker.
 
-Eventual Connectivity Strategies:
+- **Eventual Connectivity Strategies:**
 
 For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user.
 On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
 
-Local Storage Strategies:
+- **Local Storage Strategies:**
 
 For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
 
-Multithreading Strategies:
+- **Multithreading Strategies:**
 
 The showPicker function uses a Future<void> return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
 
-Business Question:
+- **Business Question:**
 
 What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)
 What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)

@@ -433,7 +433,7 @@ On the other hand, for the university map, a Cache Falling Back to Network appro
   - What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)  
   - What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
 - ![image](uploads/cd27b9c58f96ed4aa0d459740b597e95/image.png)
-- ![image](uploads/f50f397f794ac37c0627298884af46a8/image.png)
+- ![image](uploads/f50f397f794ac37c0627298884af46a8/image.png){width="500"}
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 

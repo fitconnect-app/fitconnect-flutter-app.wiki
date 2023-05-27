@@ -153,14 +153,7 @@ The features analyzed here were:
 
 - EventsDistribution View
 - Home View
-- Stats View
-- Login View
-- SignUp View
 - CreateEvent View
-- Settings View
-- Create event feature
-- Login feature
-- Signup feature
 
 
 ### EventDistribution View:
@@ -199,42 +192,49 @@ On the other hand, the use of centralized color resources in XML files allowed a
 
 In summary, the results obtained show that the micro-optimizations implemented in the EventsDistributionActivity class, such as the use of Data Binding and color resources, have significantly improved the performance of the application. These practices have optimized resource management, decreased CPU load, and ensured a smoother user experience.
 
-
 ### Home View
 #### Before Optimizing
-#### After Optimizing
+- **CPU Tracing and Excecution Time** ![image](uploads/ee143e2b6f208e98bbc436bf81e336af/image.png)
+- **Memory consumption**
+![image](uploads/f179f6a383c8e9a734bdb02af677c6de/image.png)
+![image](uploads/74522edf2d58822075f703d591a0e9b9/image.png)
+Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to Home View, we found out a few code parts that could be optimized in order to improve performance.
 
-### Stats View
-#### Before Optimizing
+##### Code snippets and optimizations proposed
+1. Use of global variables that could be local
+![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png)
+In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
+2. Unused imported elements
+![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png)
+There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
+3. Click listeners that could be replaced by lambda functions
+![image](uploads/c77e96a0c0d45b1767d8fcbbb26017b2/image.png)
 #### After Optimizing
-
-### Login View
-#### Before Optimizing
-#### After Optimizing
-
-### SignUp View
-#### Before Optimizing
-#### After Optimizing
+- **CPU Tracing and execution time** ![image](uploads/79c283d2df4ffa7ea58041aa60af2543/image.png)
+- **Memory consumption** ![image](uploads/67c4abeaa1151e10a722bd9398d00c6d/image.png)
+##### Code snippets and optimizations implemented
+1. Use of global variables that could be local
+![image](uploads/5ea8c1eaca65c576f2eea93c55d565e0/image.png)
+2. Unused imported elements: Elements showed were deleted from HomeActivity file.
+3. Click Listeners that could be replaced by lambda functions
+![image](uploads/013f218ee967a2bafe61e19a44ee3790/image.png)
 
 ### Create Event View
 #### Before Optimizing
-#### After Optimizing
+**CPU Tracing and execution time** ![image](uploads/9936cb00345d3945e70fa5e231698a11/image.png)
+**Memory consumption** ![image](uploads/68dc9516c53951eaefd70a36a8e09c18/image.png)
+![image](uploads/9c3a7042740f4ec38494808218e42331/image.png)
+Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to CreateEvent View, we found out a few code parts that could be optimized in order to improve performance.
+##### Code snippets and optimizations implemented
+1. Unused import statements: There were a bunch of import statements of unused elements, we are going to delete them.
+![image](uploads/ef58c5c7960297f19dbe4d1e1d23e0c3/image.png)
 
-### Settings View
-#### Before Optimizing
 #### After Optimizing
+**CPU Tracing and execution time** ![image](uploads/7961fb6a9a61695ddd45b01d3601954f/image.png)
+**Memory consumption** ![image](uploads/4b9980698431f01f3cb506cbe0036d6e/image.png)
+##### Code snippets and optimizations implemented
+1. Unused import statements: Unused import statements were deleted. So compile time is reduced by that
 
-### Create event feature
-#### Before Optimizing
-#### After Optimizing
-
-### Login feature
-#### Before Optimizing
-#### After Optimizing
-
-### SignUp feature
-#### Before Optimizing
-#### After Optimizing
 
 ## Implemented Functionalities per Team Member
 

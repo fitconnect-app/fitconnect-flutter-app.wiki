@@ -404,7 +404,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - **Summary:**
 
-We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
+- We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
 
 - **Details:**
 

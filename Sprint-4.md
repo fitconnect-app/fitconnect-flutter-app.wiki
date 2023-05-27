@@ -441,7 +441,7 @@ This business question was implemented via Firebase Analytics, data collected in
 - Singleton implementation
 - Models, DTO and repository implementation
 - Functionality that uses external services (different from authentication): Crashlytics and performance analysis.
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 
 ##### Sprint 3
@@ -456,11 +456,14 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - Event create view and feature: This feature has its own eventual connectivity strategy, uses local storage and caching structures for performance and memory use. Its EC strategy is Network Only, however, user can save its changes to be manually loaded and uploaded later when internet connection is restored. This is possible because user can choose to save its data on a shared preferences file which will be used when the user wants to user that information. When there is no internet connection and the user tries to create a new event, the app will suggest the user to save the data for later. ![image](uploads/bee53347fd3bbeb5940e1f32c9671655/image.png)
 - Local storage use on new features: Shared preferences file for offline event conneciton. ![image](uploads/da60c598e048f8f9a3b4402676ebd065/image.png)
-- Caching structures: SparseArray to store restored event after getting it from SharedPreferences file ![image](uploads/b7e7acdeb0ef3bc21379890471a48c2a/image.png) -- Multithreading strategy: A task is executed on an executor service after receiving the data from the task created by firebase. Changes on data are view through a MutableLiveData variable. ![image](uploads/3176ff79d73c41cb7ed9110fca89f2ce/image.png)
+- Caching structures: SparseArray to store restored event after getting it from SharedPreferences file 
+- Multithreading strategy: A task is executed on an executor service after receiving the data from the task created by firebase. Changes on data are view through a MutableLiveData variable. ![image](uploads/3176ff79d73c41cb7ed9110fca89f2ce/image.png)
 - Eventual connectivity strategies implemented: Network only for event create feature and for view most played sports (BQ2).
-- Bussiness Question type 2: Show the most played sports during the week. A new graphic is added to the statistics view ![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png){width="500"}
-- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
-- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
+- Bussiness Question type 2: Show the most played sports during the week. A new graphic is added to the statistics view
+
+   ![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png){width="500"}
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=TrashCam9&milestone_title=Sprint%204)
+- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9&milestone_title=Sprint%204)
 
 #### Javier Peniche
 
@@ -473,13 +476,15 @@ This business question was implemented via Firebase Analytics, data collected in
 - Context aware functionality: Change the brightness of the screen depending on the brightness.
 - Functionalities using sensors: Taking a photo to change the user picture. Change the brightness of the screen depending on the brightness
 - Functionality that uses external services (different from authentication): Uploading user photo to Firebase Storage.
-- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=merged&author_username=penichejr)
+- [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=merged&author_username=penichejr&milestone_title=Sprint%202)
 
 ##### Sprint 3
 
 - List events
 - Recommend events
 - Explore view
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=penichejr&milestone_title=Sprint%203)
+- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=penichejr&milestone_title=Sprint%203)
 
 
 * **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
@@ -490,6 +495,8 @@ This business question was implemented via Firebase Analytics, data collected in
 
 - Join an event
 - Download an image of the user event distribution
+- [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=penichejr&milestone_title=Sprint%204)
+- [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=penichejr&milestone_title=Sprint%204)
 
 **Views implemented:**
 
@@ -502,10 +509,10 @@ This business question was implemented via Firebase Analytics, data collected in
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span></span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+
+![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span></span></span></span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 * **Eventual connectivity:**
-
-
-- Join feature: This follows the eventual connectivity strategy of "Network only", so if the user tries to enter an event when he has no connection, an ad will be shown to the user indicating that he cannot perform the action
-- Download user event distribution image: This follows the eventual connectivity strategy called "Cached on network response", so that the information about the events that the user has attended is obtained from the cache, once they have already been brought from the network.
+  - Join feature: This follows the eventual connectivity strategy of "Network only", so if the user tries to enter an event when he has no connection, an ad will be shown to the user indicating that he cannot perform the action
+  - Download user event distribution image: This follows the eventual connectivity strategy called "Cached on network response", so that the information about the events that the user has attended is obtained from the cache, once they have already been brought from the network.

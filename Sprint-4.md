@@ -199,8 +199,12 @@ In summary, the results obtained show that the micro-optimizations implemented i
 
 ##### Code snippets and optimizations proposed
 
-1. Use of global variables that could be local ![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png) In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
-2. Unused imported elements ![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png) There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
+1. Use of global variables that could be local ![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png) 
+
+   In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
+2. Unused imported elements ![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png) 
+
+   There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
 3. Click listeners that could be replaced by lambda functions ![image](uploads/c77e96a0c0d45b1767d8fcbbb26017b2/image.png)
 
 #### After Optimizing
@@ -218,7 +222,7 @@ In summary, the results obtained show that the micro-optimizations implemented i
 
 #### Before Optimizing
 
-**CPU Tracing and execution time** ![image](uploads/9936cb00345d3945e70fa5e231698a11/image.png) **Memory consumption** ![image](uploads/68dc9516c53951eaefd70a36a8e09c18/image.png) ![image](uploads/9c3a7042740f4ec38494808218e42331/image.png) Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to CreateEvent View, we found out a few code parts that could be optimized in order to improve performance.
+**CPU Tracing and execution time** ![image](uploads/9936cb00345d3945e70fa5e231698a11/image.png) **Memory consumption** ![image](uploads/68dc9516c53951eaefd70a36a8e09c18/image.png) ![image](uploads/9c3a7042740f4ec38494808218e42331/image.png) Even though, we have not found something alarming in our profiling tools, after checking the code related to CreateEvent View, we found out a few code parts that could be optimized in order to improve performance.
 
 ##### Code snippets and optimizations implemented
 
@@ -350,14 +354,6 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="600"}
 
-- **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
-  * lib/model/emergency/emergency_dto.dart
-  * lib/model/emergency/emergency_model.dart
-  * lib/model/emergency/emergency_repository.dart
-  * lib/view_model/emergency_view_model.dart
-  * lib/screens/emergency/emergency_screen.dart
-  * lib/services/emergency/emergency_service.dart
-  * admin-dashboard/\*
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection, notify user of this, and put on waiting approval state. When connection is reestablished, automatically send the emergency request to Firestore DB.
@@ -411,7 +407,7 @@ This business question was implemented via Firebase Analytics, data collected in
 - **Local Storage Strategies:**
   - For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used.
 - **Multithreading Strategies:**
-  - The showPicker function uses a Future return type and await keywords to handle asynchronous tasks. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. 
+  - The showPicker function uses a Future return type and await keywords to handle asynchronous tasks. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen.
 - **Business Questions:**
   - What is the relationship between gender and the sports practiced by students at the University of Los Andes? (Type 4)
   - What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
@@ -495,7 +491,7 @@ This business question was implemented via Firebase Analytics, data collected in
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15<span data-escaped-char><span data-escaped-char>\_</span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 * **Eventual connectivity:**
 

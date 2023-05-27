@@ -199,7 +199,7 @@ In summary, the results obtained show that the micro-optimizations implemented i
 #### Before Optimizing
 
 - **CPU Tracing and Excecution Time** ![image](uploads/ee143e2b6f208e98bbc436bf81e336af/image.png)
-- **Memory consumption** ![image](uploads/f179f6a383c8e9a734bdb02af677c6de/image.png) ![image](uploads/74522edf2d58822075f703d591a0e9b9/image.png) Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to Home View, we found out a few code parts that could be optimized in order to improve performance.
+- **Memory consumption** ![image](uploads/f179f6a383c8e9a734bdb02af677c6de/image.png) ![image](uploads/74522edf2d58822075f703d591a0e9b9/image.png) Even though, we have not foudn something alarming in our profiling tools, after checking the code related to Home View, we found out a few code parts that could be optimized in order to improve performance.
 
 ##### Code snippets and optimizations proposed
 
@@ -238,7 +238,7 @@ In summary, the results obtained show that the micro-optimizations implemented i
 
 ##### Code snippets and optimizations implemented
 
-1. Unused import statements: Unused import statements were deleted. So compile time is reduced by that
+1. Unused import statements: Unused import statements were deleted. So compile time is reduced.
 
 ## Implemented Functionalities per Team Member
 
@@ -276,9 +276,9 @@ In summary, the results obtained show that the micro-optimizations implemented i
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
-  **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it)_** 
+  **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it)_**
 
-  **(Type 5)  \[Type 3 - Features analysis and Type 4 - Benefits from data\]** 
+  **(Type 5) \[Type 3 - Features analysis and Type 4 - Benefits from data\]**
 
   On one hand we can use this information to target specific groups with relevant advertising or partner with companies that cater to those groups of users, it also helps knowing which type of users are spending more time in our application and why.
 
@@ -348,8 +348,8 @@ This business question was implemented via Firebase Analytics, data collected in
 > Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
 >
 > This flow allows users to request emergency help through the emergency screen, administrators to manage and respond to those requests in the Svelte dashboard, and users to receive notifications and updates regarding the status of their emergency request.
-- **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
 
+- **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
 - **Sequence Diagram:**
 
 ![sequenceDiagram](uploads/ec077d523faa31ced5a3ed4886bcc0fe/sequenceDiagram.png)
@@ -500,7 +500,7 @@ This business question was implemented via Firebase Analytics, data collected in
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 * **Eventual connectivity:**
 

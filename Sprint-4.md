@@ -400,9 +400,41 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 4
 
-- *New:* Added a map functionality when the user creates an event in order to select the location.
-- *New:* Added map settings with Shared Preferences to personalize the map view.
-- *New:* Added the university map as a resource with CachedNetworkImage in the map settings.
+- **New Feature: Enhanced Event Creation with Google Maps Integration**
+
+- **Summary:**
+
+- We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
+
+- **Details:**
+
+  - Accessing the Location Picker: When creating a sports event, you will now see an option to choose the location. Clicking on this field will open a map interface powered by Google Maps.
+
+  - Choosing the Location: Using the Google Maps picker, you can navigate to your desired location by zooming in or out, dragging the map, and exploring different areas. This interactive interface allows you to precisely pinpoint the event's location.
+
+  - Auto-filling the Location: Once you have selected the desired location on the map, the system automatically fills in the event's location field with the corresponding address or coordinates. This ensures that the location information is accurate and eliminates the need for manual input, saving you time and effort.
+
+  - University of Los Andes Map: Additionally, we have included a map specifically tailored to the University of Los Andes. This map displays the names of various places within the campus, such as buildings, sports facilities, and landmarks. If you prefer, you can refer to this map to manually enter the location information instead of using the Google Maps picker.
+
+- **Eventual Connectivity Strategies:**
+
+For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user.
+On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
+
+- **Local Storage Strategies:**
+
+For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
+
+- **Multithreading Strategies:**
+
+The showPicker function uses a Future<void> return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
+
+- **Business Question:**
+
+What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)
+What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
+
+
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 
@@ -465,14 +497,6 @@ This business question was implemented via Firebase Analytics, data collected in
 * **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
 
 ##### Sprint 4
-**Features implemented:**  
-- Join an event
-- Download an image of the user event distribution
-
-**Views implemented:**  
-- Join an event view
-- User events distribution view
-
 
 * **BQ implemented (Type 2):** Show in a dedicated view, the distribution of events in which the user has participated in the last 30 days. It shows a pie chart and the number of events attended by type of event.
 
@@ -480,5 +504,3 @@ This business question was implemented via Firebase Analytics, data collected in
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
 * ![ray-so-export__15\_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="700"}
-
-* **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.

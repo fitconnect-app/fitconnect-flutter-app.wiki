@@ -151,6 +151,7 @@ For the case of the java team, we conducted a profiling and hardware analysis to
 
 The features analyzed here were:
 
+- EventsDistribution View
 - Home View
 - Stats View
 - Login View
@@ -160,6 +161,44 @@ The features analyzed here were:
 - Create event feature
 - Login feature
 - Signup feature
+
+
+### EventDistribution View:
+
+#### Before applying micro-optimizations:
+
+![image](uploads/f6480ccf5128efa0ff2863fde24b604e/image.png){width="600"}
+
+![image](uploads/aa46e968adab48272aa803989877b0f9/image.png){width="600"}
+
+- **CPU and RAM usage**
+
+![image](uploads/4a4e35a2a97771adf21bf99319a8a929/image.png){width="430"}
+
+#### Micro-optimizations applied
+- Data binding
+- The use of centralized color resources in XML files
+
+
+#### After applying micro-optimizations:
+![image](uploads/6b7619c8fdfce2bd5cbecea57c131238/image.png){width="600"}
+
+![image](uploads/4d9bc001cebfdf53cf75c5ae871ded06/image.png){width="600"}
+
+- **CPU and RAM usage**
+
+![image](uploads/56441dfeb3e79fb050d6a15737885d68/image.png){width="430"}
+
+
+#### Justification
+
+After analyzing the data returned by the simulator, it was possible to observe that the implementation of the micro-optimizations in the EventsDistributionActivity class had a positive impact on the performance of the application. Specifically, it was possible to verify that the RAM consumption remained constant before and after accessing the view, which indicates efficient resource management and avoids possible memory problems. In addition, a decrease in the number of spikes in CPU usage was observed, indicating a reduction in processor workload and better resource allocation.
+
+These results support the choice to use Data Binding and color resources instead of static codes as micro-optimizations. The use of Data Binding allowed direct and efficient binding of UI components to class variables and methods, eliminating the need to manually find and assign views. This reduced code overhead and optimized performance by avoiding unnecessary data type conversions and repetitive operations.
+On the other hand, the use of centralized color resources in XML files allowed a more efficient management of the colors used in the application. By accessing colors through their ID, the creation and management of multiple color objects at runtime was avoided, which contributed to a reduction in memory consumption and CPU load.
+
+In summary, the results obtained show that the micro-optimizations implemented in the EventsDistributionActivity class, such as the use of Data Binding and color resources, have significantly improved the performance of the application. These practices have optimized resource management, decreased CPU load, and ensured a smoother user experience.
+
 
 ### Home View
 #### Before Optimizing

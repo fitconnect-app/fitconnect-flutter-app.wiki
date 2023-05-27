@@ -273,10 +273,6 @@ In summary, the results obtained show that the micro-optimizations implemented i
 
 ##### Sprint 4
 
-- **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)\
-  The Exercise List View is a new addition to the app that provides users with a curated list of exercises they can engage in to improve their fitness and well-being. Powered by a custom manager built on top of Flutter Cache Manager, the exercise list is efficiently cached to ensure fast and seamless access even in offline or low connectivity situations. Users can browse through a wide variety of exercises that can be performed in various settings, allowing them to stay active and healthy wherever they are.
-- **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)\
-  With the exercise filtering feature, users have more control over the type of exercises they want to explore. By utilizing shared preferences, the app remembers the user's filtering preferences, allowing them to easily discover exercises that align with their specific goals or interests. Whether users prefer cardio workouts, strength training, yoga, or any other form of exercise, they can tailor the exercise list to suit their preferences. Additionally, the app stores the latest exercises viewed by the user, providing a convenient way to revisit previously explored exercises.
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
@@ -293,6 +289,10 @@ This business question was implemented via Firebase Analytics, data collected in
   ![image](uploads/f293b1bfaad7f01d85bf48cf67d398ff/image.png){width="800"}
 
   Link to the dashboard: https://lookerstudio.google.com/reporting/e88d61eb-d979-430d-9e2f-c78af6db9a0d
+- **New:** Exercise List View (using a custom manager from Flutter Cache Manager to cache)\
+  The Exercise List View is a new addition to the app that provides users with a curated list of exercises they can engage in to improve their fitness and well-being. Powered by a custom manager built on top of Flutter Cache Manager, the exercise list is efficiently cached to ensure fast and seamless access even in offline or low connectivity situations. Users can browse through a wide variety of exercises that can be performed in various settings, allowing them to stay active and healthy wherever they are.
+- **New:** Exercise filtering and latest exercises stored (usage of shared preferences to handle filtering)\
+  With the exercise filtering feature, users have more control over the type of exercises they want to explore. By utilizing shared preferences, the app remembers the user's filtering preferences, allowing them to easily discover exercises that align with their specific goals or interests. Whether users prefer cardio workouts, strength training, yoga, or any other form of exercise, they can tailor the exercise list to suit their preferences. Additionally, the app stores the latest exercises viewed by the user, providing a convenient way to revisit previously explored exercises.
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "cache, falling back to network" data fetching strategy.
     * **<span dir="">New:</span>** The exercise list works by using a custom cache manager that checks if the requested exercise is stored locally or if it needs to be retrieved from the network. In case it is not stored, the manager will reach out to the API and return the response to the user, then storing the response in cache.
@@ -348,6 +348,7 @@ This business question was implemented via Firebase Analytics, data collected in
 > Meanwhile, the user listens for the administrator's approval using a stream in the emergency service. Once the request is approved, the emergency screen updates to reflect the approval and displays a message indicating that the administrator is on their way.
 >
 > This flow allows users to request emergency help through the emergency screen, administrators to manage and respond to those requests in the Svelte dashboard, and users to receive notifications and updates regarding the status of their emergency request.
+- **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
 
 - **Sequence Diagram:**
 

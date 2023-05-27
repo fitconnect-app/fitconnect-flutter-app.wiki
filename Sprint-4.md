@@ -203,10 +203,10 @@ In summary, the results obtained show that the micro-optimizations implemented i
 
 ##### Code snippets and optimizations proposed
 
-1. Use of global variables that could be local ![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png) 
+1. Use of global variables that could be local ![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png)
 
    In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
-2. Unused imported elements ![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png) 
+2. Unused imported elements ![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png)
 
    There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
 3. Click listeners that could be replaced by lambda functions ![image](uploads/c77e96a0c0d45b1767d8fcbbb26017b2/image.png)
@@ -280,7 +280,11 @@ In summary, the results obtained show that the micro-optimizations implemented i
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ElReyZero&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ElReyZero&milestone_title=Sprint%204)
 - **Business Question Implemented:**\
-  **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it) (Type 5) \[Type 3 - Features analysis and Type 4 - Benefits from data\]_** On one hand we can use this information to target specific groups with relevant advertising or partner with companies that cater to those groups of users, it also helps knowing which type of users are spending more time in our application and why.
+  **_What is the distribution of devices and target users that use our app and how are they using it? (Which kind of people are interested in looking for sports, which devices do they use and what do they do with it)_** 
+
+  **(Type 5)  \[Type 3 - Features analysis and Type 4 - Benefits from data\]** 
+
+  On one hand we can use this information to target specific groups with relevant advertising or partner with companies that cater to those groups of users, it also helps knowing which type of users are spending more time in our application and why.
 
 This business question was implemented via Firebase Analytics, data collected in BigQuery and displayed in a Google Data Studio dashboard:
 
@@ -495,7 +499,7 @@ This business question was implemented via Firebase Analytics, data collected in
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+* ![ray-so-export__15<span data-escaped-char><span data-escaped-char><span data-escaped-char><span data-escaped-char>\_</span></span></span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 * **Eventual connectivity:**
 

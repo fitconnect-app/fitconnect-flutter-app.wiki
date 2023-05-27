@@ -155,7 +155,6 @@ The features analyzed here were:
 - Home View
 - CreateEvent View
 
-
 ### EventDistribution View:
 
 #### Before applying micro-optimizations:
@@ -169,11 +168,12 @@ The features analyzed here were:
 ![image](uploads/4a4e35a2a97771adf21bf99319a8a929/image.png){width="430"}
 
 #### Micro-optimizations applied
+
 - Data binding
 - The use of centralized color resources in XML files
 
-
 #### After applying micro-optimizations:
+
 ![image](uploads/6b7619c8fdfce2bd5cbecea57c131238/image.png){width="600"}
 
 ![image](uploads/4d9bc001cebfdf53cf75c5ae871ded06/image.png){width="600"}
@@ -182,59 +182,55 @@ The features analyzed here were:
 
 ![image](uploads/56441dfeb3e79fb050d6a15737885d68/image.png){width="430"}
 
-
 #### Justification
 
 After analyzing the data returned by the simulator, it was possible to observe that the implementation of the micro-optimizations in the EventsDistributionActivity class had a positive impact on the performance of the application. Specifically, it was possible to verify that the RAM consumption remained constant before and after accessing the view, which indicates efficient resource management and avoids possible memory problems. In addition, a decrease in the number of spikes in CPU usage was observed, indicating a reduction in processor workload and better resource allocation.
 
-These results support the choice to use Data Binding and color resources instead of static codes as micro-optimizations. The use of Data Binding allowed direct and efficient binding of UI components to class variables and methods, eliminating the need to manually find and assign views. This reduced code overhead and optimized performance by avoiding unnecessary data type conversions and repetitive operations.
-On the other hand, the use of centralized color resources in XML files allowed a more efficient management of the colors used in the application. By accessing colors through their ID, the creation and management of multiple color objects at runtime was avoided, which contributed to a reduction in memory consumption and CPU load.
+These results support the choice to use Data Binding and color resources instead of static codes as micro-optimizations. The use of Data Binding allowed direct and efficient binding of UI components to class variables and methods, eliminating the need to manually find and assign views. This reduced code overhead and optimized performance by avoiding unnecessary data type conversions and repetitive operations. On the other hand, the use of centralized color resources in XML files allowed a more efficient management of the colors used in the application. By accessing colors through their ID, the creation and management of multiple color objects at runtime was avoided, which contributed to a reduction in memory consumption and CPU load.
 
 In summary, the results obtained show that the micro-optimizations implemented in the EventsDistributionActivity class, such as the use of Data Binding and color resources, have significantly improved the performance of the application. These practices have optimized resource management, decreased CPU load, and ensured a smoother user experience.
 
 ### Home View
+
 #### Before Optimizing
+
 - **CPU Tracing and Excecution Time** ![image](uploads/ee143e2b6f208e98bbc436bf81e336af/image.png)
-- **Memory consumption**
-![image](uploads/f179f6a383c8e9a734bdb02af677c6de/image.png)
-![image](uploads/74522edf2d58822075f703d591a0e9b9/image.png)
-Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to Home View, we found out a few code parts that could be optimized in order to improve performance.
+- **Memory consumption** ![image](uploads/f179f6a383c8e9a734bdb02af677c6de/image.png) ![image](uploads/74522edf2d58822075f703d591a0e9b9/image.png) Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to Home View, we found out a few code parts that could be optimized in order to improve performance.
 
 ##### Code snippets and optimizations proposed
-1. Use of global variables that could be local
-![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png)
-In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
-2. Unused imported elements
-![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png)
-There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
-3. Click listeners that could be replaced by lambda functions
-![image](uploads/c77e96a0c0d45b1767d8fcbbb26017b2/image.png)
+
+1. Use of global variables that could be local ![image](uploads/77b7928c846c4854bbbe825d57aa6f1d/image.png) In this case sportsList, sportViewModel, toolBar, statsButton and createEventButton could be final variables located on the method that are used.
+2. Unused imported elements ![image](uploads/0f8d985701ce9aa5a31de3ab333e9725/image.png) There are some elements that are imported but are never used. In this case java.util.Objects and android.content.DialogInterface
+3. Click listeners that could be replaced by lambda functions ![image](uploads/c77e96a0c0d45b1767d8fcbbb26017b2/image.png)
+
 #### After Optimizing
+
 - **CPU Tracing and execution time** ![image](uploads/79c283d2df4ffa7ea58041aa60af2543/image.png)
 - **Memory consumption** ![image](uploads/67c4abeaa1151e10a722bd9398d00c6d/image.png)
+
 ##### Code snippets and optimizations implemented
-1. Use of global variables that could be local
-![image](uploads/5ea8c1eaca65c576f2eea93c55d565e0/image.png)
+
+1. Use of global variables that could be local ![image](uploads/5ea8c1eaca65c576f2eea93c55d565e0/image.png)
 2. Unused imported elements: Elements showed were deleted from HomeActivity file.
-3. Click Listeners that could be replaced by lambda functions
-![image](uploads/013f218ee967a2bafe61e19a44ee3790/image.png)
+3. Click Listeners that could be replaced by lambda functions ![image](uploads/013f218ee967a2bafe61e19a44ee3790/image.png)
 
 ### Create Event View
+
 #### Before Optimizing
-**CPU Tracing and execution time** ![image](uploads/9936cb00345d3945e70fa5e231698a11/image.png)
-**Memory consumption** ![image](uploads/68dc9516c53951eaefd70a36a8e09c18/image.png)
-![image](uploads/9c3a7042740f4ec38494808218e42331/image.png)
-Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to CreateEvent View, we found out a few code parts that could be optimized in order to improve performance.
+
+**CPU Tracing and execution time** ![image](uploads/9936cb00345d3945e70fa5e231698a11/image.png) **Memory consumption** ![image](uploads/68dc9516c53951eaefd70a36a8e09c18/image.png) ![image](uploads/9c3a7042740f4ec38494808218e42331/image.png) Even thought, we have not foudn something alarming in our profiling tools, after checking the code related to CreateEvent View, we found out a few code parts that could be optimized in order to improve performance.
+
 ##### Code snippets and optimizations implemented
-1. Unused import statements: There were a bunch of import statements of unused elements, we are going to delete them.
-![image](uploads/ef58c5c7960297f19dbe4d1e1d23e0c3/image.png)
+
+1. Unused import statements: There were a bunch of import statements of unused elements, we are going to delete them. ![image](uploads/ef58c5c7960297f19dbe4d1e1d23e0c3/image.png)
 
 #### After Optimizing
-**CPU Tracing and execution time** ![image](uploads/7961fb6a9a61695ddd45b01d3601954f/image.png)
-**Memory consumption** ![image](uploads/4b9980698431f01f3cb506cbe0036d6e/image.png)
-##### Code snippets and optimizations implemented
-1. Unused import statements: Unused import statements were deleted. So compile time is reduced by that
 
+**CPU Tracing and execution time** ![image](uploads/7961fb6a9a61695ddd45b01d3601954f/image.png) **Memory consumption** ![image](uploads/4b9980698431f01f3cb506cbe0036d6e/image.png)
+
+##### Code snippets and optimizations implemented
+
+1. Unused import statements: Unused import statements were deleted. So compile time is reduced by that
 
 ## Implemented Functionalities per Team Member
 
@@ -354,6 +350,15 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="600"}
 
+- **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
+  * lib/model/emergency/emergency_dto.dart 
+  * lib/model/emergency/emergency_model.dart 
+  * lib/model/emergency/emergency_repository.dart 
+  * lib/view_model/emergency_view_model.dart 
+  * lib/screens/emergency/emergency_screen.dart 
+  * lib/services/emergency/emergency_service.dart 
+  * admin-dashboard/\*
+
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection, notify user of this, and put on waiting approval state. When connection is reestablished, automatically send the emergency request to Firestore DB.
@@ -399,44 +404,28 @@ This business question was implemented via Firebase Analytics, data collected in
   **_Is there a sport that is highly requested by users but not yet available in the app? (Type 3)_** Link to the dashboard: https://docs.google.com/spreadsheets/d/1gXQMKMA4ywvonC7Pf4BBtTIamsVCNJmbzy7mwfRoIqE/edit?usp=sharing
 
 ##### Sprint 4
+
 - **New Feature: Enhanced Event Creation with Google Maps Integration**
-
 - **Summary:**
-
 - We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
-
 - **Details:**
-
   - Accessing the Location Picker: When creating a sports event, you will now see an option to choose the location. Clicking on this field will open a map interface powered by Google Maps.
-
   - Choosing the Location: Using the Google Maps picker, you can navigate to your desired location by zooming in or out, dragging the map, and exploring different areas. This interactive interface allows you to precisely pinpoint the event's location.
-
   - Auto-filling the Location: Once you have selected the desired location on the map, the system automatically fills in the event's location field with the corresponding address or coordinates. This ensures that the location information is accurate and eliminates the need for manual input, saving you time and effort.
-
   - University of Los Andes Map: Additionally, we have included a map specifically tailored to the University of Los Andes. This map displays the names of various places within the campus, such as buildings, sports facilities, and landmarks. If you prefer, you can refer to this map to manually enter the location information instead of using the Google Maps picker.
-
 - **Eventual Connectivity Strategies:**
-
-  - For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user.
-On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
-
+  - For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user. On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
 - **Local Storage Strategies:**
-
   - For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
-
 - **Multithreading Strategies:**
-
-  - The showPicker function uses a Future<void> return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
-
+  - The showPicker function uses a Future return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
 - **Business Questions:**
-
-  - What is the relationship between gender and the sports practiced by students at the University of Los Andes?  (Type 4)  
+  - What is the relationship between gender and the sports practiced by students at the University of Los Andes? (Type 4)
   - What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
 - ![image](uploads/18fd36f6e6700ac263d39102bd3f8217/image.png)
 - ![image](uploads/f50f397f794ac37c0627298884af46a8/image.png){width="500"}
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
-
 
 ### Java team
 
@@ -465,12 +454,9 @@ On the other hand, for the university map, a Cache Falling Back to Network appro
 
 - Event create view and feature: This feature has its own eventual connectivity strategy, uses local storage and caching structures for performance and memory use. Its EC strategy is Network Only, however, user can save its changes to be manually loaded and uploaded later when internet connection is restored. This is possible because user can choose to save its data on a shared preferences file which will be used when the user wants to user that information. When there is no internet connection and the user tries to create a new event, the app will suggest the user to save the data for later. ![image](uploads/bee53347fd3bbeb5940e1f32c9671655/image.png)
 - Local storage use on new features: Shared preferences file for offline event conneciton. ![image](uploads/da60c598e048f8f9a3b4402676ebd065/image.png)
-- Caching structures: SparseArray to store restored event after getting it from SharedPreferences file ![image](uploads/b7e7acdeb0ef3bc21379890471a48c2a/image.png) -- Multithreading strategy: A task is executed on an executor service after receiving the data from the task created by firebase. Changes on data are view through a MutableLiveData variable.
-![image](uploads/3176ff79d73c41cb7ed9110fca89f2ce/image.png)
-
+- Caching structures: SparseArray to store restored event after getting it from SharedPreferences file ![image](uploads/b7e7acdeb0ef3bc21379890471a48c2a/image.png) -- Multithreading strategy: A task is executed on an executor service after receiving the data from the task created by firebase. Changes on data are view through a MutableLiveData variable. ![image](uploads/3176ff79d73c41cb7ed9110fca89f2ce/image.png)
 - Eventual connectivity strategies implemented: Network only for event create feature and for view most played sports (BQ2).
-- Bussiness Question type 2: Show the most played sports during the week. A new graphic is added to the statistics view
-![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png){width="500"}
+- Bussiness Question type 2: Show the most played sports during the week. A new graphic is added to the statistics view ![image](uploads/59163108b86354bdde2b79a0ee9223ab/image.png){width="500"}
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/issues/?sort=created_date&state=opened&assignee_username%5B%5D=TrashCam9&first_page_size=20)
 - [Merge issues](https://gitlab.com/ISIS3510_202310_Team24/android-java/-/merge_requests?scope=all&state=all&author_username=TrashCam9)
 
@@ -497,11 +483,14 @@ On the other hand, for the university map, a Cache Falling Back to Network appro
 * **BQ implemented (Type 2):** Recommend an event to a user based on past attended events. A recommendation algorithm based on collaborative filtering was implemented, where a score is calculated for each event based on previous events to which the user has registered and the event with the highest score is recommended.
 
 ##### Sprint 4
-**Features implemented:**  
+
+**Features implemented:**
+
 - Join an event
 - Download an image of the user event distribution
 
-**Views implemented:**  
+**Views implemented:**
+
 - Join an event view
 - User events distribution view
 
@@ -511,10 +500,10 @@ On the other hand, for the university map, a Cache Falling Back to Network appro
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15\_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
-
+* ![ray-so-export__15<span data-escaped-char>\_</span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
+* **Eventual connectivity:**
 
-* **Eventual connectivity:** 
+
 - Join feature: This follows the eventual connectivity strategy of "Network only", so if the user tries to enter an event when he has no connection, an ad will be shown to the user indicating that he cannot perform the action
 - Download user event distribution image: This follows the eventual connectivity strategy called "Cached on network response", so that the information about the events that the user has attended is obtained from the cache, once they have already been brought from the network.

@@ -351,29 +351,25 @@ This business question was implemented via Firebase Analytics, data collected in
 ![lottie-exp](uploads/e56baf08362c67809a175a8108b6143f/lottie-exp.png){width="400"} ![lottie-explanation](uploads/e7ea45df88b61bc871f1807c47627789/lottie-explanation.png){width="400"} ![lottie-optimization](uploads/6d1fa797956b7c899d6756e5b5af7382/lottie-optimization.png){width="600"}
 
 - **New Implementations for Emergencies Feature:** Created new DTO, Model, Repository, View Model, Screen, Service, and Admin Dashboard.
-  * lib/model/emergency/emergency_dto.dart 
-  * lib/model/emergency/emergency_model.dart 
-  * lib/model/emergency/emergency_repository.dart 
-  * lib/view_model/emergency_view_model.dart 
-  * lib/screens/emergency/emergency_screen.dart 
-  * lib/services/emergency/emergency_service.dart 
+  * lib/model/emergency/emergency_dto.dart
+  * lib/model/emergency/emergency_model.dart
+  * lib/model/emergency/emergency_repository.dart
+  * lib/view_model/emergency_view_model.dart
+  * lib/screens/emergency/emergency_screen.dart
+  * lib/services/emergency/emergency_service.dart
   * admin-dashboard/\*
-
 - **Eventual Connectivity Strategies:**
   * There were EC strategies implemented of the type "network falling back to cache" data fetching strategy.
     * **<span dir="">New:</span>** Enqueue help request on emergencies, if there is no connection, notify user of this, and put on waiting approval state. When connection is reestablished, automatically send the emergency request to Firestore DB.
     * **<span dir="">New:</span>** Get emergencies request status from cache, when there is no internet connection.
-
 - **Local Storage Strategies:**
   * As local storage strategy I used Shared Preferences:
     - **New:** Last emergency request ID is stored in Shared Preferences, <span dir="">in order to know if there is already a pending request</span>.
     - **New:** Boolean isEmergencyRequestEnqueued is stored in Shared Preferences, in case that the user closes the application before sending help requests to the remote database. The app sends automatically a new request when app is opened again instead of asking again to create the request manually.
-
 - **Multithreading Strategies:** The multithreading strategies used were Futures, async functions, and Streams, the specific features that had these strategies implemented were:
   * **<span dir="">New:</span>** Emergency Service creates a Stream to know if an administrator has approved a pending help request. This is done by subscribing to a snapshot on Firebase and listening to changes. When, the user emergency request is approved the service informs the Emergency ViewModel that is necessary to change the screen status for showing the user this approval notification.
   * **<span dir="">New:</span>** Creation of sendHelpRequest() Future, that manages all the operations after user slides the emergency request button.
   * **<span dir="">New:</span>** The Emergency Service is initialized through a custom async function on Emergency View Model.
-
 - **Caching Strategies:**\
   The caching strategies used relied mostly on Firebase's own caching system, however it was modified so data retrieval from cache was done manually instead of automatically. The functionalities that use caching are:
   - Emergency Repository (Firebase Caching).
@@ -406,26 +402,23 @@ This business question was implemented via Firebase Analytics, data collected in
 ##### Sprint 4
 
 - **New Feature: Enhanced Event Creation with Google Maps Integration**
-- **Summary:**
-- We have introduced an exciting new feature that enhances the event creation process by integrating Google Maps functionality. When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for seamless selection and automatically populates the event's location. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
-- **Details:**
-  - Accessing the Location Picker: When creating a sports event, you will now see an option to choose the location. Clicking on this field will open a map interface powered by Google Maps.
-  - Choosing the Location: Using the Google Maps picker, you can navigate to your desired location by zooming in or out, dragging the map, and exploring different areas. This interactive interface allows you to precisely pinpoint the event's location.
-  - Auto-filling the Location: Once you have selected the desired location on the map, the system automatically fills in the event's location field with the corresponding address or coordinates. This ensures that the location information is accurate and eliminates the need for manual input, saving you time and effort.
-  - University of the Andes Map: Additionally, we have included a map specifically tailored to the University of the Andes. This map displays the names of various places within the campus, such as buildings, sports facilities, and landmarks. If you prefer, you can refer to this map to manually enter the location information instead of using the Google Maps picker.
+
+  When creating a sports event, you can now choose the location using a Google Maps picker. This integration allows for a more precise location selection and automatically fills the event's location field. Additionally, you can view the map of the University of Los Andes, which displays the names of various places within the campus. This feature provides you with the option to either manually enter the location or select it directly from the map, making event creation more convenient and user-friendly.
 - **Eventual Connectivity Strategies:**
-  - For eventual connectivity in the deployment of Google Maps, an Online First approach is used along with a Network Falling Back to Cache strategy. This means that before displaying the map, the user is notified that the map will be shown in cached mode, allowing them to only view it without being able to perform any actions. In contrast, when there is no internet connection, everything functions correctly without any interruptions for the user. On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, subsequent access to the map can be done locally, reducing the reliance on network connectivity.
+  - For eventual connectivity within the map location feature, a Network Falling Back to Cache strategy is used. This means that before displaying the map, the user is notified that the map will be shown in cached mode, and it will only allow them to view it, but won't let them perform any actions. On the other hand, for the university map, a Cache Falling Back to Network approach is employed. After the map is initially downloaded, the map will be able to be accessed via its cached copy.
 - **Caching Strategies:**
-  - In caching strategies for image and map loading, various techniques can be employed to improve efficiency and speed. One approach is image caching, where previously loaded images are stored locally on the user's device, allowing for faster loading times and reduced reliance on internet connectivity. Similarly, map caching enables the storage of complete maps or portions of maps locally, enabling offline access. The cache can also be intelligently updated by monitoring resource access frequency and updating the cache accordingly.
+  - For the image and map loading, caching strategies were introduced. The image uses CachedNetworkImage and the map uses its own caching mechanism that the google maps library provides.
 - **Local Storage Strategies:**
-  - For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used. Additionally, there is the possibility to modify them later if desired.
+  - For handling local storage, Shared Preferences were utilized. Since the Google Maps map has personalized configurations and customizations, a form is presented to the user to input these data. To avoid the need for re-entering the information, it is saved in Shared Preferences. The next time the user wants to display the map, these saved options will be used.
 - **Multithreading Strategies:**
-  - The showPicker function uses a Future return type and await keywords to handle asynchronous tasks in a Flutter application. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. This approach ensures smooth and responsive user interactions by allowing tasks to execute asynchronously without blocking the UI.
+  - The showPicker function uses a Future return type and await keywords to handle asynchronous tasks. It navigates to a settings screen, waits for the user's input, performs a connection check, and if necessary, navigates to a place picker screen. 
 - **Business Questions:**
   - What is the relationship between gender and the sports practiced by students at the University of Los Andes? (Type 4)
   - What are the least utilized features in the FitConnect application, with the possibility of considering their removal? (Type 3)
-- ![image](uploads/18fd36f6e6700ac263d39102bd3f8217/image.png)
-- ![image](uploads/f50f397f794ac37c0627298884af46a8/image.png){width="500"}
+
+  ![image](uploads/18fd36f6e6700ac263d39102bd3f8217/image.png)
+
+  ![image](uploads/f50f397f794ac37c0627298884af46a8/image.png){width="500"}
 - [Assigned issues](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/issues/?sort=created_date&state=all&assignee_username%5B%5D=ld.castro&first_page_size=20&milestone_title=Sprint%204)
 - [Merge requests](https://gitlab.com/ISIS3510_202310_Team24/flutter/-/merge_requests?scope=all&state=merged&assignee_username=ld.castro&milestone_title=Sprint%204)
 
@@ -502,7 +495,7 @@ This business question was implemented via Firebase Analytics, data collected in
 ![Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7](uploads/24e46dc2e9f2c31a9cab60b6f936991e/Screenshot_2023-05-25-15-16-05-35_a61628e89d2f85ef7f6f5d9754436cb7.jpg){width="500"}
 
 * **Concurrency:** To save the image of event distributions to local storage, I use AsincTask, so that this operation is executed by a worker thread.
-* ![ray-so-export__15<span data-escaped-char>\_</span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
+* ![ray-so-export__15<span data-escaped-char><span data-escaped-char>\_</span></span>](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
 * **Eventual connectivity:**
 

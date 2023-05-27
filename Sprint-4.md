@@ -512,3 +512,7 @@ What are the least utilized features in the FitConnect application, with the pos
 * ![ray-so-export__15\_](uploads/79acdd04776d4cff81eb6124f70b87d1/ray-so-export__15_.png){width="500"}
 
 * **Local storage:** To save the image of event distributions to local storage, within the EventsDistributionActivity class, a local storage strategy is used using app-specific files. This strategy allows to save the generated image in the external storage of the device in a safe and private way. The SaveImageTask class takes care of creating a file in the public images directory, compressing it, and saving the image bitmap to that file. Subsequently, the file is scanned to make it available in the device's gallery. This ensures that the image is stored persistently and can be accessed from other places in the application or shared with other users.
+
+* **Eventual connectivity:** 
+- Join feature: This follows the eventual connectivity strategy of "Network only", so if the user tries to enter an event when he has no connection, an ad will be shown to the user indicating that he cannot perform the action
+- Download user event distribution image: This follows the eventual connectivity strategy called "Cached on network response", so that the information about the events that the user has attended is obtained from the cache, once they have already been brought from the network.

@@ -400,7 +400,7 @@ This business question was implemented via Firebase Analytics, data collected in
 
 ##### Sprint 4
 
-New Feature: Enhanced Event Creation with Google Maps Integration
+- **New Feature: Enhanced Event Creation with Google Maps Integration**\
 
 Summary:
 
